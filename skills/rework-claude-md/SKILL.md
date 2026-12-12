@@ -85,6 +85,7 @@ paths:
 - [ ] **Preserve auto-generated blocks verbatim**, comment markers included (e.g. `<!-- BEGIN:nextjs-agent-rules -->`). Tools rewrite these; editing them only dirties the tree.
 - [ ] Use block-level HTML comments for maintainer notes — they're stripped before the file enters context, so they're free.
 - [ ] If the repo has `AGENTS.md`, don't duplicate it. Claude reads `AGENTS.md` on its own only when there is no `CLAUDE.md`; once a `CLAUDE.md` exists it must say `@AGENTS.md` or AGENTS.md is ignored. Put shared content in AGENTS.md (other agents read it) and only Claude-specific content below the import.
+- [ ] It names the branch to integrate on (e.g. "work on `main`" or "develop on `dev`, promote to `main`"), checked against `git branch -r` and the GitHub default branch. Agents otherwise guess, and push to the wrong branch.
 - [ ] The file must be named exactly `CLAUDE.md`. A lowercase `claude.md` loads only on case-insensitive filesystems (macOS), so Linux machines and CI never see it; fix it with `git mv`.
 - [ ] If `.gitignore` ignores `.claude/`, rule files won't be committed: change it to `.claude/*` plus `!.claude/rules/`.
 - [ ] Date any state snapshot that can't be avoided, and point at the live source (`git log`, a plans directory) so the next drift is self-correcting.
