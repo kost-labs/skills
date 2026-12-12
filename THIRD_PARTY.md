@@ -1,0 +1,17 @@
+# Third-Party Material
+
+This repository is MIT-licensed (see `LICENSE`), but some skills include or describe third-party instruments, standards text and datasets that keep their own terms. The MIT licence does not apply to the material listed below. Where a terms question is open, follow the official source; it overrides anything summarized here.
+
+| Material | Where in this repo | Rights holder | Terms / official source |
+|----------|--------------------|---------------|-------------------------|
+| OWASP AI Security Verification Standard (AISVS) v1.0 text | `skills/aisvs/references/requirements-*.md`, `skills/aisvs/references/ai-coding-tools.md` | OWASP Foundation | CC BY-SA 4.0; see `skills/aisvs/LICENSE` |
+| avoid-ai-writing (vendored skill) | `skills/avoid-ai-writing/` | Conor Bronsdon | MIT (its own copyright notice); see `skills/avoid-ai-writing/LICENSE` and https://github.com/conorbronsdon/avoid-ai-writing |
+| PHQ-2, PHQ-9, GAD-2, GAD-7 (and PHQ-4, built from PHQ-2 and GAD-2 items) | `skills/depression-screening/`, `skills/anxiety-screening/`, `skills/ultra-brief-screening/` | Pfizer Inc. | No permission required to reproduce, translate, display or distribute; https://www.phqscreeners.com |
+| K6 and K10 Psychological Distress Scales | `skills/distress-screening/` | Ronald C. Kessler, Harvard Medical School | Free to use with copyright notice and citation; https://www.hcp.med.harvard.edu/ncs/k6_scales.php |
+| DAST-10 (Drug Abuse Screening Test) | `skills/substance-screening/` (topic labels, scoring and interpretation only; no item wording) | © 1982 Harvey A. Skinner, PhD, and the Centre for Addiction and Mental Health (CAMH) | Use the official form; check CAMH's current terms, commercial use may require permission |
+| Columbia-Suicide Severity Rating Scale (C-SSRS) | `skills/suicide-screening/` (domain labels and triage logic only; no question wording or rating anchors) | The Research Foundation for Mental Hygiene, Inc. | Use the official, unaltered forms from https://cssrs.columbia.edu; check its terms for commercial or electronic use |
+| WHO-5 Well-Being Index (item wording reproduced) | `skills/wellbeing-screening/` | Psychiatric Research Unit, Mental Health Centre North Zealand / WHO | Not MIT; check current terms at https://www.psykiatri-regionh.dk/who-5/ |
+| STOPP/START criteria, version 3 (Appendix 1, reformatted) | `skills/geriatrics-tools/assets/stopp-start-v3-criteria.md` | O'Mahony D, Cherubini A, Guiteras AR, et al. Eur Geriatr Med. 2023;14(4):625-632. doi:10.1007/s41999-023-00777-y | CC BY 4.0; https://creativecommons.org/licenses/by/4.0/ |
+| WHO Child Growth Standards (2006) percentile tables, as redistributed by CDC/NCHS | `skills/pediatrics-calculators/assets/data/who/` | © World Health Organization | Not MIT; check current terms at https://www.who.int/tools/child-growth-standards; see `skills/pediatrics-calculators/assets/data/NOTICE.md` |
+| CDC 2000 Growth Charts LMS data | `skills/pediatrics-calculators/assets/data/cdc/` | US federal government (CDC/NCHS) | US federal public domain; https://www.cdc.gov/growthcharts/ |
+| Safety Planning Intervention (Stanley & Brown, 2012) | `skills/suicide-screening/references/safety-planning.md`, `skills/depression-screening/references/item-9-safety-protocol.md` (six-step concept, reworded; not the official template) | Barbara Stanley and Gregory K. Brown (authors of the template) | Official Stanley-Brown Safety Plan template: https://suicidesafetyplan.com |

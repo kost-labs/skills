@@ -1,0 +1,18 @@
+Licensing for this skill folder
+===============================
+
+SKILL.md and references/workflow-integration.md: MIT (see the repository LICENSE).
+
+references/requirements-c1-c6.md, references/requirements-c7-c12.md and
+references/ai-coding-tools.md contain material from the OWASP AI Security
+Verification Standard (AISVS) v1.0:
+
+  Source:    https://github.com/OWASP/AISVS
+  Copyright: OWASP Foundation
+  License:   Creative Commons Attribution-ShareAlike 4.0 International
+             https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: requirement text in the two requirements files is reproduced
+verbatim and regrouped by chapter. ai-coding-tools.md reproduces Appendix C
+with light rewording and added headings. These three files are distributed
+under CC BY-SA 4.0, not MIT; adaptations of them must keep that license.
