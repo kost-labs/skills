@@ -24,6 +24,15 @@ skills/<name>/SKILL.md            one folder per skill (+ references/, scripts/,
 - **Codex:** `codex plugin marketplace add kost-labs/skills` (Codex reads the Claude marketplace file)
 - **Any agent:** `npx skills add kost-labs/skills` (installs into each agent's skills folder; `npx skills update` to refresh)
 
+### Release and beta channels
+
+- **Release:** the commands above follow `main`. Each release is tagged `vX.Y.Z`.
+- **Beta (Claude Code):** `claude plugin marketplace add kost-labs/skills#dev` follows the `dev` branch, where new
+  skills land first. Both channels are named `kostlabs`, so a machine holds one: remove the `kostlabs` marketplace in
+  `/plugin` before switching.
+- **Updates:** auto-update is off by default. Run `/plugin marketplace update kostlabs`, or turn on auto-update for
+  `kostlabs` under Marketplaces in `/plugin`.
+
 ## Rules for skills in this repo
 
 - Frontmatter uses only spec fields: `name` (must equal the folder name), `description` (≤ 1024 chars, says what
