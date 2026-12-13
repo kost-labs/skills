@@ -17,6 +17,7 @@ skills/<name>/SKILL.md            one folder per skill (+ references/, scripts/,
 | `regulated-software` | fda-510k-audit, design-history-authoring, aisvs, course-authoring |
 | `dev-tools` | rework-claude-md, marketplace-manager, nextjs-migration, docusaurus-expert |
 | `clinical` | 26 clinical screening, assessment and documentation skills |
+| `creative` | adobe-firefly |
 
 ## Install
 
