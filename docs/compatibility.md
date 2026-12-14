@@ -5,13 +5,13 @@
 Each plugin was installed from a local copy of the `dev` branch into a throwaway home folder, and the skills that
 arrived were counted against the plugin's `skills/` folder (`scripts/smoke_test.sh`).
 
-| Host | Version | author (6) | medical-imaging (2) | regulated-software (4) | dev-tools (4) | clinical (26) | creative (2) |
-|---|---|---|---|---|---|---|---|
-| Claude Code | 2.1.346 | 6 | 2 | 4 | 4 | 26 | 2 |
-| Codex CLI | 0.177.4 | 6 | 2 | 4 | 4 | 26 | 2 |
-| Copilot CLI | 1.0.125 | 6 | 2 | 4 | 4 | 26 | 2 |
-| Gemini CLI | 0.73.0 | 6 | 2 | 4 | 4 | 26 | 2 |
-| npx skills | 1.11.0 | all 44 skills into `.agents/skills` | | | | | |
+| Host | Version | author (6) | medical-imaging (2) | regulated-software (3) | training (1) | dev-tools (4) | clinical (26) | creative (2) |
+|---|---|---|---|---|---|---|---|---|
+| Claude Code | 2.1.346 | 6 | 2 | 3 | 1 | 4 | 26 | 2 |
+| Codex CLI | 0.177.4 | 6 | 2 | 3 | 1 | 4 | 26 | 2 |
+| Copilot CLI | 1.0.125 | 6 | 2 | 3 | 1 | 4 | 26 | 2 |
+| Gemini CLI | 0.73.0 | 6 | 2 | 3 | 1 | 4 | 26 | 2 |
+| npx skills | 1.11.0 | all 44 skills into `.agents/skills` | | | | | | |
 
 `claude plugin validate . --strict` passed. All 44 skills pass `scripts/lint_skills.py`.
 

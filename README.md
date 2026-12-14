@@ -1,8 +1,9 @@
 # KostLabs Skills
 
-44 agent skills for writing, clinical work, medical imaging, regulated software, developer tooling and creative
-work, in the open [Agent Skills](https://agentskills.io/specification) `SKILL.md` format. One copy of each skill
-installs on Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI and any agent that `npx skills` supports.
+44 agent skills for writing, clinical work, medical imaging, regulated software, workplace training, developer
+tooling and creative work, in the open [Agent Skills](https://agentskills.io/specification) `SKILL.md` format. One
+copy of each skill installs on Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI and any agent that
+`npx skills` supports.
 
 ## Where it works
 
@@ -114,12 +115,16 @@ third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.
 | dicom-expert | DICOM data, tags, networking and tooling | |
 | orthanc-expert | The Orthanc DICOM server: config, REST API, plugins | |
 
-### regulated-software (4)
+### regulated-software (3)
 | Skill | What it does | Needs |
 |---|---|---|
 | fda-510k-audit | Audits a device-software codebase for 510(k) readiness | Shell, Python 3.9+ |
 | design-history-authoring | IEC 62304, ISO 14971 and FDA software documents | |
 | aisvs | OWASP AISVS controls built into AI/ML work | |
+
+### training (1)
+| Skill | What it does | Needs |
+|---|---|---|
 | course-authoring | Mandated workplace compliance training | |
 
 ### dev-tools (4)

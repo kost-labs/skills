@@ -20,7 +20,12 @@
     {
       "name": "regulated-software",
       "source": "./plugins/regulated-software",
-      "description": "Building regulated and safety-critical software: FDA 510(k) readiness, IEC 62304/ISO 14971 design history, OWASP AISVS AI security, compliance training."
+      "description": "Building regulated and safety-critical software: FDA 510(k) readiness, IEC 62304/ISO 14971 design history, OWASP AISVS AI security."
+    },
+    {
+      "name": "training",
+      "source": "./plugins/training",
+      "description": "Workplace training courses, especially mandated compliance training (HIPAA, OSHA and similar)."
     },
     {
       "name": "dev-tools",

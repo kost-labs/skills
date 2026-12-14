@@ -18,6 +18,7 @@ CATEGORIES = {
     "author": "Writing",
     "medical-imaging": "Healthcare",
     "regulated-software": "Compliance",
+    "training": "Education",
     "dev-tools": "Coding",
     "clinical": "Healthcare",
     "creative": "Design",
