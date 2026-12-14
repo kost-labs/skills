@@ -17,7 +17,7 @@ skills/<name>/SKILL.md            one folder per skill (+ references/, scripts/,
 | `regulated-software` | fda-510k-audit, design-history-authoring, aisvs, course-authoring |
 | `dev-tools` | rework-claude-md, marketplace-manager, nextjs-migration, docusaurus-expert |
 | `clinical` | 26 clinical screening, assessment and documentation skills |
-| `creative` | adobe-firefly |
+| `creative` | adobe-firefly, flipbook-reader (beta) |
 
 ## Install
 
@@ -56,5 +56,7 @@ MIT (see `LICENSE`), except where a skill folder carries its own license.
 Third-party instruments, standards text and datasets keep their own terms: see `THIRD_PARTY.md`.
 
 Third-party: `avoid-ai-writing` is by Conor Bronsdon, MIT (see `skills/avoid-ai-writing/LICENSE`).
+
+`flipbook-reader/assets/vendor/page-flip.browser.js` is StPageFlip by Nodlik, MIT (see `skills/flipbook-reader/assets/vendor/page-flip.LICENSE`).
 
 `aisvs/references/requirements-*.md` and `ai-coding-tools.md` contain OWASP AISVS text, © OWASP Foundation, CC BY-SA 4.0 (see `skills/aisvs/LICENSE`).

@@ -91,11 +91,12 @@
     },
     {
       "name": "creative",
-      "description": "Image generation and art direction: Adobe Firefly models, credits, references, and keeping characters consistent across a picture book or series.",
+      "description": "Image generation, art direction and sharing finished work: Adobe Firefly models, credits, references and consistent characters across a picture book or series; private flipbook reader sites for previewing a finished book.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/adobe-firefly"
+        "./skills/adobe-firefly",
+        "./skills/flipbook-reader"
       ]
     }
   ]
