@@ -1,6 +1,7 @@
 ---
 name: rework-claude-md
 description: Use when auditing, trimming, restructuring or fixing a repository's CLAUDE.md or AGENTS.md, or the user-level ~/.claude/CLAUDE.md and ~/.claude/rules — including "rework my CLAUDE.md", "my CLAUDE.md is stale/too long", "split this into .claude/rules", "audit CLAUDE.md against the repo", or after noticing the file asserts things that are no longer true. Grounds itself in the live Claude Code memory docs, verifies every claim against the actual repo, and moves path-specific content into path-scoped rules rather than deleting it.
+compatibility: Claude Code only. Reads the live Claude Code memory docs and uses its CLAUDE.md, .claude/rules and $ARGUMENTS conventions; other agents can follow it by hand for an AGENTS.md.
 ---
 
 # Reworking a repository's CLAUDE.md

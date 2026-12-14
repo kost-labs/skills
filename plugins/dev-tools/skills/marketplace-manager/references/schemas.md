@@ -1,4 +1,6 @@
-# Plugin & Marketplace Schemas
+# Claude Code Plugin & Marketplace Schemas
+
+Claude Code's formats. Other hosts' files are in `hosts.md`.
 
 Verified against code.claude.com docs, August 2026. Some fields are gated on Claude Code versions (noted); when in doubt run `claude plugin validate .` — it knows the running version's schema.
 

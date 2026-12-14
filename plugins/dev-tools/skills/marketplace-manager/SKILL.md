@@ -1,56 +1,83 @@
 ---
 name: marketplace-manager
 description: >-
-  Manage Claude Code plugins and plugin marketplaces — scaffold new plugins,
-  validate manifests, bump versions, publish releases, rename or consolidate
-  plugins across marketplaces, and maintain a multi-plugin marketplace repo.
-  Use this skill whenever the user works on a plugin.json or marketplace.json,
-  wants to package skills into a plugin, create or restructure a plugin
-  marketplace, fix plugin naming, release a new plugin version, migrate
-  plugins between repos/marketplaces, or debug why a plugin won't install or
-  update. Trigger it for phrases like "add this skill to my toolkit",
-  "publish my plugin", "bump the version", "consolidate my marketplaces",
-  or "why isn't my plugin updating".
+  Package agent skills as plugins and publish them from one git repo so they
+  install on every major agent host: Claude Code, OpenAI Codex, GitHub Copilot
+  CLI, Grok Build (formerly Cursor), Gemini CLI, and any agent through
+  npx skills. Scaffold plugins, write and validate plugin.json and
+  marketplace.json files for each host, version and release, rename or
+  consolidate plugins without stranding installs, and debug why a plugin
+  installs the wrong skills or won't update. Use whenever the user works on a
+  plugin.json or marketplace.json, packages skills into a plugin, builds or
+  restructures a skills marketplace or library repo, wants one repo to work
+  across several AI tools, or asks why a plugin won't install or update.
+compatibility: >-
+  Any agent that can read and write files. Running the validators and test
+  installs needs a shell plus the host CLIs being tested (claude, codex,
+  copilot, gemini, npx).
 ---
 
 # Marketplace Manager
 
-Claude Code plugins bundle skills, agents, hooks, MCP servers, and LSP servers; marketplaces are git-hosted catalogs (`.claude-plugin/marketplace.json`) that distribute them. This skill keeps a plugin portfolio healthy: correct manifests, disciplined versioning, and migrations that never strand installed users. Exact schemas live in `references/schemas.md`; step-by-step procedures in `references/workflows.md`.
+A **skill** is a folder with a `SKILL.md` (the open Agent Skills format). A **plugin** bundles skills, and on
+some hosts agents, hooks and MCP servers. A **marketplace** is a git repo with a catalog file listing plugins.
+Each host reads its own catalog file, but they overlap, so one repo can serve all of them. Per-host formats and
+commands are in `references/hosts.md`; Claude Code's full schema in `references/schemas.md`; step-by-step
+procedures in `references/workflows.md`.
 
-## The rules that prevent 90% of problems
+## The rules that prevent most problems
 
-1. **Versions drive updates.** If `version` is set in `plugin.json` (or the marketplace entry), users only receive updates when that string changes. Bump it on *every* release — an unbumped version with changed content is the #1 "my plugin won't update" cause. Keep one authoritative version (prefer `plugin.json`) and don't contradict it in the marketplace entry.
-2. **Names are permanent API.** Plugin and marketplace names are public (`/plugin install name@marketplace`), kebab-case, and referenced by every installed user. Never rename by editing in place — use the `renames` map (see below) so existing installs migrate automatically.
-3. **Plugins are cached copies.** Installation copies the plugin directory to `~/.claude/plugins/cache`; a plugin cannot reference files outside its own directory (`../shared` breaks). Shared content must be duplicated, symlinked, or restructured.
-4. **Validate before pushing.** `claude plugin validate .` from the marketplace root (or `/plugin validate .` inside a session) catches schema errors, bad rename chains, and unrecognized fields. Make it a pre-push habit or CI check.
-5. **Marketplace names are one-per-user.** Adding a second marketplace with the same `name` replaces the first — a reason to consolidate into one marketplace rather than one-per-repo. Avoid the reserved Anthropic names (listed in schemas.md).
+1. **One folder per plugin.** Put each plugin in `plugins/<plugin>/` with its skills in `skills/<skill>/`, and point
+   every catalog entry at that folder. Codex and Copilot CLI ignore Claude's per-entry `skills` list, so a plugin
+   whose source is the repo root installs every skill in the repo on those hosts.
+2. **Names are permanent API.** Skill, plugin and marketplace names are what users install and invoke. A skill's
+   `name` must equal its folder name. Rename only with a major version and a migration note; Claude Code also
+   honours a `renames` map in its marketplace file.
+3. **Plugins are cached copies.** Hosts copy the plugin folder; nothing may reference files outside it (`../shared`
+   breaks). Skills inside one plugin can refer to each other by name; don't rely on paths into another plugin.
+4. **Versions decide updates.** Where a manifest sets `version`, users only get changes when it changes. Either bump
+   it on every release or leave it out everywhere so installs track commits. Never set it in one file and not
+   another.
+5. **One source of truth, generated copies.** Keep `.claude-plugin/marketplace.json` as the source and generate the
+   other hosts' catalogs from it, with a check that fails when they drift.
+6. **Claim only what you tested.** List a host in the README only after a real install on that host gave the right
+   skills. Hosts change fast; date the results.
 
-## Standard repo shape (single marketplace, many plugins)
+## Standard repo shape
 
 ```
-my-marketplace/
-├── .claude-plugin/marketplace.json     # the catalog
+my-skills/
+├── .claude-plugin/marketplace.json   # Claude Code, Copilot CLI; Codex reads it as legacy
+├── .agents/plugins/marketplace.json  # Codex native catalog (generated)
+├── .cursor-plugin/marketplace.json   # Grok Build catalog (generated)
 ├── plugins/
-│   ├── toolkit-a/
-│   │   ├── .claude-plugin/plugin.json  # name, description, version, author
-│   │   └── skills/<skill-name>/SKILL.md
-│   └── toolkit-b/…
-└── README.md                           # install instructions per plugin
+│   └── toolkit-a/
+│       ├── plugin.json               # Agent Plugins manifest: Codex, Copilot, Grok Build
+│       └── skills/<skill>/SKILL.md   # also found by npx skills and gemini skills install
+├── scripts/                          # catalog builder, skill lint, smoke test
+└── README.md                         # tested-host table and install lines per host
 ```
 
-With `"metadata": {"pluginRoot": "./plugins"}` in marketplace.json, entries can use bare `"source": "toolkit-a"`. Plugins can also live in *other* repos (source type `github`/`git-subdir`) — right when a plugin has its own release cadence or contributors; relative-path plugins in one repo are simpler for a solo maintainer.
+A Claude Code manifest at `plugins/<plugin>/.claude-plugin/plugin.json` is optional: with `"strict": false` or no
+manifest, Claude Code uses the catalog entry and finds `skills/` by convention.
 
 ## Core workflows (details in references/workflows.md)
 
-- **Scaffold a plugin**: create `.claude-plugin/plugin.json` + `skills/` layout, validate, add a marketplace entry, test locally with `/plugin marketplace add ./path` + `/plugin install`.
-- **Release**: content change → bump `version` (semver) → validate → commit/tag → push. Users get it on next marketplace refresh.
-- **Rename or remove**: add to `renames` (append-only history; chains must terminate at a current name or `null`), keep the old entry mapped forever.
-- **Consolidate marketplaces**: move plugin folders into the aggregate repo, add entries, then in the *old* marketplace repo leave a tombstone marketplace.json whose entries point at the new repo via `github` sources — or document the one-time `/plugin marketplace add` switch in its README. Users of the old marketplace name need the manual switch (marketplace names can't redirect); plugin `renames` only work within a marketplace.
-- **Debug install/update failures**: check `claude plugin validate`, version pinning, source reachability, cache staleness (`/plugin marketplace update <name>`), and Claude Code version gates on newer fields (noted per-field in schemas.md).
+- **Scaffold a plugin:** folder, `plugin.json`, skills, catalog entry, regenerate the other catalogs, validate,
+  test-install on each host you claim.
+- **Release:** validate, run the smoke test, merge to the release branch, tag `vX.Y.Z` (major for renames or
+  removals, minor for new skills, patch for fixes).
+- **Rename or remove:** major version, `renames` entry for Claude Code, a README migration note for other hosts.
+- **Consolidate marketplaces:** move plugin folders into one repo; old repos keep a README pointing at the new one.
+- **Debug:** wrong skills installed, nothing installed, stale copy: see the table in workflows.md.
 
-## Judgment notes
+## Skill portability checks
 
-- Marketplace entries can carry `category`, `tags`, `keywords`, `displayName` — cheap discoverability; fill them once per plugin.
-- Write each plugin's skill descriptions as if competing for triggering (they are) — that's skill-creator territory; this skill owns the packaging around it.
-- License field is SPDX (`MIT`); include it, plus `repository`, so provenance survives the cache copy.
-- Treat marketplace.json like a public API surface in reviews: a typo in a name ships to every user who adds the marketplace.
+Before publishing, each `SKILL.md` should:
+- use only the spec frontmatter keys (`name`, `description`, `license`, `compatibility`, `metadata`,
+  `allowed-tools`), with string values under `metadata`;
+- keep `description` at or under 1024 characters and say what the skill does and when to use it;
+- stay under 500 lines, with long material in `references/`;
+- avoid host-only syntax (such as `$ARGUMENTS` or a host's tool names) unless `compatibility` names that host;
+- say "the agent" rather than one product's name, and give a fallback where it relies on sub-agents or browsers;
+- name anything it needs (a CLI, Python, an account) in `compatibility`.
