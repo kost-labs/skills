@@ -14,6 +14,10 @@ description: >-
   prompts, use reference images or Elements, build a character sheet, or keep
   illustrations consistent from page to page, even if they only say "make the
   art for my book" and Firefly is their tool.
+compatibility: >-
+  Any agent. Generating images needs a Firefly or Creative Cloud plan and either a browser
+  tool the user signs in to, Firefly Services API credentials, or Adobe's Run-Workflow MCP.
+  Without those, the skill still plans prompts, settings and series for the user to run.
 metadata:
   version: "0.3.0"
   facts-checked: "2026-12-13"
@@ -32,7 +36,7 @@ Model lists, credit prices and promotions change every few weeks. Every fact in 
 
 | Need | File |
 |---|---|
-| Ways in: web app in a browser, Firefly Services API, MCP servers, Adobe's Claude connector, Photoshop and Boards | `references/connections.md` |
+| Ways in: web app in a browser, Firefly Services API, MCP servers, Adobe's "Adobe for creativity" connector, Photoshop and Boards | `references/connections.md` |
 | **Driving the web app**: the two image pages, the Generative settings popover, the right Generate button, one image per step, Elements, downloads | `references/web-app.md` |
 | Both model pickers, what each model is good at, credits per image, promotions | `references/models-and-credits.md` |
 | **Per-model settings tables for both pages** (aspect ratios, resolution, quality, reference limits, toggles), style panels, effects, Edit with prompt, fill, remove, expand, upscale, print math | `references/settings-and-references.md` |
@@ -47,7 +51,7 @@ Model lists, credit prices and promotions change every few weeks. Every fact in 
 | A person with a Firefly or Creative Cloud plan, any model | **Firefly web app** (firefly.adobe.com), driven in the user's signed-in browser or by the user | The only route to every partner model and every setting. Agents drive it with browser tools. |
 | A company with Firefly Services (API) credentials | **Firefly Services API** (`firefly-api.adobe.io`) | Adobe's own Firefly models, sizes, style and structure references, fill, expand, upscale. Partner models aren't documented on the API. |
 | A company with Firefly Creative Production | **Run-Workflow MCP** (Adobe hosted, works in Claude Code, Claude Desktop, Cursor) | Runs saved Firefly workflows, including generating or modifying images. |
-| Claude with Adobe's "Adobe for creativity" connector | Editing, resizing, Express templates, photo batches | **Cannot generate new Firefly images** (Adobe community manager, Aug 31, 2026). Good for the after-steps. |
+| An agent with Adobe's "Adobe for creativity" connector (offered in Claude) | Editing, resizing, Express templates, photo batches | **Cannot generate new Firefly images** (Adobe community manager, Aug 31, 2026). Good for the after-steps. |
 | Generative Fill inside a layered file | Photoshop | Partner models are available in Generative Fill. |
 
 Details, auth and gotchas: `references/connections.md`.

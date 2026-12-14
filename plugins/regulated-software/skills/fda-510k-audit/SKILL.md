@@ -1,5 +1,6 @@
 ---
 name: fda-510k-audit
+compatibility: Needs Python 3.9+ for scripts/scan-repo.py (standard library only) and read access to the codebase being audited. Any agent that can run shell commands.
 description: Use when auditing a medical-device software codebase for FDA 510(k) submission readiness, checking regulatory documentation and engineering evidence against FDA software guidance, or finding gaps in design controls, IEC 62304, ISO 14971, cybersecurity (SBOM, §524B), QMSR, human factors, or labeling. Keywords - 510(k), SaMD, premarket submission, substantial equivalence, device software functions, gap analysis.
 ---
 
@@ -20,7 +21,7 @@ requirements, find documentation/process/engineering gaps, or prepare for a subm
 - `references/00-device-profile-guide.md` — read FIRST; how to classify the device and set audit depth.
 - `references/01-regulatory-strategy.md` … `10-labeling.md` — one regulatory domain each. Read the
   domain file when auditing that domain.
-- `codebase-evidence-map.md` — where engineering evidence lives and how to read `evidence-index.json`.
+- `references/codebase-evidence-map.md` — where engineering evidence lives and how to read `evidence-index.json`.
 - `templates/` — output scaffolds (device profile, checklist, report, backlog).
 - `scripts/scan-repo.py` — run to collect repo evidence.
 
@@ -36,7 +37,8 @@ Paste this checklist into your working notes and complete it in order:
 - [ ] 3. **Audit domains 01–10.** For each domain, read its reference file and compare its
       "Required artifacts" against the device profile (for depth), `evidence-index.json`, and the repo.
       Record each item as a row in `templates/traceability-checklist.md` (Status + Severity). Domains
-      are independent and may be delegated to parallel subagents.
+      are independent: delegate them to parallel sub-agents where your tool has them, otherwise work
+      through them one at a time.
 - [ ] 4. **Score.** Roll up per-domain readiness into the checklist Summary table.
 - [ ] 5. **Write the gap report** from the checklist using `templates/gap-report.md`; embed
       `references/disclaimer.md` at the top.

@@ -8,7 +8,7 @@ The fullest route: every Adobe and partner model, every setting, Generation hist
 
 - **Who:** anyone with an Adobe account; paid Firefly or Creative Cloud Pro plans get monthly generative credits (Firefly Standard 2,000, Pro 4,000, Pro Plus 10,000; Adobe community post, Nov 30, 2026). *Verified.*
 - **Standard features** (Text to Image on Adobe models, Generative Fill, Generative Expand and others) are unlimited on paid Firefly plans; **premium features** (partner models, video, audio) spend credits. *Verified (same post).*
-- **Agent access:** there is no public consumer API for the web app. An agent drives it through a browser: the user's own signed-in browser (for example Claude in Chrome) or a cloud browser the user signs in to. *Verified in use, Dec 2026.*
+- **Agent access:** there is no public consumer API for the web app. An agent drives it through a browser: the user's own signed-in browser (for example a browser extension such as Claude in Chrome, or the host's own browser tool) or a cloud browser the user signs in to. *Verified in use, Dec 2026.*
 - **Signed out:** both image pages and their settings (model picker, every dropdown, reference menus) work without a sign-in, so an agent can check settings without the user. Credit costs and generating need a sign-in. *Verified Dec 13, 2026.*
 - **Gotchas seen in use (Dec 2026):**
   - Uploading a reference from the device opens a file chooser every time. After the first upload the image sits in Generation history; add it from there where the reference picker offers it (it did for Nano Banana Pro when signed in; the signed-out picker shows only "Your device").

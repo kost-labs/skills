@@ -1,6 +1,6 @@
 # Deploying a flipbook to Vercel
 
-Run these on the user's own computer (Claude Code in a terminal), where the `vercel` and `gh` CLIs are signed in.
+Run these on the user's own computer, from a terminal agent or by hand, where the `vercel` and `gh` CLIs are signed in.
 Cloud sessions and chat connectors usually can't create GitHub repos or Vercel projects, so hand the user these
 steps, or run them yourself when you're in their terminal. Below, `SITE` is the folder the build script made and
 `PROJECT` is its name.

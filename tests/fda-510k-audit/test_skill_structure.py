@@ -1,11 +1,11 @@
-# .claude/skills/fda-510k-audit/scripts/tests/test_skill_structure.py
+# tests/fda-510k-audit/test_skill_structure.py
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parents[2]  # .../fda-510k-audit
+SKILL = Path(__file__).resolve().parents[2] / "plugins/regulated-software/skills/fda-510k-audit"
 
 def test_required_files_present():
     must = [
-        "SKILL.md", "codebase-evidence-map.md",
+        "SKILL.md", "references/codebase-evidence-map.md",
         "templates/device-profile.md", "templates/traceability-checklist.md",
         "templates/gap-report.md", "templates/remediation-backlog.md",
         "scripts/scan-repo.py", "references/disclaimer.md",

@@ -1,7 +1,7 @@
 import importlib.util
 from pathlib import Path
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scan-repo.py"
+SCRIPT = Path(__file__).resolve().parents[2] / "plugins/regulated-software/skills/fda-510k-audit/scripts/scan-repo.py"
 
 def load():
     spec = importlib.util.spec_from_file_location("scan_repo", SCRIPT)

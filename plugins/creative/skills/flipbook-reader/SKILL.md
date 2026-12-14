@@ -14,6 +14,11 @@ description: >-
   preview link, a "book flipper" or a page-turn reading mode, or wants to
   update or take down one made earlier, even if they only say "send friends a
   link to read my book".
+compatibility: >-
+  Needs a shell with Python 3 and Pillow (plus poppler or PyMuPDF for PDF input) to build the
+  site, and the vercel and gh CLIs signed in on the user's computer to deploy. Works in any
+  terminal agent (Claude Code, Codex, Copilot CLI, Gemini CLI, Grok Build); chat-only apps can
+  build the site but hand the deploy steps to the user.
 metadata:
   version: "0.1.0"
   status: beta
@@ -73,8 +78,8 @@ python3 <skill>/scripts/build_flipbook.py \
 ```
 
 It prints JSON with the project, GUID, final URL and page counts. Needs Python 3 with Pillow; PDF input also needs
-poppler's `pdftoppm` or PyMuPDF. On a Mac without them, ask before installing (`brew install poppler`,
-`python3 -m pip install Pillow`), since that changes the user's machine.
+poppler's `pdftoppm` or PyMuPDF. Without them, ask before installing (`brew install poppler` on a Mac, `apt install poppler-utils` on
+Debian or Ubuntu, `python3 -m pip install Pillow` anywhere), since that changes the user's machine.
 
 Options worth knowing: `--no-recto-start` (don't add the blank inside the front cover), `--long-side` (default 1200 px;
 raise to 1600 for text-heavy pages), `--quality` (JPEG, default 82), `--bg --glow --fg --paper` (colours, default a
@@ -115,4 +120,3 @@ confirm the names with them first.
   matters to a reader.
 - No analytics, comments or password by default.
 - Chat apps cache previews: after changing the cover, an old link may keep its old card for a while.
-- Scriptorium integration (a reading mode inside the writing platform) is planned and not part of this skill yet.
