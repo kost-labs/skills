@@ -1,5 +1,5 @@
 ---
-name: course-authoring
+name: compliance-training-authoring
 description: >-
   Design and write workplace training courses — especially mandated compliance
   training (HIPAA, OSHA bloodborne pathogens, hazard communication, harassment
@@ -14,7 +14,7 @@ description: >-
   policy document into a course."
 ---
 
-# Course Authoring
+# Compliance Training Authoring
 
 This skill builds training that does two jobs at once: actually teaches (adults, at work, with no patience for filler) and survives scrutiny (a regulator or auditor asking "show me your training program"). Compliance training has a bad reputation precisely because most of it does neither; the goal here is training that does both without becoming expensive to build or maintain.
 

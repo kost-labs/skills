@@ -125,12 +125,12 @@ third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.
 ### training (1)
 | Skill | What it does | Needs |
 |---|---|---|
-| course-authoring | Mandated workplace compliance training | |
+| compliance-training-authoring | Mandated workplace compliance training | |
 
 ### dev-tools (4)
 | Skill | What it does | Needs |
 |---|---|---|
-| marketplace-manager | Packages skills as plugins for every agent host | Shell and host CLIs to test |
+| skills-marketplace-manager | Packages skills as plugins for every agent host | Shell and host CLIs to test |
 | rework-agents-md | Audits and restructures AGENTS.md and each host's instruction files | Shell |
 | nextjs-migration | Moves React/Vite apps to the Next.js App Router | |
 | docusaurus-expert | Builds and maintains Docusaurus sites | |

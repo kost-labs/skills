@@ -1,5 +1,5 @@
 ---
-name: marketplace-manager
+name: skills-marketplace-manager
 description: >-
   Package agent skills as plugins and publish them from one git repo so they
   install on every major agent host: Claude Code, OpenAI Codex, GitHub Copilot
@@ -17,7 +17,7 @@ compatibility: >-
   copilot, gemini, npx).
 ---
 
-# Marketplace Manager
+# Skills Marketplace Manager
 
 A **skill** is a folder with a `SKILL.md` (the open Agent Skills format). A **plugin** bundles skills, and on
 some hosts agents, hooks and MCP servers. A **marketplace** is a git repo with a catalog file listing plugins.
