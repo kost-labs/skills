@@ -30,7 +30,6 @@ Before this layout (every plugin's source was the repo root), Codex and Copilot 
 
 | Skill | Limit |
 |---|---|
-| rework-claude-md | Claude Code only (uses `$ARGUMENTS` and Claude Code's memory files) |
 | flipbook-reader | Needs a shell, Python 3 with Pillow, and the Vercel and GitHub CLIs to deploy |
 | fda-510k-audit | Needs a shell and Python 3.9+ to map the codebase |
 | adobe-firefly | Generating needs a Firefly plan and a browser tool, API keys or Adobe's MCP |

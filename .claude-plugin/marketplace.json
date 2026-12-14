@@ -29,7 +29,7 @@
     },
     {
       "name": "dev-tools",
-      "description": "Developer tooling: CLAUDE.md/agent-instruction rework, plugin marketplaces, Vite-to-Next.js migration, Docusaurus sites.",
+      "description": "Developer tooling: AGENTS.md and agent-instruction rework for every host, plugin marketplaces, Vite-to-Next.js migration, Docusaurus sites.",
       "source": "./plugins/dev-tools"
     },
     {

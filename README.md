@@ -86,7 +86,7 @@ dicom-expert skill"). To confirm an install, ask the agent to list its skills, o
 
 ## Skills
 
-"Needs" lists anything beyond a chat with the agent. Skills marked **Claude Code only** use Claude Code features.
+"Needs" lists anything beyond a chat with the agent. Every skill works on every tested host.
 
 ### author (6)
 | Skill | What it does | Needs |
@@ -131,7 +131,7 @@ third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.
 | Skill | What it does | Needs |
 |---|---|---|
 | marketplace-manager | Packages skills as plugins for every agent host | Shell and host CLIs to test |
-| rework-claude-md | Audits and restructures CLAUDE.md files | **Claude Code only** |
+| rework-agents-md | Audits and restructures AGENTS.md and each host's instruction files | Shell |
 | nextjs-migration | Moves React/Vite apps to the Next.js App Router | |
 | docusaurus-expert | Builds and maintains Docusaurus sites | |
 
