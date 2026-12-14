@@ -1,5 +1,5 @@
 ---
-name: "geriatrics-tools"
+name: geriatric-assessment
 description: "Use when assessing medication appropriateness in older adults or screening for delirium or cognitive impairment. Includes STOPP/START v3, 4AT delirium screen, and Mini-Cog."
 ---
 

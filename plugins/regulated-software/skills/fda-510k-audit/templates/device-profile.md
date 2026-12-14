@@ -18,6 +18,7 @@
 - Product code(s) + regulation number: <fill — verify in FDA Product Classification DB>
 - Predicate device(s) (K-number, name): <fill or "TBD">
 - 510(k) type (Traditional / Special / Abbreviated): <fill>
+- Submission format: eSTAR via CDRH Portal (version: <fill — check FDA's eSTAR page for the current version>)
 
 ## Software risk scaling
 - Documentation Level (Basic / Enhanced) + rationale: <fill — pre-mitigation risk of death/serious injury?>

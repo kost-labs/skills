@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the ISO 14971:2019 risk management process as applied to device software submissions, including the integration of security risk (TIR57 / SW96) into the safety Risk Management File, and provides a checklist of required artifacts.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -25,10 +25,10 @@
 
 | Standard | Status |
 |----------|--------|
-| **ISO 14971:2019** (3rd edition) | FDA-recognized. Verify the current recognition number and recognized edition at the FDA Recognized Consensus Standards Database before citing. FDA recognized the 2019 edition approximately January 14, 2020; conformity to the 2007 edition was accepted through December 25, 2022. |
+| **ISO 14971:2019** (3rd edition) | FDA-recognized as ANSI/AAMI/ISO 14971:2019, recognition number **5-125** (complete standard; date of entry 2019-12-23; checked 2026-12). Re-verify the recognition number and recognized edition at the FDA Recognized Consensus Standards Database before citing. The end date for accepting conformity to the 2007 edition (stated in earlier versions of this file as December 25, 2022) was not re-checked in 2026-12. |
 | **ISO/TR 24971:2020** | Companion technical report providing guidance on the application of ISO 14971. Not a standard for conformity; used for interpretive guidance. |
 | **AAMI TIR57:2016(R2023)** | Technical information report on security risk management for medical devices; mirrors the ISO 14971 structure for cybersecurity threats and vulnerabilities. Not a standard for conformity; referenced for security risk methodology. |
-| **ANSI/AAMI SW96:2023** | Full consensus standard for security risk management in medical devices; FDA recognized November 7, 2023. As of that recognition, TIR57 and TIR97 are supplementary. Verify current recognition number and status live. |
+| **ANSI/AAMI SW96:2023** | Full consensus standard for security risk management in medical devices ("Security risk management for device manufacturers"); FDA recognition number **13-131** (complete standard; date of entry 2023-10-09; checked 2026-12). TIR57 and TIR97 are supplementary. Re-verify the recognition number and status live before citing. |
 
 FDA requires the June 2023 software guidance element VI.C to reference an FDA-recognized ISO 14971 (see `02-software-documentation.md`).
 
@@ -189,7 +189,7 @@ Security risk management mirrors the ISO 14971 process but uses a different like
 - **Confidentiality, integrity, and availability** impacts in addition to patient safety harm
 - Assumes a threat agent will attempt exploitation; focus is on reducing exploitability and impact
 
-ANSI/AAMI SW96:2023 is the current FDA-recognized consensus standard for security risk management (recognition November 7, 2023; verify the current recognition number live).
+ANSI/AAMI SW96:2023 is the current FDA-recognized consensus standard for security risk management (recognition 13-131, entered 2023-10-09; re-verify live before citing).
 
 ### When Security Risk Affects Safety
 
@@ -214,7 +214,7 @@ The security risk assessment must identify any security threat pathway that coul
 - [ ] **Overall residual risk evaluation** — holistic judgment that the combined residual risks are acceptable considering device benefits; documented as a distinct conclusion from per-hazard evaluation. _Cite: ISO 14971:2019, Clause 8._
 - [ ] **Risk management report** — pre-release summary confirming plan implementation, hazard completeness, and acceptable overall residual risk; signed by appropriate responsible individuals. _Cite: ISO 14971:2019, Clause 9._
 - [ ] **Production and post-production plan** — identifies information sources, review frequency, criteria for re-entering the risk management process, and actions when new hazards are identified post-market. _Cite: ISO 14971:2019, Clause 10._
-- [ ] **Security risk records (TIR57 / SW96) — duplicated into safety RMF** — security risk analysis (threats, vulnerabilities, exploitability) integrated with the safety RMF for all security threat pathways that could result in patient harm; not transferred, duplicated. _Cite: AAMI TIR57:2016(R2023); ANSI/AAMI SW96:2023 (verify current recognition number live)._
+- [ ] **Security risk records (TIR57 / SW96) — duplicated into safety RMF** — security risk analysis (threats, vulnerabilities, exploitability) integrated with the safety RMF for all security threat pathways that could result in patient harm; not transferred, duplicated. _Cite: AAMI TIR57:2016(R2023); ANSI/AAMI SW96:2023 (FDA recognition 13-131; re-verify live)._
 
 ---
 

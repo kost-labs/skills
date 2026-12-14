@@ -31,9 +31,12 @@ themeConfig: {
     indexName: 'YOUR_INDEX',
     contextualSearch: true,          // keep true: filters by version + language facets
     searchPagePath: 'search',
+    // askAi: 'YOUR_ASK_AI_ASSISTANT_ID',   // optional, DocSearch v4 only (see below)
   },
 },
 ```
+
+**DocSearch v4 and Ask AI (Docusaurus 3.9+)**: `@docusaurus/theme-search-algolia` 3.10.2 accepts `@docsearch/react` `^3.9.0 || ^4.3.2`. DocSearch v4 is opt-in — existing v3 sites upgrade the package (`npm update @docsearch/react`) and can also stay on v3. DocSearch 5.x is published on npm but is outside that range, so don't install it on a 3.x site. Ask AI is off by default even on v4: create an Ask AI assistant on an Algolia index that has it enabled, then set `themeConfig.algolia.askAi` either to the assistant ID string or to an object `{assistantId, indexName, apiKey, appId, suggestedQuestions}` (`suggestedQuestions` defaults to `false`; suggested questions need 3.10's DocSearch 4.x support). Other options worth knowing: `externalUrlRegex`, `replaceSearchResultPathname`, `searchParameters`, `insights` (default `false`).
 
 If results go missing, check the index has the facets `docusaurus_tag`, `language`, `version`, `type` — misconfigured crawlers are the #1 support issue. If not using the classic preset, install `@docusaurus/theme-search-algolia`.
 

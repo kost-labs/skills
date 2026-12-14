@@ -36,8 +36,8 @@ The pattern for retiring a separate backend service:
 ## Runtime choices
 
 - Node runtime (default): full Node APIs — right default for DB access and SDKs.
-- Edge runtime: opt-in per route; fast cold starts, limited APIs — use for lightweight personalization/redirect logic, not for heavy SDKs.
-- Function limits (duration/memory) vary by plan; long-running work (report generation, imports) belongs in background jobs (queue + cron route handler), not a request.
+- Edge runtime: opt-in per route; fast cold starts, limited APIs — use for lightweight personalization/redirect logic, not for heavy SDKs. `proxy.ts` (the Next 16 replacement for `middleware.ts`) always runs on Node.js; only the deprecated `middleware.ts` can still run on edge.
+- Function limits (duration/memory) vary by plan and change over time — check Vercel's current limits docs rather than relying on remembered numbers. Long-running work (report generation, imports) belongs in background jobs (queue + cron route handler), not a request.
 
 ## Pitfall catalog
 
@@ -51,5 +51,10 @@ The pattern for retiring a separate backend service:
 | API route works locally, 504 on Vercel | Exceeds function duration (long work) → background job; or unpooled DB connections exhausting limits |
 | Cookies/auth broke after unification | Cross-origin assumptions (CORS, SameSite=None) no longer apply → same-origin cookie settings, drop CORS layer |
 | `useSearchParams`/`usePathname` build error | Used in a server component, or missing `<Suspense>` boundary during static generation → move to client component / wrap in Suspense |
-| Slow builds after leaving Vite | Expected delta is small with Turbopack; big regressions usually mean huge client bundles — check `'use client'` creep pulling everything clientside |
+| Slow builds after leaving Vite | Expected delta is small with Turbopack (16.5 made cold builds notably faster); big regressions usually mean huge client bundles — check `'use client'` creep with `next build --analyze` (16.5+) |
+| `next build` fails: webpack config found | Next 16 builds with Turbopack and refuses a custom `webpack()` config (often added by a plugin) → move it to `turbopack` options, or build with `--webpack` |
+| `next lint` not found / lint no longer runs in build | Removed in Next 16 → ESLint CLI with flat `eslint.config.mjs` + `eslint-config-next`, or Biome; add a separate CI lint step |
+| `<Image>` 400s or blurry after adopting `next/image` | Next 16 defaults: `qualities: [75]`, local `src` with a query string needs `images.localPatterns` (`search`), local-IP sources blocked → list qualities/patterns in next.config |
+| Edge-runtime error in `proxy.ts` | Proxy is Node.js-only → keep edge logic in `middleware.ts` (deprecated) or move it to Node |
+| No route sizes in `next build` output | Removed in Next 16 → `next build --analyze` (16.5+), Lighthouse, Vercel Analytics |
 | React Router links full-page reload during coexistence | Mixed `next/link` vs `react-router` `<Link>` across the boundary → keep each router's links within its own territory until cutover |

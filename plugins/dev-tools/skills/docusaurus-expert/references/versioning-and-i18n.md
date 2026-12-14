@@ -95,7 +95,7 @@ Add `{type: 'localeDropdown', position: 'right'}` to the navbar. Untranslated pa
 
 ## i18n best practices
 
-- Run `write-heading-ids` before translating so anchors stay stable across languages.
+- Run `write-heading-ids` (with `--syntax mdx-comment` for MDX content) before translating so anchors stay stable across languages.
 - Translate the `code.json` + navbar/footer JSON first — a fully-chromed UI with fallback content beats a half-translated mess.
 - Git-based translation (checked-in markdown copies) suits small teams; for ongoing translation at scale, use Crowdin or a similar TMS synced to the `i18n/` tree.
 - Each locale multiplies build time; use `--locale` in dev and consider per-locale deployments for very large sites.

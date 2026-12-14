@@ -83,7 +83,10 @@ Primary evidence in the repo:
 - `evidence_dirs.quality` → a top-level `quality/` folder may contain SOPs, NCRs, CAPA records,
   or audit trails.
 - `evidence_dirs.regulatory` → submission-ready QMS documentation.
-- Release tags and CI gate approvals provide an electronic change-control trail.
+- Release tags and CI gate approvals provide an electronic change-control trail (design change
+  records under ISO 13485:2016 Clause 7.3.9) and, per released version, production/release records
+  (formerly called the DHR). Design documents found here belong to the design and development file
+  (formerly DHF); see `06-quality-system.md`.
 
 ---
 

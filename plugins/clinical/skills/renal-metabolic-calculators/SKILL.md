@@ -1,5 +1,5 @@
 ---
-name: "renal-metabolic"
+name: renal-metabolic-calculators
 description: "Use when calculating renal function estimates, electrolyte corrections, acid-base physiology metrics, lipid estimates, or BMI. Includes CKD-EPI 2021, Cockcroft-Gault, anion gap, Winters formula, A-a gradient, Friedewald LDL, and related tools."
 ---
 

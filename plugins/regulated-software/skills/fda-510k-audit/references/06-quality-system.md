@@ -1,8 +1,8 @@
-# Quality System — Design Controls and Documentation
+# Quality System — Design and Development Controls and Documentation
 
-**Purpose:** Describes 21 CFR 820.30 design controls as updated by the Quality Management System Regulation (QMSR), the relationship between DHF, DMR, and DHR, and the requirements traceability matrix, providing a checklist of required artifacts for a 510(k) submission.
+**Purpose:** Describes FDA's design and development requirements under the Quality Management System Regulation (QMSR) — 21 CFR 820.10(c), which applies ISO 13485:2016 Clause 7.3 — the ISO 13485 files and records that replaced the DHF, DMR, and DHR, and the requirements traceability matrix, providing a checklist of required artifacts for a 510(k) submission.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -10,11 +10,11 @@
 
 1. [Governing Regulation and Standards](#1-governing-regulation-and-standards)
 2. [QMSR Transition](#2-qmsr-transition)
-3. [Design Controls — 21 CFR 820.30 Overview](#3-design-controls--21-cfr-82030-overview)
-4. [Design Control Subsections (b)–(j)](#4-design-control-subsections-bj)
-5. [DHF, DMR, and DHR — Definitions and Distinctions](#5-dhf-dmr-and-dhr--definitions-and-distinctions)
+3. [Design and Development — 21 CFR 820.10(c) Overview](#3-design-and-development--21-cfr-82010c-overview)
+4. [Design and Development Sub-clauses 7.3.2–7.3.10](#4-design-and-development-sub-clauses-732-7310)
+5. [Design and Development File, Medical Device File, and Records (formerly DHF, DMR, DHR)](#5-design-and-development-file-medical-device-file-and-records-formerly-dhf-dmr-dhr)
 6. [Requirements Traceability Matrix](#6-requirements-traceability-matrix)
-7. [ISO 13485:2016 Alignment](#7-iso-134852016-alignment)
+7. [ISO 13485:2016 Alignment and the Former 820.30](#7-iso-134852016-alignment-and-the-former-82030)
 8. [Required artifacts](#8-required-artifacts)
 
 ---
@@ -23,107 +23,103 @@
 
 | Source | Status |
 |--------|--------|
-| **21 CFR 820.30** | Design controls regulation; retained and cross-referenced under QMSR. Verify current eCFR text at `ecfr.gov` before citing. |
-| **QMSR (Quality Management System Regulation)** | Final rule published February 2, 2024 (89 FR 7496, FR Doc 2024-01709); **compliance required February 2, 2026**. Incorporates ISO 13485:2016 by reference and renames Part 820. |
-| **ISO 13485:2016** | Quality management systems — requirements for regulatory purposes; incorporated into QMSR. FDA-recognized — verify recognition number live at the FDA Recognized Consensus Standards Database. |
+| **QMSR (Quality Management System Regulation), 21 CFR Part 820** | Final rule published February 2, 2024 (89 FR 7496, FR Doc 2024-01709); **effective February 2, 2026**. Incorporates ISO 13485:2016 by reference (and clause 3 of ISO 9000:2015 for terms and definitions). Where an ISO 13485 clause conflicts with the FD&C Act or FDA regulations, the statute and regulations control. |
+| **21 CFR 820.10(c)** | Design and development requirements: manufacturers of Class II and Class III devices, and of the Class I devices listed there (including **devices automated with computer software**), must meet ISO 13485:2016 Clause 7.3 and its sub-clauses. This keeps the scope of the former 820.30(a). |
+| **ISO 13485:2016** | Quality management systems — requirements for regulatory purposes; incorporated by reference into Part 820. Clause 7.3 ("Design and development") is the operative design-control text. |
+| **Former 21 CFR 820.30** | The pre-2026 QS regulation's design controls section. **No longer in effect** as of February 2, 2026. Cite it only when describing legacy records or older FDA documents. |
+
+> **Source note:** The agent could not read the codified eCFR text of Part 820 directly. The statements above come from FDA's QMSR page, FDA's QMSR design and development presentation (fda.gov/media/189041), and the preamble of FR Doc 2024-01709. Confirm exact codified wording in the current 21 CFR Part 820 before quoting it in a submission.
 
 ---
 
 ## 2. QMSR Transition
 
-The QMSR final rule, effective February 2, 2026, harmonizes Part 820 with ISO 13485:2016. Key changes affecting design controls documentation:
+The QMSR final rule, effective February 2, 2026, harmonizes Part 820 with ISO 13485:2016. Key changes affecting design documentation:
 
 - The QSIT (Quality System Inspection Technique) was withdrawn; the compliance program is now QMSR Compliance Program 7382.850.
-- Design controls under 820.30 are retained as FDA-specific requirements cross-referenced in the QMSR structure.
-- ISO 13485:2016 Clause 7.3 ("Design and development") is the international counterpart to 820.30. Under QMSR, manufacturers may satisfy FDA design control requirements through conformance to ISO 13485:2016 where provisions align.
-- FDA-specific retained provisions include: 820.1 (scope), 820.3 (definitions), 820.7 (incorporation by reference), 820.10 (cross-references to MDR Part 803, corrections/removals Part 806, tracking Part 821, UDI Part 830), 820.35 (records — control of records; note that complaint-handling under QMSR is incorporated via ISO 13485:2016 Clause 8.2.2 rather than governed directly by 820.35), and 820.45 (labeling and packaging controls). **This retained-provision list is drawn from secondary analysis of the QMSR final rule; confirm the exact retained sections and their scope against the amended 21 CFR Part 820 (effective Feb 2, 2026) in the eCFR before relying on it.**
+- **The former 820.30 design controls section is gone.** Design and development requirements now come from **21 CFR 820.10(c)**, which applies ISO 13485:2016 Clause 7.3 and its sub-clauses to Class II and III devices and the listed Class I devices (including devices automated with computer software).
+- 21 CFR 820.10(a) requires the manufacturer to document a QMS that complies with the applicable requirements of ISO 13485:2016.
+- Risk management runs throughout the QMSR via ISO 13485 (the preamble cites Clauses 4.1, 7.1, 7.3, 7.4, 7.5, 7.6, and 8.2); Clause 7.3.3 requires design inputs to account for risk management outputs.
+- The QS record types **DHF, DMR, and DHR were removed as defined terms**; their content is now largely required by ISO 13485 (see Section 5).
+- FDA-specific provisions that remain in Part 820 include scope, definitions, incorporation by reference, 820.10 (QMS requirements, cross-references to other FDA parts, and the design and development scope), 820.35 (control of records), and 820.45 (labeling and packaging controls). **This list is partly drawn from secondary analysis of the final rule; confirm the exact sections and their scope against the current 21 CFR Part 820 before relying on it.**
+- Devices under an investigational device exemption are **not** exempt from the design and development requirements under 820.10(c) (FDA QMSR page).
 
-> **Live verification:** Verify the exact scope of QMSR-retained FDA-specific provisions against the current eCFR and the QMSR landing page at `fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr` before relying on any provision for submission purposes.
-
----
-
-## 3. Design Controls — 21 CFR 820.30 Overview
-
-21 CFR 820.30 requires manufacturers to establish and maintain design controls for **Class II and Class III devices**, and for certain Class I devices, to ensure that specified design requirements are met. Design controls apply throughout the design and development phase and must be documented in the **Design History File (DHF)**.
-
-A Special 510(k) relies explicitly on design controls as the primary evidence of substantial equivalence for own-device modifications (per the Special 510(k) Program guidance, September 13, 2019). For Traditional and Abbreviated 510(k)s, design controls documentation supports the performance and safety claims in the submission.
+> **Live verification:** Check the QMSR landing page at `fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr` and its FAQ before relying on any provision for submission purposes.
 
 ---
 
-## 4. Design Control Subsections (b)–(j)
+## 3. Design and Development — 21 CFR 820.10(c) Overview
 
-The subsections of 820.30 establish sequential, documented phases of design and development:
+Under 21 CFR 820.10(c), manufacturers of **Class II and Class III devices**, and of the Class I devices listed there (for software: **devices automated with computer software**), must meet ISO 13485:2016 **Clause 7.3** design and development requirements. Design and development records are kept in the **design and development file** (ISO 13485:2016, Clause 7.3.10) — the record many teams still call the Design History File (DHF).
 
-### (b) Design and Development Planning
-
-Each manufacturer must establish and maintain plans that describe or reference the design and development activities, define responsibilities, and identify interfaces between different groups or activities. Plans must be reviewed, updated, and approved as design and development evolves.
-
-### (c) Design Input
-
-Requirements relating to a device, including functional, performance, and safety requirements, must be documented and approved by a designated individual. Incomplete, ambiguous, or conflicting requirements must be resolved before design work proceeds. Design inputs form the baseline for verification.
-
-### (d) Design Output
-
-Design outputs are the results of each design phase and the total finished design — typically specifications, drawings, procedures, and work instructions. Outputs must be documented before release and must:
-- Meet design input requirements
-- Contain acceptance criteria
-- Identify design outputs critical to proper functioning and safety
-
-### (e) Design Review
-
-Formal documented reviews of design results must be planned and conducted at appropriate stages. Each review must include:
-- At least one individual who does not have direct responsibility for the stage being reviewed (**independent reviewer requirement**)
-- Representatives from all functions concerned with the design stage
-- A specialist if needed
-
-Results and any follow-up actions must be documented in the DHF.
-
-### (f) Design Verification
-
-Verification must confirm that the design output meets the design input requirements. Verification methods, results, and conclusions must be documented. Verification is distinct from validation — it answers "did we build the design correctly?" not "did we build the right device?"
-
-### (g) Design Validation
-
-Validation must ensure that devices conform to defined user needs and intended uses. Validation must include:
-- Testing under actual or simulated use conditions using **initial production units**, lots, or batches
-- Results documented and approved
-- **Software validation and risk analysis** where applicable (explicitly required under 820.30(g))
-
-> **Software validation:** For device software functions, software validation under 820.30(g) includes functional testing, performance testing, and the integration of risk analysis results (ISO 14971) into the validation conclusion. The June 2023 software guidance (Docket FDA-2021-D-0775) provides detailed expectations for software documentation submitted to FDA.
-
-### (h) Design Transfer
-
-Procedures for transferring the design to production must ensure that design documents translate correctly into production specifications. Transfer activities must be verified and documented.
-
-### (i) Design Changes
-
-Changes to a design — including those made during production — must be identified, documented, reviewed (with independent review where appropriate), verified, validated (as appropriate), and approved before implementation. A design change assessment must determine whether a design change to a cleared device triggers a new 510(k).
-
-### (j) Design History File
-
-The DHF must contain — or reference — sufficient records to demonstrate that the design was developed in accordance with the design plan (see Section 5 below).
+A Special 510(k) relies explicitly on design controls as the primary evidence of substantial equivalence for own-device modifications (per the Special 510(k) Program guidance, September 13, 2019, which predates the QMSR and refers to 820.30; read its design-control references as the Clause 7.3 equivalents). For Traditional and Abbreviated 510(k)s, design and development documentation supports the performance and safety claims in the submission.
 
 ---
 
-## 5. DHF, DMR, and DHR — Definitions and Distinctions
+## 4. Design and Development Sub-clauses 7.3.2–7.3.10
 
-These three mandatory quality records are distinct and serve different purposes:
+ISO 13485:2016 Clause 7.3 sets out documented phases of design and development. Each sub-clause notes the former 820.30 paragraph it replaces, for readers working from older procedures. The descriptions below paraphrase ISO 13485 and FDA's QMSR presentation; check the purchased standard for exact wording.
 
-| Record | Regulatory basis | Content | Answers |
-|--------|-----------------|---------|---------|
-| **DHF** — Design History File | 21 CFR 820.30(j) | Records documenting how the device was designed: plans, inputs, outputs, reviews, verification, validation, transfer, changes | "How did we design it?" |
-| **DMR** — Device Master Record | 21 CFR 820.181 | The manufacturing recipe: device specifications, production process specifications, QA procedures, packaging and labeling specifications, installation and servicing instructions | "How do we build it?" |
-| **DHR** — Device History Record | 21 CFR 820.184 | Production execution evidence for each lot or unit: dates, quantities, acceptance activity records, labels used, UDI/control numbers | "What happened when we built this unit/lot?" |
+### 7.3.2 Design and development planning (formerly 820.30(b))
 
-> **ISO 13485:2016 equivalents:** The DHF maps to the "Design and Development File" (ISO 13485:2016, Clause 7.3.10); the DMR maps to the "Medical Device File" (Clause 4.2.3). The DHR has no direct ISO 13485 counterpart by that name but is encompassed by records required under production control clauses.
+Plan and control design and development: stages, reviews, verification, validation and transfer activities at each stage; responsibilities and authorities; methods for traceability of outputs to inputs; and resources. Maintain and update plans as design and development progresses.
+
+### 7.3.3 Design and development inputs (formerly 820.30(c))
+
+Determine and record inputs: functional, performance, usability and safety requirements; applicable regulatory requirements and standards; **pertinent risk management outputs**; information from previous similar designs. Inputs must be reviewed for adequacy and approved; requirements must be complete, unambiguous, able to be verified or validated, and not in conflict with each other.
+
+### 7.3.4 Design and development outputs (formerly 820.30(d))
+
+Outputs must meet input requirements, provide information for purchasing, production and service provision, contain or reference acceptance criteria, and specify the characteristics essential for safe and proper use. Outputs are in a form suitable for verification against inputs and are approved before release.
+
+### 7.3.5 Design and development review (formerly 820.30(e))
+
+Conduct systematic reviews at suitable stages, as planned, to evaluate whether results meet requirements and to identify problems and necessary actions. FDA's presentation summarizes this as "use an appropriate team to systematically review the design and development of the device at suitable stages." Participants include representatives of the functions concerned with the stage under review and other specialist personnel. Record the results and any necessary actions.
+
+> **Independent reviewer:** The former 820.30(e) explicitly required at least one reviewer without direct responsibility for the stage under review. The FDA QMSR materials the agent read do not restate that requirement. Many manufacturers keep an independent reviewer as good practice; treat its absence as a finding to discuss, not an automatic gap, and confirm against the current Part 820 and ISO 13485 text.
+
+### 7.3.6 Design and development verification (formerly 820.30(f))
+
+Verify that design and development outputs meet input requirements, according to planned and documented arrangements (methods, acceptance criteria, and statistical techniques with sample-size rationale where appropriate). If the device connects or interfaces with other devices, verification confirms outputs meet inputs when so connected. Record results, conclusions, and necessary actions.
+
+### 7.3.7 Design and development validation (formerly 820.30(g))
+
+Validate that the resulting product meets requirements for its specified application or intended use, on representative product (initial production units, batches, or equivalents, with the rationale recorded). Includes clinical evaluations or performance evaluations per applicable regulatory requirements. Record results, conclusions, and necessary actions.
+
+> **Software validation:** The former 820.30(g) explicitly required "software validation and risk analysis, where appropriate." Under the QMSR, software validation of the device is part of Clause 7.3.7 design and development validation, and ISO 13485 separately requires validation of software used in the QMS (Clause 4.1.6) and in production and service (Clause 7.5.6). Risk analysis results (ISO 14971) feed design inputs via 7.3.3 and the risk management process under Clause 7.1. The June 2023 software guidance (Docket FDA-2021-D-0775) gives detailed expectations for software documentation submitted to FDA.
+
+### 7.3.8 Design and development transfer (formerly 820.30(h))
+
+Document procedures for transfer of outputs to manufacturing so that outputs are verified as suitable for manufacturing before becoming final production specifications and production capability can meet product requirements. For software, this is typically the release and build/deployment process.
+
+### 7.3.9 Control of design and development changes (formerly 820.30(i))
+
+Identify, review, verify, validate (as appropriate), and approve changes before implementation. Determine the significance of the change to function, performance, usability, safety, applicable regulatory requirements, and intended use — including whether a change to a cleared device needs a new 510(k). Record changes, reviews, and actions.
+
+### 7.3.10 Design and development files (formerly 820.30(j), the DHF)
+
+Maintain a design and development file for each medical device type or family. It must contain or reference the records generated to demonstrate conformity to the design and development requirements, including records for design and development changes.
+
+---
+
+## 5. Design and Development File, Medical Device File, and Records (formerly DHF, DMR, DHR)
+
+The QMSR removed the QS regulation's record types — Design History File (DHF), Device Master Record (DMR), and Device History Record (DHR) — as defined terms. FR Doc 2024-01709 explains that ISO 13485 has no requirements for those record types by name, but "the elements that comprise those records are largely required to be documented by ISO 13485." Use the ISO 13485 terms in audit findings; note the legacy term in parentheses where the team's documents still use it.
+
+| Current record (ISO 13485:2016) | Former QS term | Content | Answers |
+|--------------------------------|----------------|---------|---------|
+| **Design and development file** — Clause 7.3.10 | DHF (former 820.30(j)) | Contains or references the records showing design and development conformed to Clause 7.3: plans, inputs, outputs, reviews, verification, validation, transfer, changes | "How did we design it?" |
+| **Medical device file** — Clause 4.2.3 | DMR (former 820.181) | Contains or references the product specifications and the procedures and specifications for manufacturing, measuring and monitoring, servicing, and installation that are current | "How do we build it?" |
+| **Production records for each device or batch** — Clause 7.5.1 (and 7.5.8–7.5.9 identification and traceability) | DHR (former 820.184) | Records for each medical device or batch: quantity manufactured and approved for distribution, traceability, identification (including UDI) | "What happened when we built this unit/lot?" |
+| **Control of records** — Clause 4.2.5 and 21 CFR 820.35 | Former 820.180 | Retention, protection, retrieval, and the FDA-specific record content kept by 820.35 | "Can we prove it?" |
 
 ### Key distinctions for reviewers
 
-- The **DHF** is a design record, not a product record. It is established at development and typically static after design transfer (updated only for design changes via 820.30(i)).
-- The **DMR** is a living document; it must be updated whenever manufacturing specifications, processes, or procedures change.
-- The **DHR** is created fresh for each production unit or lot; it provides objective evidence that the DMR was followed.
+- The **design and development file** is a design record, not a product record. It is built during development and updated for design changes under Clause 7.3.9.
+- The **medical device file** is a living document; it must be updated whenever product or manufacturing specifications, processes, or procedures change.
+- **Production (device or batch) records** are created for each production unit or batch; they show that the medical device file was followed. For software, this is typically the build and release record for each released version.
 
-For a 510(k) submission, the DHF (or evidence of it) is the primary design controls artifact. The DMR and DHR are maintained as quality records but are generally not submitted to FDA unless specifically requested or included in an Abbreviated 510(k) declaration of conformity rationale.
+For a 510(k) submission, the design and development file (or evidence of it) is the primary design-control artifact. The medical device file and production records are maintained as quality records but are generally not submitted to FDA unless specifically requested or included in an Abbreviated 510(k) declaration of conformity rationale.
 
 ---
 
@@ -153,11 +149,11 @@ An RTM typically takes the form of a matrix or table with columns for each desig
 
 ---
 
-## 7. ISO 13485:2016 Alignment
+## 7. ISO 13485:2016 Alignment and the Former 820.30
 
-Under the QMSR (effective February 2, 2026), ISO 13485:2016 Clause 7.3 defines design and development controls that parallel 820.30:
+Under the QMSR (effective February 2, 2026), ISO 13485:2016 Clause 7.3 **is** the design and development requirement, applied by 21 CFR 820.10(c). The table maps each sub-clause to the former 820.30 paragraph, for reading legacy procedures, older FDA guidance, and pre-2026 audit findings:
 
-| ISO 13485:2016 sub-clause | 820.30 counterpart |
+| ISO 13485:2016 sub-clause (current requirement) | Former 820.30 paragraph (legacy reference only) |
 |--------------------------|-------------------|
 | 7.3.2 Design and development planning | 820.30(b) |
 | 7.3.3 Design and development inputs | 820.30(c) |
@@ -167,28 +163,28 @@ Under the QMSR (effective February 2, 2026), ISO 13485:2016 Clause 7.3 defines d
 | 7.3.7 Design and development validation | 820.30(g) |
 | 7.3.8 Design and development transfer | 820.30(h) |
 | 7.3.9 Control of design and development changes | 820.30(i) |
-| 7.3.10 Design and development files | 820.30(j) — DHF |
+| 7.3.10 Design and development files | 820.30(j) — formerly the DHF |
 
-Manufacturers conforming to ISO 13485:2016 under the QMSR may use Clause 7.3 documentation to satisfy the corresponding 820.30 requirements, provided FDA-specific additions (e.g., independent reviewer requirement in 820.30(e), software validation and risk analysis in 820.30(g)) are explicitly addressed.
+When a team's procedures still cite 820.30, record it as a documentation finding (procedures should cite 21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3) rather than a design-control gap, provided the underlying activities and records exist. Pay particular attention to the two areas where the former rule was more explicit than ISO 13485's wording: the independent design reviewer (former 820.30(e)) and software validation and risk analysis (former 820.30(g)) — see Section 4.
 
 ---
 
 ## 8. Required artifacts
 
-> The audit uses this checklist to verify that the quality system design controls documentation is complete and that DHF, DMR, and DHR are correctly established. Items carry the primary citation.
+> The audit uses this checklist to verify that design and development documentation is complete and that the design and development file, medical device file, and production records are correctly established. Items carry the primary citation.
 
-- [ ] **Design and development plan** — documents activities, responsibilities, interfaces between groups, and schedule; reviewed and updated as design evolves. _Cite: 21 CFR 820.30(b); ISO 13485:2016, Clause 7.3.2._
-- [ ] **Design input requirements** — documented and approved requirements (functional, performance, safety) with conflicts resolved before design work; forms the verification baseline. _Cite: 21 CFR 820.30(c); ISO 13485:2016, Clause 7.3.3._
-- [ ] **Design output documentation** — design outputs (specifications, drawings, procedures) meet inputs, include acceptance criteria, and identify outputs critical to safety and function; reviewed and approved before release. _Cite: 21 CFR 820.30(d); ISO 13485:2016, Clause 7.3.4._
-- [ ] **Formal design review records** — documented reviews at appropriate design stages; each review includes at least one **independent reviewer** (no direct responsibility for the stage under review); results and follow-up actions documented in DHF. _Cite: 21 CFR 820.30(e); ISO 13485:2016, Clause 7.3.5._
-- [ ] **Design verification records** — evidence that design outputs meet design input requirements; methods, results, and conclusions documented. _Cite: 21 CFR 820.30(f); ISO 13485:2016, Clause 7.3.6._
-- [ ] **Design validation records (including software validation and risk analysis)** — validation conducted under actual or simulated use conditions using initial production units; **software validation and risk analysis** results included; conclusions documented and approved. _Cite: 21 CFR 820.30(g); ISO 13485:2016, Clause 7.3.7._
-- [ ] **Design transfer records** — evidence that design documentation translates correctly into production specifications; transfer activities verified and documented. _Cite: 21 CFR 820.30(h); ISO 13485:2016, Clause 7.3.8._
-- [ ] **Design change records** — documented assessment, review (independent where appropriate), verification, and validation of design changes; change determination as to whether a new 510(k) is triggered. _Cite: 21 CFR 820.30(i); ISO 13485:2016, Clause 7.3.9._
-- [ ] **Design History File (DHF)** — master compilation containing or referencing all records demonstrating the design was developed per the design plan. _Cite: 21 CFR 820.30(j); ISO 13485:2016, Clause 7.3.10._
-- [ ] **Device Master Record (DMR)** — manufacturing recipe including device specifications, process specifications, QA procedures, packaging/labeling specifications, installation/servicing instructions; maintained and controlled. _Cite: 21 CFR 820.181; QMSR (effective Feb 2 2026)._
-- [ ] **Device History Record (DHR)** — per-unit or per-lot production execution evidence: dates, quantities, acceptance records, label used, UDI/control numbers. _Cite: 21 CFR 820.184; QMSR (effective Feb 2 2026)._
-- [ ] **Requirements Traceability Matrix (RTM)** — bidirectional traceability from user needs through design inputs, design outputs, verification tests, and validation tests; safety/risk traceability from hazards/risk controls (ISO 14971) through requirements and test evidence. _Cite: 21 CFR 820.30(b)–(g); IEC 62304:2006+AMD1:2015, Clauses 5.2–5.7 (traceability obligations); ISO 13485:2016, Clause 7.3._
+- [ ] **Design and development plan** — documents stages, reviews, verification, validation and transfer activities, responsibilities, traceability methods, and resources; maintained and updated as design evolves. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.2._
+- [ ] **Design input requirements** — documented, reviewed, and approved requirements (functional, performance, usability, safety, regulatory, and pertinent risk management outputs), complete and unambiguous, conflicts resolved; forms the verification baseline. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.3._
+- [ ] **Design output documentation** — outputs (specifications, drawings, procedures, code) meet inputs, contain or reference acceptance criteria, and specify characteristics essential for safe and proper use; approved before release. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.4._
+- [ ] **Design review records** — systematic reviews at planned stages with representatives of the functions concerned and other specialists; results and necessary actions recorded in the design and development file. Note whether an independent reviewer took part (required by the former 820.30(e); see Section 4). _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.5._
+- [ ] **Design verification records** — evidence that outputs meet input requirements; methods, acceptance criteria, results, and conclusions recorded. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.6._
+- [ ] **Design validation records (including software validation and risk analysis)** — validation on representative product for the intended use, with rationale for the product chosen; **software validation** and the link to risk analysis results recorded; conclusions documented and approved. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clauses 7.3.7 and 7.1._
+- [ ] **Design transfer records** — evidence that outputs were verified as suitable for manufacturing (for software, the release/build process) before becoming production specifications. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.8._
+- [ ] **Design change records** — documented significance assessment, review, verification, validation (as appropriate), and approval of design changes; determination of whether a new 510(k) is triggered. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.9._
+- [ ] **Design and development file (formerly DHF)** — for each device type or family, contains or references all records demonstrating conformity to Clause 7.3, including change records. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.10._
+- [ ] **Medical device file (formerly DMR)** — product specifications and current procedures and specifications for manufacturing (for software: build, packaging, release), measuring and monitoring, installation, and servicing; maintained and controlled. _Cite: 21 CFR Part 820 (QMSR); ISO 13485:2016, Clause 4.2.3._
+- [ ] **Production records per device or batch (formerly DHR)** — for each released version or batch: quantity and approval for distribution, identification (including UDI), and traceability records. _Cite: 21 CFR Part 820 (QMSR); ISO 13485:2016, Clauses 7.5.1, 7.5.8, 7.5.9; 21 CFR 820.35._
+- [ ] **Requirements Traceability Matrix (RTM)** — bidirectional traceability from user needs through design inputs, design outputs, verification tests, and validation tests; safety/risk traceability from hazards/risk controls (ISO 14971) through requirements and test evidence. _Cite: 21 CFR 820.10(c); ISO 13485:2016, Clause 7.3.2 (traceability methods) and 7.3.3–7.3.7; IEC 62304:2006+AMD1:2015, Clauses 5.2–5.7 (traceability obligations)._
 
 ---
 

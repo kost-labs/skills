@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the FDA cybersecurity requirements for device software submissions, including the cyber-device determination, Secure Product Development Framework, threat model, SBOM, security testing, and the §524B(b)(1) post-market vulnerability management plan with coordinated vulnerability disclosure.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -29,14 +29,25 @@
 
 **FD&C Act §524B** (21 USC 360n-2), added by Section 3305 of the Consolidated Appropriations Act, 2023 (Pub. L. 117-328, signed December 29, 2022). Effective March 29, 2023. Applies to 510(k), PMA, De Novo, PDP, and HDE submissions.
 
-- RTA enforcement for cybersecurity information in cyber-device submissions began **October 1, 2023** (grace period from March 29, 2023).
+- RTA enforcement for cybersecurity information in cyber-device submissions began **October 1, 2023** (grace period from March 29, 2023). eSTAR submissions (mandatory for 510(k) and De Novo) go through technical screening rather than RTA review, so missing cybersecurity content now shows up at technical screening; see `01-regulatory-strategy.md`.
 - Statutory text: `uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title21-section360n-2`
 
 ### Primary Guidance
 
-**"Cybersecurity in Medical Devices: Quality System Considerations and Content of Premarket Submissions"**, FDA, final September 27, 2023; updated June 27, 2025.
+**"Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions"**, FDA, final, issued **February 3, 2026** (Docket FDA-2021-D-1158). PDF: `fda.gov/media/119933/download`.
 
-> **Currency note:** This guidance has been revised multiple times (2023, 2025, and potentially 2026). Always confirm the current version, date, and media identifier at `fda.gov/regulatory-information/search-fda-guidance-documents` before citing in a submission. The 2023 version PDF is available at `fda.gov/media/173984/download`. Treat any version or media identifier from secondary sources as a starting point requiring live verification.
+- **Supersedes** the June 27, 2025 final guidance, which carried the older title "Cybersecurity in Medical Devices: *Quality System* Considerations and Content of Premarket Submissions." The 2025 version had itself replaced the September 27, 2023 final.
+- The retitling ("Quality **Management** System") tracks the QMSR, effective February 2, 2026.
+- **What changed:** FDA's guidance page does not list what changed in the February 2026 reissue beyond the supersession note. The agent has not compared the PDFs; check the current PDF before relying on any section-level detail in this file, which was first written against the 2023/2025 versions.
+
+> **Currency note:** This guidance has been revised several times (2023, 2025, 2026). Always confirm the current version, date, and media identifier at `fda.gov/regulatory-information/search-fda-guidance-documents` before citing in a submission. Treat any version or media identifier from secondary sources as a starting point requiring live verification.
+
+### FDA-recognized security standards
+
+| Standard | FDA recognition (checked 2026-12; re-verify before citing) | Use |
+|----------|------------------|-----|
+| **IEC 81001-5-1 Edition 1.0 2021-12** — Health software and health IT systems safety, effectiveness and security — Part 5-1: Security — Activities in the product life cycle | **13-122**, complete standard, entered 2022-12-19 | Recognized health software **security lifecycle** standard. A documented process conforming to it is strong evidence for the SPDF (Section 3); it builds on IEC 62304 lifecycle activities and can support a Declaration of Conformity. |
+| **ANSI/AAMI SW96:2023** — Security risk management for device manufacturers | **13-131**, complete standard, entered 2023-10-09 | Security risk management process (Section 5; see also `03-risk-management.md`). |
 
 The guidance applies to **any device that contains software and presents cybersecurity risk** — not only to "cyber devices" meeting all three §524B(c) prongs. The §524B statutory requirements apply specifically to cyber devices, but the guidance's broader Secure Product Development Framework and security design principles apply more broadly.
 
@@ -80,7 +91,9 @@ The SPDF encompasses:
 - **Post-market vulnerability monitoring:** Continuous, with defined processes for patching and disclosure
 - **Decommissioning:** Secure end-of-life processes that prevent unauthorized data retention or access
 
-The SPDF supports 21 CFR 820.30 / QMSR design controls by ensuring security requirements are design inputs, security testing is design verification and validation, and security residual risks are evaluated before release.
+Conformity to **IEC 81001-5-1** (FDA recognition 13-122) is a recognized way to structure and evidence the SPDF: its security lifecycle activities map onto the IEC 62304 development, maintenance, and problem-resolution processes.
+
+The SPDF supports QMSR design and development controls (21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3) by ensuring security requirements are design inputs, security testing is design verification and validation, and security residual risks are evaluated before release.
 
 ---
 
@@ -332,9 +345,9 @@ The submission must address end-of-support (EOS) and end-of-life (EOL) planning:
 > The audit uses this checklist to verify that all cybersecurity submission requirements are addressed for cyber devices. Items carry the primary citation.
 
 - [ ] **Cyber-device determination** — documented three-prong analysis (§524B(c)): (1) software included, (2) internet connectivity capability, (3) characteristics that could be vulnerable; conclusion with rationale for each prong. _Cite: FD&C Act §524B(c) (21 USC 360n-2(c)); FDA premarket cybersecurity guidance (verify current version at fda.gov)._
-- [ ] **Secure Product Development Framework (SPDF) description** — narrative or documentation showing that the device was designed and developed within an SPDF spanning the TPLC, aligned with 21 CFR 820.30 / QMSR design controls. _Cite: FDA premarket cybersecurity guidance; FD&C Act §524B(b)(2)._
+- [ ] **Secure Product Development Framework (SPDF) description** — narrative or documentation showing that the device was designed and developed within an SPDF spanning the TPLC, aligned with QMSR design and development controls (21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3); conformity to IEC 81001-5-1 noted if claimed. _Cite: FDA premarket cybersecurity guidance (Feb 3, 2026); FD&C Act §524B(b)(2); IEC 81001-5-1:2021 (FDA recognition 13-122; re-verify live)._
 - [ ] **Threat model** — documented threat analysis covering the whole system end-to-end (device, interfaces, external systems, supply chain, deployment, maintenance, decommissioning); assets, trust boundaries, threat scenarios, and attack surface identified; methodology stated. _Cite: FDA premarket cybersecurity guidance (verify current version)._
-- [ ] **Security risk assessment** — security risks assessed using exploitability-based methodology (not ISO 14971 harm-probability alone); CISA KEV catalog addressed; security risk management report documenting residual risks and controls. _Cite: FDA premarket cybersecurity guidance; ANSI/AAMI SW96:2023 (verify current recognition number live); AAMI TIR57:2016(R2023)._
+- [ ] **Security risk assessment** — security risks assessed using exploitability-based methodology (not ISO 14971 harm-probability alone); CISA KEV catalog addressed; security risk management report documenting residual risks and controls. _Cite: FDA premarket cybersecurity guidance; ANSI/AAMI SW96:2023 (FDA recognition 13-131; re-verify live); AAMI TIR57:2016(R2023)._
 - [ ] **SBOM — NTIA seven fields present for all components** — machine-readable SBOM (SPDX, CycloneDX, or SWID) with all seven NTIA minimum data fields: Supplier Name, Component Name, Version, Other Unique Identifiers, Dependency Relationship, Author of SBOM Data, Timestamp; all transitive dependencies included; Known Unknowns documented. _Cite: FD&C Act §524B(b)(3); NTIA "Minimum Elements for a Software Bill of Materials," July 2021._
 - [ ] **SBOM — FDA additions: software level of support and EOL dates** — per-component level of support designation and end-of-support/EOL date for all components (in-house and third-party/open-source). _Cite: FDA premarket cybersecurity guidance (verify current version)._
 - [ ] **SBOM — machine-readable format** — SBOM provided in SPDX (ISO/IEC 5962), CycloneDX (OWASP), or SWID tags (ISO/IEC 19770-2). _Cite: FDA premarket cybersecurity guidance; FD&C Act §524B(b)(3)._

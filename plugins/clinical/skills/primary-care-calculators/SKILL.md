@@ -1,5 +1,5 @@
 ---
-name: "primary-care-general"
+name: primary-care-calculators
 description: "Use when calculating general primary care formulas and decision rules. Includes TDEE/BMR (Mifflin-St Jeor, Harris-Benedict), Centor/McIsaac, and Naegele's rule."
 ---
 

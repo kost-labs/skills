@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the clinical performance testing framework for SaMD and imaging software, including performance test plan and report requirements, reference standard and ground-truth methodology, test-dataset representativeness and independence, standalone vs. reader performance design, and guidance-specific obligations for detection and diagnosis devices.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "medication-tools"
+name: medication-calculators
 description: "Use when calculating medication conversions or safety metrics. Includes corticosteroid equivalencies, QTc correction formulas, opioid equianalgesic conversions, and warfarin dosing adjustment guidance."
 ---
 

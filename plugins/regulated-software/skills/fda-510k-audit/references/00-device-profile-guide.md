@@ -2,7 +2,7 @@
 
 **Purpose:** Explains how to research and populate every field in `templates/device-profile.md` so that the resulting profile accurately characterises a device for downstream 510(k) gap analysis.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -129,7 +129,7 @@ FDA offers three 510(k) submission types. Select based on the nature of the devi
 
 - Available **only when the submission is for a modification to the submitter's own legally marketed device** — the same company that cleared the original device.
 - Modification must **not** change the device's intended use and must **not** alter its fundamental scientific technology.
-- Relies on design controls (21 CFR 820.30 / QMSR) as the primary evidence of equivalence; full performance data typically not required unless the change raises new safety/effectiveness questions.
+- Relies on design and development controls (QMSR: 21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3; formerly 21 CFR 820.30) as the primary evidence of equivalence; full performance data typically not required unless the change raises new safety/effectiveness questions.
 - Guidance: "The Special 510(k) Program" (FDA, September 13, 2019).
 
 ### Abbreviated 510(k)
@@ -150,13 +150,17 @@ FDA offers three 510(k) submission types. Select based on the nature of the devi
 
 > Reference: 21 CFR Part 807 Subpart E; FDA 510(k) Submission Programs page at `fda.gov/medical-devices/premarket-notification-510k/510k-submission-programs`.
 
+### Submission format (profile field)
+
+Every 510(k) type is submitted as an **eSTAR** through the **CDRH Portal**: eSTAR has been mandatory for 510(k)s since October 1, 2023 and for De Novo requests since October 1, 2025, unless exempted. Record the eSTAR version the team plans to use and check it against FDA's eSTAR page (`fda.gov/medical-devices/how-study-and-market-your-device/estar-program`; nIVD and IVD eSTAR 7.1 listed as of 2026-12). eSTARs get technical screening (hold of up to 180 days if they fail) rather than Refuse to Accept review; see `01-regulatory-strategy.md`.
+
 ---
 
 ## 4. Documentation Level: Basic vs Enhanced
 
 ### Source
 
-FDA guidance: "Content of Premarket Submissions for Device Software Functions," issued June 14, 2023 (Docket FDA-2021-D-0775; CDRH GUI00000337). This guidance superseded the May 2005 software guidance; the transition ended August 14, 2023. eSTAR v4 uses the 2023 Documentation Level model.
+FDA guidance: "Content of Premarket Submissions for Device Software Functions," issued June 14, 2023 (Docket FDA-2021-D-0775; CDRH GUI00000337). This guidance superseded the May 2005 software guidance; the transition ended August 14, 2023. The eSTAR template uses the 2023 Documentation Level model (check FDA's eSTAR page for the current eSTAR version).
 
 ### The two levels
 
@@ -212,7 +216,9 @@ These are assessed independently using different criteria:
 
 ### Standard
 
-IEC 62304:2006 + AMD1:2015 (consolidated). FDA-recognized consensus standard — **verify the current recognition number and recognized edition** at the FDA Recognized Consensus Standards Database (`accessdata.fda.gov/scripts/cdrh/cfdocs/cfstandards/search.cfm`) before citing in a submission.
+IEC 62304:2006 + AMD1:2015 (consolidated Edition 1.1). FDA-recognized consensus standard, recognition number **13-79** (complete standard; date of entry 2019-01-14; checked 2026-12). **Re-verify the recognition number and recognized edition** at the FDA Recognized Consensus Standards Database (`accessdata.fda.gov/scripts/cdrh/cfdocs/cfstandards/search.cfm`) before citing in a submission.
+
+> IEC 62304 Edition 2 is in development and is not FDA-recognized as of 2026-12; keep declaring against the recognized Edition 1.1 until FDA's database lists a new edition.
 
 ### Safety classes (clause 4.3)
 
@@ -270,7 +276,7 @@ A Declaration of Conformity to FDA-recognized IEC 62304 (citing specific subclau
 
 Section 524B of the FD&C Act (21 USC 360n-2), added by Section 3305 of the Consolidated Appropriations Act, 2023 (Pub. L. 117-328, signed December 29, 2022), effective March 29, 2023. Applies to 510(k), PMA, De Novo, PDP, and HDE submissions.
 
-RTA enforcement for cybersecurity information began October 1, 2023 (grace period from March 29, 2023).
+RTA enforcement for cybersecurity information began October 1, 2023 (grace period from March 29, 2023). Most 510(k)s now arrive as eSTAR submissions, which FDA screens through technical screening rather than the Refuse to Accept process (see `01-regulatory-strategy.md`), so missing cybersecurity content is now more likely to surface at technical screening than as an RTA hold.
 
 ### The three-prong conjunctive test (524B(c))
 
@@ -297,7 +303,7 @@ If the device is a cyber device, the submission must include:
 
 ### Broader cybersecurity obligations
 
-Even for non-cyber-devices, FDA's premarket cybersecurity guidance ("Cybersecurity in Medical Devices: Quality System Considerations and Content of Premarket Submissions," final September 27, 2023; updated June 27, 2025 (a later revision may exist — confirm the current version and date live at fda.gov before citing)) applies to any device that contains software and presents cybersecurity risk. Verify the current version at `fda.gov`.
+Even for non-cyber-devices, FDA's premarket cybersecurity guidance ("Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions," final, issued February 3, 2026; Docket FDA-2021-D-1158; supersedes the June 27, 2025 version titled "...Quality System Considerations...", which replaced the September 27, 2023 final) applies to any device that contains software and presents cybersecurity risk. FDA's page does not list what changed in this reissue; check the current PDF (`fda.gov/media/119933/download`) before citing.
 
 ### Profile action
 
@@ -336,9 +342,9 @@ This distinction directly affects product code eligibility (see Section 2, QIH c
 - **Nonadaptive (static/locked) ML:** The model parameters are fixed at the time of submission and do not change post-deployment. Outputs are deterministic for a given input. Standard 510(k) submission covers the device as cleared.
 - **Adaptive ML:** The model updates its parameters based on new data during deployment. Requires a Predetermined Change Control Plan (PCCP) if pre-authorized modifications are sought under FD&C Act §515C (21 U.S.C. 360e-4), added by FDORA §3308; otherwise, each update that meets the definition of a modification may require a new submission.
 
-> **PCCP guidance:** "Marketing Submission Recommendations for a Predetermined Change Control Plan for AI-Enabled Device Software Functions," final December 2024 (FR December 4, 2024); statutory basis: FD&C Act §515C (21 U.S.C. 360e-4), added by FDORA §3308.
+> **PCCP guidance:** "Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions," final; current version issued August 18, 2025 (originally issued December 4, 2024; Docket FDA-2022-D-2628). FDA's page does not list what changed in the August 2025 reissue; check the current PDF (`fda.gov/media/166704/download`). Statutory basis: FD&C Act §515C (21 U.S.C. 360e-4), added by FDORA §3308.
 
-> **AI lifecycle guidance:** "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations," draft January 2025. Verify current status at `fda.gov`.
+> **AI lifecycle guidance:** "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations," still **draft**, issued January 7, 2025 (not final as of 2026-12). Verify current status at `fda.gov`.
 
 ### Good Machine Learning Practice (GMLP)
 

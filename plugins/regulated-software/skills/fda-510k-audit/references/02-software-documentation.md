@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the ten required software documentation elements under FDA's June 2023 guidance, specifies which elements differ by Documentation Level (Basic vs Enhanced), and provides a checklist of required submission artifacts.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -24,7 +24,7 @@
 - PDF: `fda.gov/media/153781/download`
 - Landing page: `fda.gov/regulatory-information/search-fda-guidance-documents/content-premarket-submissions-device-software-functions`
 - **Supersedes:** "Content of Premarket Submissions for Software Contained in Medical Devices," May 2005.
-- **Transition:** Ended August 14, 2023. eSTAR v4 uses the 2023 Documentation Level model.
+- **Transition:** Ended August 14, 2023. The eSTAR template (mandatory for 510(k) since October 1, 2023 and for De Novo since October 1, 2025) uses the 2023 Documentation Level model. Check FDA's eSTAR page for the current eSTAR version (7.1 as of 2026-12).
 
 This guidance does **not** mandate a specific software development lifecycle model. It does allow a Declaration of Conformity (DoC) to FDA-recognized IEC 62304 in lieu of certain narrative documentation (element VI.G; see Section 3).
 
@@ -119,7 +119,7 @@ _Same for both levels._
 
 | Level | Requirement |
 |-------|-------------|
-| **Basic** | NOT required in the submission. Keep in the Design History File; FDA may request it. |
+| **Basic** | NOT required in the submission. Keep in the design and development file (ISO 13485:2016 Clause 7.3.10; formerly called the Design History File); FDA may request it. |
 | **Enhanced** | REQUIRED. Must provide full technical design detail and demonstrate that the design implements **all** SRS requirements, with traceability to the SRS. |
 
 ### VI.G — Software Development, Configuration Management, and Maintenance Practices
@@ -131,7 +131,7 @@ Describes development lifecycle practices, configuration management (CM), and ma
 | **Basic** | Summary of the lifecycle development plan AND a summary of CM and maintenance practices; **OR** a Declaration of Conformity to FDA-recognized IEC 62304 (covering subclauses 5.1.1–5.1.3, 5.1.6–5.1.9, clause 6, and clause 8). |
 | **Enhanced** | Basic content PLUS complete CM and maintenance plan document(s); **OR** a DoC to FDA-recognized IEC 62304 covering subclause 5.1, clause 6, and clause 8. |
 
-_Note: The DoC option requires citing the specific FDA recognition number for the IEC 62304 edition being declared against. Verify the current recognition number live at the FDA Recognized Consensus Standards Database._
+_Note: The DoC option requires citing the specific FDA recognition number for the IEC 62304 edition being declared against. As of 2026-12 that is **13-79** (IEC 62304 Edition 1.1 2015-06 consolidated, complete standard). Re-verify at the FDA Recognized Consensus Standards Database before citing. IEC 62304 Edition 2 is in development and not yet FDA-recognized._
 
 ### VI.H — Software Testing (V&V)
 
@@ -146,7 +146,7 @@ FDA expects executed test protocols with per-case pass/fail evidence, not source
 
 ### VI.I — Software Version History (Revision Level History)
 
-A table documenting: date, version number, and a brief description of changes compared to the previously tested version. Start at the version subject to design controls (21 CFR 820.30 / QMSR). The last entry must be the final released version with a difference assessment versus the tested version.
+A table documenting: date, version number, and a brief description of changes compared to the previously tested version. Start at the version subject to design controls (QMSR: 21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3). The last entry must be the final released version with a difference assessment versus the tested version.
 
 _Same for both levels._
 
@@ -164,7 +164,7 @@ Only **two** elements have meaningfully different content requirements by level:
 
 | Element | Basic | Enhanced |
 |---------|-------|----------|
-| **VI.F — SDS** | Not in submission (retained in DHF) | Required in submission |
+| **VI.F — SDS** | Not in submission (retained in the design and development file, formerly DHF) | Required in submission |
 | **VI.H — Testing** | System-level protocols + reports | System-level PLUS unit and integration protocols + reports |
 
 Element VI.G (development practices) has a difference in completeness — Enhanced requires complete CM and maintenance plan documents, while Basic requires a summary — but the DoC route is available at both levels.
@@ -194,8 +194,8 @@ The guidance does not mandate a specific lifecycle model (waterfall, agile, spir
 - [ ] **Risk Management File (VI.C)** — risk management plan, tabular hazard analysis (hazards → hazardous situations → initial risk → controls → residual risk), and risk management report; references FDA-recognized ISO 14971. _Cite: June 14, 2023 guidance (media/153781), Section VI.C; ISO 14971:2019._
 - [ ] **Software Requirements Specification / VI.D (SRS)** — specifies user needs and system/subsystem expectations; enables traceability to RMF, architecture, SDS, and testing. _Cite: June 14, 2023 guidance (media/153781), Section VI.D._
 - [ ] **System and Software Architecture Design Chart (VI.E)** — module diagrams with data I/O, data flows, user interactions, and external-system interfaces. _Cite: June 14, 2023 guidance (media/153781), Section VI.E._
-- [ ] **Software Design Specification / VI.F (SDS) — Enhanced only** — full technical design detail with traceability to all SRS requirements. _Not required in the submission for Basic-level devices (retain in DHF)._ _Cite: June 14, 2023 guidance (media/153781), Section VI.F._
-- [ ] **Development, CM, and Maintenance Practices (VI.G)** — at Basic: summary of development plan and CM/maintenance; at Enhanced: complete CM and maintenance plan documents; OR at either level: Declaration of Conformity to FDA-recognized IEC 62304 (verify current recognition number live). _Cite: June 14, 2023 guidance (media/153781), Section VI.G; IEC 62304:2006+AMD1:2015._
+- [ ] **Software Design Specification / VI.F (SDS) — Enhanced only** — full technical design detail with traceability to all SRS requirements. _Not required in the submission for Basic-level devices (retain in the design and development file, formerly DHF)._ _Cite: June 14, 2023 guidance (media/153781), Section VI.F._
+- [ ] **Development, CM, and Maintenance Practices (VI.G)** — at Basic: summary of development plan and CM/maintenance; at Enhanced: complete CM and maintenance plan documents; OR at either level: Declaration of Conformity to FDA-recognized IEC 62304 (recognition 13-79 as of 2026-12; re-verify live). _Cite: June 14, 2023 guidance (media/153781), Section VI.G; IEC 62304:2006+AMD1:2015._
 - [ ] **Software Testing / V&V (VI.H) — system level (both levels)** — summary of unit, integration, and system testing; complete system-level test protocol with per-case expected/observed results and pass/fail; and system-level test report. _Cite: June 14, 2023 guidance (media/153781), Section VI.H._
 - [ ] **Software Testing / V&V (VI.H) — unit and integration level (Enhanced only)** — full unit-level and integration-level test protocols with per-case expected/observed results and pass/fail, plus reports. _Not required for Basic-level devices._ _Cite: June 14, 2023 guidance (media/153781), Section VI.H._
 - [ ] **Software Version History (VI.I)** — table with date, version number, and change description for each version under design controls; last entry is the final release version with a difference assessment versus the tested version. _Cite: June 14, 2023 guidance (media/153781), Section VI.I._

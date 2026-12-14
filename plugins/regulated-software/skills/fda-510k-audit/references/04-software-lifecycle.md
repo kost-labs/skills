@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the IEC 62304 software lifecycle process requirements as applied to device software submissions, including the per-class artifact obligations, SOUP list requirements, and a checklist of required submission artifacts.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -21,9 +21,11 @@
 
 ## 1. Governing Standard
 
-**IEC 62304:2006+AMD1:2015** (consolidated edition). This is an FDA-recognized consensus standard.
+**IEC 62304:2006+AMD1:2015** (consolidated Edition 1.1, 2015-06). This is an FDA-recognized consensus standard: recognition number **13-79**, complete standard, date of entry 2019-01-14 (checked against FDA's database 2026-12).
 
-> **Critical:** Do NOT cite a recognition number in a submission without first verifying it at the FDA Recognized Consensus Standards Database (`accessdata.fda.gov/scripts/cdrh/cfdocs/cfstandards/search.cfm`). Recognition numbers for IEC 62304 editions can change. Verify the current number and the exact recognized edition before citing in any submission or Declaration of Conformity.
+> **Edition 2 note:** IEC 62304 Edition 2 is in development and is **not** FDA-recognized as of 2026-12. Declare against the recognized Edition 1.1 until FDA's database lists a newer edition and any transition period.
+
+> **Critical:** Do NOT cite a recognition number in a submission without first verifying it at the FDA Recognized Consensus Standards Database (`accessdata.fda.gov/scripts/cdrh/cfdocs/cfstandards/search.cfm`). Recognition numbers for IEC 62304 editions can change (for example, when a new edition is recognized). Re-verify the number (13-79 as of 2026-12) and the exact recognized edition before citing in any submission or Declaration of Conformity.
 
 The standard defines the lifecycle requirements for software in medical devices and for software that is a medical device. FDA's June 2023 software guidance ("Content of Premarket Submissions for Device Software Functions," media/153781) allows a Declaration of Conformity (DoC) to FDA-recognized IEC 62304 in lieu of certain narrative documentation elements (see Section 7).
 
@@ -184,7 +186,7 @@ The DoC does not substitute for test records (VI.H), risk management records (VI
 
 > The audit uses this checklist to verify that the software lifecycle documentation is complete and appropriately scaled to the assigned IEC 62304 safety class. Items carry the primary citation.
 
-- [ ] **Software safety class assigned (A, B, or C) with rationale** — each software item (or system if treated as a single item) assigned a class under IEC 62304 clause 4.3; rationale addresses AMD1:2015 external-risk-control basis. _Cite: IEC 62304:2006+AMD1:2015, Clause 4.3 (verify current recognition number live)._
+- [ ] **Software safety class assigned (A, B, or C) with rationale** — each software item (or system if treated as a single item) assigned a class under IEC 62304 clause 4.3; rationale addresses AMD1:2015 external-risk-control basis. _Cite: IEC 62304:2006+AMD1:2015, Clause 4.3 (FDA recognition 13-79 as of 2026-12; re-verify live)._
 - [ ] **Software Development Plan (5.1, all classes)** — documents lifecycle model, deliverables, milestones, tools, standards, and configuration management approach. _Cite: IEC 62304:2006+AMD1:2015, Clause 5.1._
 - [ ] **Software Requirements Specification / SRS (5.2, all classes)** — functional, performance, interface, and safety requirements; safety requirements traceable to risk controls in the RMF. _Cite: IEC 62304:2006+AMD1:2015, Clause 5.2._
 - [ ] **Software Architecture Document (5.3, Class B and C only)** — decomposition into software items, interfaces, relationships; SOUP components identified within the architecture. _Not required for Class A._ _Cite: IEC 62304:2006+AMD1:2015, Clauses 5.3._

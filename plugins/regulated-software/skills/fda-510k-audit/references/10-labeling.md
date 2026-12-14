@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the 21 CFR Part 801 and Part 830 labeling requirements for device software functions, including required label elements, Unique Device Identification (UDI) for stand-alone software, cybersecurity labeling content, and electronic Instructions for Use (eIFU) constraints, and provides a checklist of required artifacts.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -26,13 +26,13 @@
 | **21 CFR Part 801** | FDA labeling regulations; covers general labeling requirements, intended use, adequate directions for use, UDI on the label (801.20), stand-alone software UDI display (801.50), and prescription device labeling (801.109). |
 | **21 CFR Part 830** | UDI system regulation; covers UDI definitions (830.3), issuing agencies (830.20), UDI submission to GUDID (830.300), and UDI data elements. |
 | **Blue Book Memo G91-1 — "Device Labeling Guidance"** | FDA foundational labeling guidance. Describes required and recommended elements for a complete device labeling package in a 510(k) submission. Verify currency at `fda.gov`. |
-| **FDA Cybersecurity Premarket Guidance** | "Cybersecurity in Medical Devices: Quality System Considerations and Content of Premarket Submissions," final September 27, 2023; updated June 27, 2025 (a subsequent revision has been reported — verify the current version and date live at `fda.gov` before citing). Section on transparency and cybersecurity labeling. |
+| **FDA Cybersecurity Premarket Guidance** | "Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions," final, issued February 3, 2026 (Docket FDA-2021-D-1158; supersedes the June 27, 2025 "Quality System Considerations" version, which replaced the September 27, 2023 final). FDA's page does not list what changed in this reissue; check the current PDF (`fda.gov/media/119933/download`) for the transparency and cybersecurity labeling section before citing. |
 
 ---
 
 ## 2. 510(k) Labeling Submission Requirements
 
-A 510(k) submission must include a **complete set of proposed labeling** in final or draft form. FDA's acceptance review (RTA checklist) includes a check for proposed labeling; missing or inadequate labeling is a common RTA deficiency.
+A 510(k) submission must include a **complete set of proposed labeling** in final or draft form. The eSTAR template has a labeling section that must be completed to pass technical screening; for a non-eSTAR submission, FDA's RTA acceptance checklist includes a check for proposed labeling, and missing or inadequate labeling is a common RTA deficiency.
 
 The proposed labeling package for a device software function typically includes:
 

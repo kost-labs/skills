@@ -2,7 +2,7 @@
 
 **Purpose:** Describes the IEC 62366-1 usability engineering process as applied to device software submissions, defines the use-related risk analysis (URRA) and critical-task framework, identifies the FDA Human Factors Content guidance categories, and provides a checklist of required artifacts.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Source | Status |
 |--------|--------|
-| **IEC 62366-1:2015 + AMD1:2020** (consolidated Ed 1.1) | US designation: ANSI/AAMI/IEC 62366-1:2015/(R)2021+AMD1:2020. FDA-recognized consensus standard — **verify the current recognition number and recognized edition** at the FDA Recognized Consensus Standards Database before citing in a submission. |
+| **IEC 62366-1:2015 + AMD1:2020** (consolidated Ed 1.1) | US designation: ANSI/AAMI/IEC 62366-1:2015/(R)2021+AMD1:2020. FDA-recognized consensus standard (IEC 62366-1 Edition 1.1 2020-06 consolidated): recognition number **5-129**, complete standard, entered 2020-07-06 (checked 2026-12). **Re-verify the recognition number and recognized edition** at the FDA Recognized Consensus Standards Database before citing in a submission. |
 | **IEC/TR 62366-2:2016** | Companion technical report providing guidance on the application of IEC 62366-1. Not a standard for conformity; used for interpretive guidance only. |
 | **FDA "Applying Human Factors and Usability Engineering to Medical Devices"** | Final guidance, February 3, 2016. Primary FDA guidance on conducting and documenting HFE/UE for medical devices. |
-| **FDA "Content of Human Factors Information in Medical Device Marketing Submissions"** | Draft December 9, 2022; **final May 29, 2026; effective August 1, 2026**. Governs what HFE/UE information must be submitted in marketing submissions (510(k), PMA, De Novo). Verify currency and effective date at `fda.gov`. |
+| **FDA "Content of Human Factors Information in Medical Device Marketing Submissions"** | Draft December 9, 2022; **final, issued May 29, 2026** (Docket FDA-2015-D-4599). Governs what HFE/UE information should be submitted in marketing submissions (510(k), PMA, De Novo). PDF: `fda.gov/media/163694/download`. |
 
-> **Note:** The Content of Human Factors Information guidance finalized on May 29, 2026, with an effective date of August 1, 2026. Submissions filed on or after August 1, 2026, must conform to the final guidance. Verify the current version and effective-date enforcement policy live before relying on this date.
+> **Note on timing:** August 1, 2026 is not a hard "must conform" date. The final guidance (Section I) says FDA and industry may need at least 60 days to operationalize it, and that for submissions received **before August 1, 2026**, FDA "generally does not anticipate that manufacturers will be ready" to include the newly recommended information, though FDA will review it if submitted at any time. In practice, FDA generally expects the new content in submissions received on or after August 1, 2026. Like all guidance, it contains nonbinding recommendations; an alternative approach can be used if it satisfies the applicable requirements.
 
 ---
 
@@ -112,7 +112,7 @@ The UI specification must be developed at a level of fidelity sufficient to supp
 - Formative evaluation (usability testing against the design intent)
 - Verification that the implemented UI matches the specified design
 
-For software devices, the UI specification typically includes wireframes, screen flows, interaction models, and alarm/alert logic. As an output of the design control process (21 CFR 820.30(d)), the UI specification is a design output that must meet the design inputs (user needs and safety requirements).
+For software devices, the UI specification typically includes wireframes, screen flows, interaction models, and alarm/alert logic. As an output of the design and development process (QMSR: 21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3.4; formerly 21 CFR 820.30(d)), the UI specification is a design output that must meet the design inputs (user needs and safety requirements).
 
 ---
 
@@ -136,7 +136,7 @@ The summative evaluation is the final, confirmatory usability study conducted wi
 
 ### When summative evaluation is required
 
-Summative evaluation is required when the device has critical tasks (see Section 5) and the Content guidance Category 3 applies (see Section 10). The 2026 final Content guidance adds **Decision Point D**: a device with a simple UI and critical tasks but a well-established safe-use history may be able to avoid summative validation with adequate written rationale; verify the exact conditions live in the final guidance.
+Summative (HF validation) test data are submitted when the device has critical tasks (see Section 5) **and** the answer at the Content guidance's **Decision Point D** is "Yes", which places the submission in Category 3 (see Section 10). If the submitter can give a rationale in lieu of HF validation testing — considering the user interface's history of use, UI complexity, and the adequacy of existing risk control measures — the answer at Decision Point D is "No" and the submission falls into **Category 2**. Decision Point D therefore decides between Category 2 and Category 3; it is not a way for a Category 3 submission to skip validation.
 
 ### Summative evaluation design
 
@@ -172,28 +172,37 @@ The UEF is maintained as a quality record and submitted to FDA (in whole or as a
 
 ## 10. FDA HF Content Guidance — Categories 1, 2, and 3
 
-The FDA "Content of Human Factors Information in Medical Device Marketing Submissions" guidance (final May 29, 2026; effective August 1, 2026) establishes three submission categories based on the nature of the modification or device and the presence of critical tasks:
+The FDA "Content of Human Factors Information in Medical Device Marketing Submissions" guidance (final May 29, 2026; FDA generally expects its new content in submissions received on or after August 1, 2026) establishes three HF submission categories based on the nature of the modification or device, the presence of critical tasks, and whether HF validation test data should be submitted:
 
-| Category | Trigger | Required submission content |
-|----------|---------|----------------------------|
-| **Category 1** | Modification with **no change** to UI, user population, use environment, training requirements, or labeling | Summary statement only; no HFE/UE report required |
-| **Category 2** | New device **without** critical tasks, OR modification that does **not** add or impact critical tasks | Abbreviated HFE/UE report; **no summative validation testing required** |
-| **Category 3** | New device **with** critical tasks, OR modification that adds or significantly impacts critical tasks | Comprehensive HFE/UE report including summative validation testing results |
+The category comes from four decision points in Section IV of the final guidance:
 
-> **Decision Point D (2026 final guidance):** The final guidance adds a decision point allowing Category 3 devices with simple UIs and a well-established safe-use history to potentially avoid summative validation with documented rationale. Verify the exact conditions and applicability in the final guidance text at `fda.gov`.
+| Decision point | Question | "No" | "Yes" |
+|----------------|----------|------|-------|
+| **A** | Is this a modification to an existing (authorized) device? | Go to C (new device) | Go to B |
+| **B** | Is there a change to the user interface, intended users, uses, use environments, training, or labeling? | **Category 1** | Go to C |
+| **C** | Based on the URRA, are there critical tasks (new device), or new or impacted critical tasks (modified device)? | **Category 2** | Go to D |
+| **D** | Given UI history of use, UI complexity, and adequacy of existing risk control measures, should HF validation test data be submitted? | **Category 2** (submit a rationale in lieu of HF validation testing) | **Category 3** |
+
+| Category | Reached by | HF validation test data |
+|----------|-----------|-------------------------|
+| **Category 1** | A = Yes, B = No | Not submitted |
+| **Category 2** | C = No, or D = No | Not submitted; if reached via D, include the rationale in lieu of HF validation testing |
+| **Category 3** | C = Yes and D = Yes | Submitted (summative/HF validation results) |
+
+> The exact HF information recommended for each category (summaries, URRA, descriptions, reports) is listed in the final guidance; check the PDF for the per-category content list rather than relying on this summary.
 
 ### Determining the category
 
-1. Is this a modification or a new device?
-2. Does the device (or modification) involve any change to the user interface, user population, use environment, training requirements, or labeling?
-3. Are there critical tasks (tasks where use error could cause serious harm)?
-4. Does the modification add, remove, or significantly impact any critical task?
+1. Decision Point A: is this a modification to an authorized device, or a new device?
+2. Decision Point B (modifications only): does the change touch the user interface, intended users, uses, use environments, training, or labeling?
+3. Decision Point C: does the URRA identify critical tasks (or new or impacted critical tasks for a modification)?
+4. Decision Point D: considering UI history of use, UI complexity, and the adequacy of existing risk controls, should HF validation test data be submitted, or can a rationale be given instead?
 
 The category determination must be documented in the HFE/UE submission content and justified with reference to the Content guidance.
 
 ### Risk-proportionate depth
 
-The Content guidance requires that the **depth and rigor of HFE/UE documentation scale with risk.** A device with a simple, low-risk UI and no critical tasks (Category 2) requires far less documentation than a device with complex critical tasks (Category 3). However, even Category 2 submissions must provide an abbreviated HFE/UE report covering the use specification, task analysis, and rationale for the absence of critical tasks.
+The Content guidance requires that the **depth and rigor of HFE/UE documentation scale with risk.** A device with a simple, low-risk UI and no critical tasks (Category 2 via Decision Point C) needs far less documentation than a device with complex critical tasks (Category 3). A device that has critical tasks can also land in Category 2 via Decision Point D, but only with a documented rationale for not submitting HF validation test data. Category 2 submissions still need HF information supporting the category determination (for example the use specification, URRA, and the rationale); check the guidance for the exact list.
 
 ---
 
@@ -214,9 +223,9 @@ Use errors identified through the URRA that create hazardous situations must be 
 
 HFE/UE rigor should be proportionate to the complexity of the UI and the severity of potential use-related harm. For a software device with a simple user interface and no critical tasks:
 
-- Minimum baseline: use specification + URRA determining no critical tasks exist + rationale → Category 2 determination → abbreviated HFE/UE report
+- Minimum baseline: use specification + URRA determining no critical tasks exist → Category 2 (Decision Point C = No) → HF information per the guidance's Category 2 list
 - Formative evaluation: strongly encouraged even for Category 2 devices; evidence of iterative UI refinement demonstrates good engineering practice
-- Summative evaluation: not required for Category 2; required for Category 3
+- Summative (HF validation) data: not submitted for Category 2; submitted for Category 3. If critical tasks exist and the team relies on Decision Point D = No, audit the rationale (UI history of use, UI complexity, adequacy of existing risk controls) as a key item
 
 As UI complexity, user population diversity (lay users vs. clinical specialists), or severity of potential use-related harm increases, proportionate escalation toward comprehensive Category 3 documentation with summative validation is expected.
 
@@ -229,11 +238,11 @@ As UI complexity, user population diversity (lay users vs. clinical specialists)
 - [ ] **Use specification** — documents intended use/indications, intended user population(s) with relevant characteristics, use environment(s), UI description, and operating principle. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.1; FDA "Applying Human Factors…" Feb 3, 2016._
 - [ ] **Use-Related Risk Analysis (URRA)** — task analysis and use-error identification for all user tasks; hazardous situations and severity assessment for each use error; use-error risks entered into the ISO 14971 Risk Management File. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.3–5.4; FDA "Applying Human Factors…" Feb 3, 2016._
 - [ ] **Critical task identification** — explicit list of tasks whose incorrect or failed execution could result in serious harm; severity-focused analysis; used to scope summative evaluation and determine Content guidance category. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.4; FDA "Content of Human Factors Information…" final May 29, 2026._
-- [ ] **UI specification** — documented intended design of all user-interface elements (screens, controls, alarms, alerts, displays, labels) at sufficient fidelity for verification and evaluation; design output per 21 CFR 820.30(d). _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.6._
+- [ ] **UI specification** — documented intended design of all user-interface elements (screens, controls, alarms, alerts, displays, labels) at sufficient fidelity for verification and evaluation; design output per ISO 13485:2016 Clause 7.3.4 (21 CFR 820.10(c); formerly 820.30(d)). _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.6 (FDA recognition 5-129)._
 - [ ] **Formative evaluation protocol(s) and report(s)** — iterative usability studies during development; representative participants; documented findings and design changes; demonstrates proactive usability risk management. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.7; FDA "Applying Human Factors…" Feb 3, 2016._
-- [ ] **Summative (validation) evaluation protocol and report** — required when Category 3 applies; conducted with production-equivalent UI under realistic conditions; covers all critical tasks with representative users; pre-specified success criteria; documents use errors, near-misses, root-cause analysis, and safety conclusion. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.9; FDA "Content of Human Factors Information…" final May 29, 2026._
+- [ ] **Summative (validation) evaluation protocol and report** — required when Category 3 applies (Decision Point D = Yes); conducted with production-equivalent UI under realistic conditions; covers all critical tasks with representative users; pre-specified success criteria; documents use errors, near-misses, root-cause analysis, and safety conclusion. _Cite: IEC 62366-1:2015+AMD1:2020, Clause 5.9; FDA "Content of Human Factors Information…" final May 29, 2026._
 - [ ] **Usability Engineering File (UEF)** — master compilation containing or referencing all usability engineering records (use specification, URRA, critical task list, UI specification, evaluation plans, formative reports, summative report, residual risk disposition). _Cite: IEC 62366-1:2015+AMD1:2020, Clause 4.1; FDA "Applying Human Factors…" Feb 3, 2016._
-- [ ] **HF Content guidance category determination** — documented justification of Category 1, 2, or 3 based on whether the device is new or a modification, whether critical tasks exist, and whether modifications affect critical tasks; reference to Decision Point D rationale if applicable. _Cite: FDA "Content of Human Factors Information in Medical Device Marketing Submissions," final May 29, 2026 (effective Aug 1, 2026)._
+- [ ] **HF Content guidance category determination** — documented walk through Decision Points A–D: new device or modification, UI/user/use/environment/training/labeling changes, critical tasks per the URRA, and whether HF validation data are submitted; if Category 2 was reached at Decision Point D, the rationale in lieu of HF validation testing (UI history of use, UI complexity, adequacy of existing risk controls). _Cite: FDA "Content of Human Factors Information in Medical Device Marketing Submissions," final May 29, 2026 (new content generally expected from Aug 1, 2026)._
 
 ---
 

@@ -102,9 +102,9 @@ dicom-expert skill"). To confirm an install, ask the agent to list its skills, o
 Screening instruments, calculators, intake and documentation: anxiety-screening, bipolar-risk-interview,
 cardiovascular-risk, clinical-documentation, cognitive-concerns-intake, critical-care-severity, depression-screening,
 distress-screening, eating-risk-checklist, emergency-decision-rules, functional-impairment-interview,
-geriatrics-tools, intake-interview, medication-tools, motivation-assessment, opioid-mme-calculator,
-pediatrics-calculators, primary-care-general, renal-metabolic, sleep-diary, substance-screening, suicide-screening,
-trauma-screening, treatment-planning, ultra-brief-screening, wellbeing-screening.
+geriatric-assessment, intake-interview, medication-calculators, motivation-assessment, opioid-mme-calculator,
+pediatrics-calculators, primary-care-calculators, renal-metabolic-calculators, sleep-diary, substance-screening,
+suicide-screening, trauma-screening, treatment-planning, ultra-brief-screening, wellbeing-screening.
 
 These support trained clinicians. They don't diagnose, and their output needs clinical review. Several reproduce
 third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.md)).
@@ -120,7 +120,7 @@ third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.
 |---|---|---|
 | fda-510k-audit | Audits a device-software codebase for 510(k) readiness | Shell, Python 3.9+ |
 | design-history-authoring | IEC 62304, ISO 14971 and FDA software documents | |
-| aisvs | OWASP AISVS controls built into AI/ML work | |
+| owasp-aisvs | OWASP AISVS controls built into AI/ML work | |
 
 ### training (1)
 | Skill | What it does | Needs |
@@ -132,7 +132,7 @@ third-party instruments under their own terms (see [THIRD_PARTY.md](THIRD_PARTY.
 |---|---|---|
 | skills-marketplace-manager | Packages skills as plugins for every agent host | Shell and host CLIs to test |
 | rework-agents-md | Audits and restructures AGENTS.md and each host's instruction files | Shell |
-| nextjs-migration | Moves React/Vite apps to the Next.js App Router | |
+| vite-to-nextjs-migration | Moves React/Vite apps to the Next.js App Router | |
 | docusaurus-expert | Builds and maintains Docusaurus sites | |
 
 ### creative (2)
@@ -179,5 +179,5 @@ text and datasets keep their own terms: see [THIRD_PARTY.md](THIRD_PARTY.md). No
 
 - `avoid-ai-writing` is by Conor Bronsdon, MIT (`plugins/author/skills/avoid-ai-writing/LICENSE`).
 - `flipbook-reader` bundles StPageFlip by Nodlik, MIT (`plugins/creative/skills/flipbook-reader/assets/vendor/page-flip.LICENSE`).
-- `aisvs/references/requirements-*.md` and `ai-coding-tools.md` contain OWASP AISVS text, © OWASP Foundation,
-  CC BY-SA 4.0 (`plugins/regulated-software/skills/aisvs/LICENSE`).
+- `owasp-aisvs/references/requirements-*.md` and `ai-coding-tools.md` contain OWASP AISVS text, © OWASP Foundation,
+  CC BY-SA 4.0 (`plugins/regulated-software/skills/owasp-aisvs/LICENSE`).

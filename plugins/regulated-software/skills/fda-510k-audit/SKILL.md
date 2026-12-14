@@ -10,6 +10,8 @@ Audit a medical-device **software** codebase for FDA 510(k) submission readiness
 traceability checklist, a gap report, and a remediation backlog.
 
 **This is an internal gap-analysis aid, not regulatory or legal advice.** See `references/disclaimer.md`.
+References were last checked against FDA sources in 2026-12 (QMSR in effect since 2026-02-02; eSTAR
+mandatory for 510(k) and De Novo); the agent re-verifies dates and recognition numbers before citing them.
 
 ## When to use
 

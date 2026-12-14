@@ -16,7 +16,7 @@
 
 ## MDX fundamentals
 
-Every doc is compiled by MDX v3 into a React component. This means JSX, imports, and exports work inside docs — and also that markdown is parsed more strictly than GitHub-flavored markdown. Convention: use `.md` for plain content, `.mdx` when the file uses imports/JSX (this will become semantically meaningful in v4).
+Every doc is compiled by MDX v3 into a React component. This means JSX, imports, and exports work inside docs — and also that markdown is parsed more strictly than GitHub-flavored markdown. Convention: use `.md` for plain content, `.mdx` when the file uses imports/JSX. By default (`markdown.format: 'mdx'`) both are parsed as MDX; `markdown.format: 'detect'` parses `.md` as CommonMark and `.mdx` as MDX.
 
 ```mdx
 import MyChart from '@site/src/components/MyChart';
@@ -61,8 +61,8 @@ Write a real `description` for every page — it feeds SEO meta, social cards, a
 ## Headings, anchors, TOC
 
 - One H1 per page (or rely on `title`); start content headings at `##`.
-- Every heading gets an auto-generated anchor. Explicit IDs survive rewording: `## Install the CLI {#install-cli}`.
-- `npm run write-heading-ids` adds explicit IDs in bulk — do this before translating or before URLs matter externally.
+- Every heading gets an auto-generated anchor. Explicit IDs survive rewording. In MDX (the default format, and any `.mdx` file) write them as a comment at the end of the heading: `## Install the CLI {/* #install-cli */}`. The classic `## Install the CLI {#install-cli}` form is not valid MDX; Docusaurus accepts it only through the `markdown.mdx1Compat.headingIds` backward-compatibility option (on by default in 3.x, off under `future.v4`), so keep `{#id}` only for files parsed as CommonMark (`.md` with `markdown.format: 'detect'`).
+- `npm run write-heading-ids` adds explicit IDs in bulk — do this before translating or before URLs matter externally. Pass `-- --syntax mdx-comment` for `{/* #id */}` IDs (default is `classic`), and add `--migrate` to convert existing `{#id}` IDs.
 - TOC shows h2–h3 by default; adjust with `toc_min_heading_level` / `toc_max_heading_level` or globally in `themeConfig.tableOfContents`.
 - Inline TOC component: `import TOCInline from '@theme/TOCInline';` then `<TOCInline toc={toc} />`.
 
@@ -193,7 +193,7 @@ Single-source anything repeated (prerequisites, warnings, support matrices). Par
 ## MDX gotchas
 
 - `<` and `{` are JSX syntax. `<10ms`, `Array<string>`, `{placeholder}` in prose all break compilation — escape, backtick, or wrap.
-- HTML comments `<!-- -->` are invalid in strict MDX — use `{/* ... */}`.
+- HTML comments `<!-- -->` are invalid in strict MDX — use `{/* ... */}` (blog excerpts: `{/* truncate */}`).
 - Lowercase self-closing tags (`<br>`) must be `<br/>`.
 - Indented code (4 spaces) can trigger the indented-code-block parser — use fenced blocks.
 - When markdown must live inside JSX, surround it with blank lines, and keep JSX attribute expressions valid JS.

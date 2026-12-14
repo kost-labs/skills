@@ -2,7 +2,7 @@
 
 **Purpose:** Establishes a proportionality gate for AI/ML scope determination, describes Good Machine Learning Practice (GMLP) alignment requirements when AI/ML is in regulatory scope, and provides a checklist of required artifacts including the conditions under which a PCCP applies.
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -40,9 +40,9 @@
 | Source | Status |
 |--------|--------|
 | **GMLP Guiding Principles** (FDA, Health Canada, MHRA; October 27, 2021) | Non-binding best-practice principles; 10 principles covering the AI/ML device lifecycle. IMDRF N88:2025 addresses GMLP in the international framework. |
-| **PCCP Final Guidance** — "Marketing Submission Recommendations for a Predetermined Change Control Plan for AI-Enabled Device Software Functions" | Final December 2024 (Federal Register December 4, 2024). Voluntary; applies only when the submitter seeks pre-authorization for future model changes. |
+| **PCCP Final Guidance** — "Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions" | Final. **Current version issued August 18, 2025**; originally issued December 4, 2024 (Docket FDA-2022-D-2628; PDF `fda.gov/media/166704/download`). FDA's page does not list what changed in the August 2025 reissue; check the current PDF before relying on section-level detail in this file, which was first written against the December 2024 version. Voluntary; applies only when the submitter seeks pre-authorization for future model changes. |
 | **FD&C Act §515C** (21 U.S.C. 360e-4) | Statutory basis for PCCP; added by FDORA §3308. Authorizes FDA to approve PCCPs permitting pre-specified AI/ML modifications without a new submission. |
-| **AI Lifecycle Draft Guidance** — "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations" | Draft January 6, 2025 (comments due April 7, 2025). Covers device description, UI, labeling, risk, data management, model description, validation, performance monitoring, cybersecurity, transparency, and bias across the Total Product Lifecycle. **Verify current status** (draft vs. final) at `fda.gov` before relying on it. |
+| **AI Lifecycle Draft Guidance** — "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations" | **Still draft** as of 2026-12; issued January 7, 2025 (PDF `fda.gov/media/184856/download`; comment period ran from the Federal Register notice of availability). Covers device description, UI, labeling, risk, data management, model description, validation, performance monitoring, cybersecurity, transparency, and bias across the Total Product Lifecycle. Draft guidance is not for implementation; cite it as FDA's current thinking only, and **verify current status** (draft vs. final) at `fda.gov` before relying on it. |
 
 ---
 
@@ -120,7 +120,7 @@ A PCCP is a **voluntary** submission element that pre-authorizes specific future
 
 FD&C Act §515C (21 U.S.C. 360e-4), added by FDORA §3308. Authorizes FDA to approve a PCCP as part of a marketing submission; modifications that fall within the approved PCCP do not require a new submission.
 
-### Three components of a PCCP (per the December 2024 final guidance)
+### Three components of a PCCP (per the final guidance, current version August 18, 2025)
 
 1. **Description of Modifications** — specific planned changes to the AI/ML algorithm (e.g., model retraining on expanded data, architectural changes, output threshold adjustments); frequency; automated safeguards; manual review checkpoints
 2. **Modification Protocol** — detailed procedures for executing each modification type: data management, retraining methodology, performance evaluation and V&V, update and user-communication procedures, bias mitigation, and reference standard/ground truth confirmation
@@ -188,9 +188,9 @@ For a device where AI/ML performs a supporting, non-diagnostic function (e.g., a
 - [ ] **Post-deployment monitoring plan** — method for monitoring model performance in the field; criteria for detecting performance drift; process for re-training or update if performance degrades. _Cite: GMLP Principle 10._
 
 **PCCP (only when pre-authorizing future changes — voluntary)**
-- [ ] **PCCP — Description of Modifications** — specific, foreseeable planned changes; frequency; automated and manual safeguards; scope boundaries. _Cite: FD&C Act §515C (21 U.S.C. 360e-4); PCCP final guidance, Dec 2024._
-- [ ] **PCCP — Modification Protocol** — data management, retraining, performance evaluation/V&V, update and user-communication procedures, bias mitigation, ground-truth confirmation. _Cite: FD&C Act §515C; PCCP final guidance, Dec 2024._
-- [ ] **PCCP — Impact Assessment** — benefits/risks of planned modifications; mitigations for identified risks; demonstration that pre-authorized changes maintain acceptable safety and effectiveness. _Cite: FD&C Act §515C; PCCP final guidance, Dec 2024._
+- [ ] **PCCP — Description of Modifications** — specific, foreseeable planned changes; frequency; automated and manual safeguards; scope boundaries. _Cite: FD&C Act §515C (21 U.S.C. 360e-4); PCCP final guidance, Aug 18, 2025 (orig. Dec 4, 2024)._
+- [ ] **PCCP — Modification Protocol** — data management, retraining, performance evaluation/V&V, update and user-communication procedures, bias mitigation, ground-truth confirmation. _Cite: FD&C Act §515C; PCCP final guidance, Aug 18, 2025._
+- [ ] **PCCP — Impact Assessment** — benefits/risks of planned modifications; mitigations for identified risks; demonstration that pre-authorized changes maintain acceptable safety and effectiveness. _Cite: FD&C Act §515C; PCCP final guidance, Aug 18, 2025._
 
 ---
 

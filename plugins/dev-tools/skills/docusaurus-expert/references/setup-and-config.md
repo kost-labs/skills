@@ -19,7 +19,7 @@ cd my-site
 npm start            # dev server, http://localhost:3000, hot reload
 ```
 
-Requirements: Node.js ≥ 18 (prefer current LTS). The `classic` template bundles the docs plugin, blog plugin, pages plugin, and the classic theme — it's the right starting point for nearly every project.
+Requirements (3.10.2): Node.js ≥ 20.0 (prefer current LTS; Node 18 was dropped in 3.9) and React 18 or 19 (v4 drops React 18). The `classic` template bundles the docs plugin, blog plugin, pages plugin, and the classic theme — it's the right starting point for nearly every project.
 
 ## Project structure
 
@@ -58,7 +58,10 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   onDuplicateRoutes: 'throw',
   markdown: {
-    hooks: {onBrokenMarkdownLinks: 'throw'},
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',     // default 'warn'; replaces the deprecated top-level option
+      onBrokenMarkdownImages: 'throw',    // default already 'throw'
+    },
     mermaid: true,                        // with @docusaurus/theme-mermaid
   },
 
@@ -85,7 +88,9 @@ const config: Config = {
 export default config;
 ```
 
-Other useful top-level options: `trailingSlash` (pick `false` or `true` explicitly and stay consistent — host-dependent redirects cause SEO trouble), `staticDirectories`, `headTags`, `scripts`, `stylesheets`, `noIndex` (block indexing of staging sites), `storage` (localStorage namespacing when hosting several Docusaurus apps on one domain), `clientModules`.
+Don't use the top-level `onBrokenMarkdownLinks`: it is deprecated since 3.9 and will be removed in v4. The `markdown.hooks` options also accept a callback that returns a fallback URL (or edits the mdast node) to recover from a broken link or image.
+
+Other useful top-level options: `trailingSlash` (pick `false` or `true` explicitly and stay consistent — host-dependent redirects cause SEO trouble), `staticDirectories`, `headTags`, `scripts`, `stylesheets`, `noIndex` (block indexing of staging sites), `storage` (stable top-level option since 3.10, formerly `future.experimental_storage`: `type` and `namespace` for localStorage namespacing when hosting several Docusaurus apps on one domain; `future.v4.siteStorageNamespacing` turns namespacing on by default), `clientModules`.
 
 ## Presets vs plugins vs themes
 
@@ -114,7 +119,7 @@ Most-used options (inside `presets → classic → docs`, or `@docusaurus/plugin
 | `path` | Source folder (default `docs`) |
 | `sidebarPath` | Sidebar file |
 | `editUrl` | Base for "Edit this page"; can be a function for per-doc URLs |
-| `showLastUpdateTime` / `showLastUpdateAuthor` | Reads git history; in CI use `fetch-depth: 0` |
+| `showLastUpdateTime` / `showLastUpdateAuthor` | Reads git history; in CI use `fetch-depth: 0`. The VCS reader is configured by `future.experimental_vcs` (see Future flags) |
 | `breadcrumbs` | Default true |
 | `include` / `exclude` | Glob filters; files/folders prefixed `_` are partials, excluded by default |
 | `numberPrefixParser` | Strips `01-` prefixes from IDs/URLs (default on) — name folders `01-getting-started/` to order without polluting URLs |
@@ -124,7 +129,7 @@ Most-used options (inside `presets → classic → docs`, or `@docusaurus/plugin
 
 ## Future flags & Docusaurus Faster
 
-Since v3.8–3.10, Docusaurus ships v4 changes behind flags. Recommended for all sites:
+Since v3.8–3.10, Docusaurus ships v4 changes behind flags. 3.10 is the last 3.x release line, so these flags are the upgrade path. Recommended for all sites:
 
 ```bash
 npm install @docusaurus/faster
@@ -132,13 +137,20 @@ npm install @docusaurus/faster
 ```ts
 future: {
   v4: true,     // all v4 flags: removeLegacyPostBuildHeadAttribute, useCssCascadeLayers,
-                // siteStorageNamespacing, fasterByDefault, mdx1CompatDisabledByDefault, ...
-  faster: true, // stable since 3.10: Rspack bundler, SWC transpile/minify, Lightning CSS,
-                // persistent caching, worker threads — typically 2–4× faster builds
+                // siteStorageNamespacing, fasterByDefault, mdx1CompatDisabledByDefault
+  faster: true, // stable since 3.10 (was experimental_faster): swcJsLoader, swcJsMinimizer,
+                // swcHtmlMinimizer, lightningCssMinimizer, rspackBundler, rspackPersistentCache,
+                // mdxCrossCompilerCache, ssgWorkerThreads, gitEagerVcs
 },
 ```
 
-Flags can also be set granularly (`future: {v4: {useCssCascadeLayers: false}}`) if one causes trouble (CSS cascade layers occasionally interact with aggressive custom CSS). Strict-MDX direction to adopt now: prefer `.mdx` extension for files using JSX, `:::note[Title]` bracket syntax for admonition titles, `{/* comments */}` not `<!-- comments -->`.
+`faster: true` enables every `faster` flag. Measure the build-time gain on the site itself; the release notes give no general figure. `gitEagerVcs` switches the Git strategy to the `default-v2` preset, which reads the whole repository history in one `git log` call instead of once per file — a large win for `showLastUpdateTime`/`showLastUpdateAuthor` on big repos, and planned as the v4 default.
+
+`future.experimental_vcs` sets how file creation/last-update info is read: `true` (default preset: `default-v1`, or `default-v2` with `gitEagerVcs`), `false` (no VCS info; every file returns `null` — useful for builds without git history), a preset name (`git-ad-hoc`, `git-eager`, `hardcoded`, `disabled`, `default-v1`, `default-v2`), or a custom object with `initialize`, `getFileCreationInfo` and `getFileLastUpdateInfo` for SVN, Mercurial or other systems. Keep the default presets unless there's a reason not to.
+
+`v4: true` can change site behavior: it namespaces localStorage keys (values visitors already stored may reset once), turns on CSS cascade layers, and switches the `markdown.mdx1Compat` options (`comments`, `admonitions`, `headingIds`) off, so `{#id}` heading IDs and HTML comments in MDX stop working. Run a full build and check the site after enabling it.
+
+Flags can also be set granularly (`future: {v4: {useCssCascadeLayers: false}}`) if one causes trouble (CSS cascade layers occasionally interact with aggressive custom CSS). Strict-MDX direction to adopt now: prefer `.mdx` extension for files using JSX, `:::note[Title]` bracket syntax for admonition titles, `{/* comments */}` not `<!-- comments -->` (blog truncation: `{/* truncate */}`), and `{/* #id */}` heading IDs in MDX.
 
 ## CLI commands
 
@@ -149,7 +161,8 @@ npm run serve                 # serve the production build locally
 npm run clear                 # clear caches (.docusaurus, node_modules/.cache) — fixes weird states
 npm run swizzle               # theme component customization (see theming.md)
 npm run write-translations    # extract i18n strings
-npm run write-heading-ids     # add explicit {#ids} to headings
+npm run write-heading-ids     # add explicit heading IDs; --syntax mdx-comment writes {/* #id */},
+                              # --migrate converts existing IDs, --overwrite regenerates, --maintain-case
 npx docusaurus docs:version 1.0.0   # snapshot a docs version
 npm run deploy                # GitHub Pages deploy shortcut
 ```

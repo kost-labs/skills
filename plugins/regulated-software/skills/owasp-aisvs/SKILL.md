@@ -1,5 +1,5 @@
 ---
-name: aisvs
+name: owasp-aisvs
 description: >-
   Build OWASP AISVS (AI Security Verification Standard v1.0) compliance into
   AI/ML development as it happens — not as a retrospective audit. Use this

@@ -1,8 +1,8 @@
 # Regulatory Strategy
 
-**Purpose:** Guides selection of the appropriate 510(k) submission type, construction of substantial-equivalence arguments, predicate identification, and preparation of a complete submission package that passes the FDA Refuse-to-Accept review.
+**Purpose:** Guides selection of the appropriate 510(k) submission type, construction of substantial-equivalence arguments, predicate identification, and preparation of a complete eSTAR submission package that passes FDA technical screening (and, for the rare non-eSTAR submission, the Refuse to Accept review).
 
-> Written against FDA guidance current as of 2026-06. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
+> Written against FDA guidance current as of 2026-12. Verify currency and any FDA consensus-standard recognition numbers against live FDA sources before relying on them.
 
 ---
 
@@ -12,7 +12,7 @@
 2. [Substantial Equivalence Framework](#2-substantial-equivalence-framework)
 3. [Predicate Device Selection](#3-predicate-device-selection)
 4. [Intended Use and Indications for Use](#4-intended-use-and-indications-for-use)
-5. [Refuse-to-Accept Checklist](#5-refuse-to-accept-checklist)
+5. [eSTAR, Technical Screening, and Acceptance](#5-estar-technical-screening-and-acceptance)
 6. [Required artifacts](#6-required-artifacts)
 
 ---
@@ -33,7 +33,7 @@ Available **only when a submitter modifies its own legally marketed device**—t
 
 - The modification must not change the device's **intended use**.
 - The modification must not alter the device's **fundamental scientific technology**.
-- Evidence of equivalence relies principally on **design controls** (21 CFR 820.30 / QMSR) rather than full performance data, though new safety/effectiveness questions may trigger additional testing.
+- Evidence of equivalence relies principally on **design controls** (QMSR: 21 CFR 820.10(c) / ISO 13485:2016 Clause 7.3; formerly 21 CFR 820.30) rather than full performance data, though new safety/effectiveness questions may trigger additional testing.
 
 Guidance: "The Special 510(k) Program," FDA, September 13, 2019 (media/116418).
 
@@ -147,15 +147,23 @@ When no single predicate satisfies both intended use and technological character
 
 ---
 
-## 5. Refuse-to-Accept Checklist
+## 5. eSTAR, Technical Screening, and Acceptance
 
-FDA performs a 15-calendar-day acceptance review after submission. If the submission is missing required elements, FDA issues an RTA Hold and the review clock does not start.
+### eSTAR is mandatory
 
-RTA enforcement for cybersecurity information in cyber-device submissions began October 1, 2023.
+- **510(k):** electronic submission using eSTAR has been required since **October 1, 2023** (FR notice 2022-20512, September 22, 2022, for the guidance "Electronic Submission Template for Medical Device 510(k) Submissions").
+- **De Novo:** required since **October 1, 2025** (guidance "Electronic Submission Template for Medical Device De Novo Requests," August 2024).
+- FDA's eSTAR page states eSTAR is mandatory for "all medical device premarket notification (510(k)) and De Novo submissions, unless exempted."
+- **Current version:** nIVD eSTAR and IVD eSTAR **7.1** were listed on FDA's eSTAR page as of 2026-12. Versions change; **check the eSTAR page** (`fda.gov/medical-devices/how-study-and-market-your-device/estar-program`) for the current version before building the package, and do not reuse an older template.
+- **Submission route:** CDRH 510(k) and De Novo eSTARs must be submitted through the **CDRH Portal**.
 
-Reference: "Refuse to Accept Policy for 510(k)s," FDA, April 21, 2022 (media/83888). Acceptance checklists for Traditional/Abbreviated/Special are distinct: `fda.gov/medical-devices/premarket-notification-510k/acceptance-checklists-510ks`.
+### Technical screening (eSTAR) instead of RTA
 
-eSTAR auto-checks completeness for electronically submitted packages. Confirm the current eSTAR version requirements before submission.
+eSTAR submissions are not expected to go through a Refuse to Accept (RTA) review. FDA runs virus scanning and **technical screening** instead. If an eSTAR fails technical screening, FDA may place it on a **technical screening hold for up to 180 days** (per FDA's eSTAR page); check that page for what the submitter must send during the hold and what happens if the hold runs out. The eSTAR template's built-in completeness checks catch most missing-element problems before submission, so an audit should confirm the template is the current version and every required section is filled, not merely attached.
+
+### Refuse to Accept (non-eSTAR context only)
+
+For a submission that is exempt from eSTAR, FDA's acceptance review under "Refuse to Accept Policy for 510(k)s," FDA, April 21, 2022 (media/83888) still applies: a 15-calendar-day acceptance review, with an RTA Hold (and no review clock) if required elements are missing. The RTA acceptance checklists (`fda.gov/medical-devices/premarket-notification-510k/acceptance-checklists-510ks`) remain a useful completeness reference even for eSTAR packages, because they list the elements FDA expects. RTA enforcement for cybersecurity information in cyber-device submissions began October 1, 2023.
 
 ---
 
@@ -170,12 +178,12 @@ eSTAR auto-checks completeness for electronically submitted packages. Confirm th
 - [ ] **Substantial-equivalence comparison — intended use** — side-by-side table comparing subject device and predicate intended use; any difference analyzed for new safety/effectiveness questions. _Cite: 21 USC 360c(i)(1); 21 CFR 807.87(f); SE guidance July 28, 2014._
 - [ ] **Substantial-equivalence comparison — technological characteristics** — side-by-side comparison of technological characteristics; for each difference, data or rationale showing no new questions of safety or effectiveness. _Cite: 21 USC 360c(i)(1); SE guidance July 28, 2014._
 - [ ] **Product code and regulation identified** — three-letter product code confirmed in FDA Product Classification Database; applicable regulation number (21 CFR part/section) documented; device class (I/II/III) confirmed. _Cite: 21 CFR Chapter I, Subchapter H._
-- [ ] **Form FDA 3514 cover sheet** — completed and included. _Cite: RTA guidance, April 21, 2022 (media/83888)._
-- [ ] **Cover letter** — included; addresses submission type, device name, intended use summary, and predicate(s). _Cite: RTA guidance, April 21, 2022._
+- [ ] **Cover sheet information (Form FDA 3514 content)** — completed in the eSTAR (or as a separate form for a non-eSTAR submission). _Cite: eSTAR 510(k) guidance (FR 2022-20512); RTA guidance, April 21, 2022 (media/83888), for non-eSTAR context._
+- [ ] **Cover letter** — included; addresses submission type, device name, intended use summary, and predicate(s). _Cite: eSTAR template; RTA guidance, April 21, 2022 (non-eSTAR context)._
 - [ ] **510(k) Summary (21 CFR 807.92) or 510(k) Statement (21 CFR 807.93)** — one or the other included; if Summary, contains all required elements (807.92(a)(1)–(7)); if Statement, signed certification included. _Cite: 21 CFR 807.92; 21 CFR 807.93._
 - [ ] **Truthful and Accurate statement** — signed statement included per 21 CFR 807.87(k). _Cite: 21 CFR 807.87(k)._
-- [ ] **MDUFA user fee paid** — fee payment documentation or exemption/waiver documentation included. _Cite: 21 USC 379j; RTA guidance, April 21, 2022._
-- [ ] **Submission via eSTAR** — package submitted in current eSTAR format; confirm current eSTAR version at `fda.gov` before submission. _Cite: RTA guidance, April 21, 2022._
+- [ ] **MDUFA user fee paid** — fee payment documentation or exemption/waiver documentation included. _Cite: 21 USC 379j; verify the current MDUFA fee and payment policy at fda.gov._
+- [ ] **Submission via eSTAR through the CDRH Portal** — package built in the current eSTAR version (7.1 as of 2026-12; check the eSTAR page for the current version) and submitted through the CDRH Portal; all required eSTAR sections completed so the package passes technical screening (hold of up to 180 days if it fails). _Cite: "Electronic Submission Template for Medical Device 510(k) Submissions" (eSTAR required since Oct 1, 2023); FDA eSTAR program page._
 
 ---
 

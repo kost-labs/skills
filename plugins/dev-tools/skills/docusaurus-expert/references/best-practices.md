@@ -17,7 +17,7 @@ Establish these conventions in the repo (and a CONTRIBUTING.md) before content g
 - **File names**: lowercase-kebab-case; `.mdx` iff the file uses JSX/imports.
 - **One ordering convention**: number-prefixed folders/files (`01-intro.md`) *or* `sidebar_position` — not both.
 - **Front matter minimum** per doc: `title`, `description`. Add `sidebar_label` when titles are long.
-- **Headings**: single H1 (or none, using `title`), start at `##`, never skip levels, use explicit `{#anchors}` on headings that are externally linked.
+- **Headings**: single H1 (or none, using `title`), start at `##`, never skip levels, use explicit heading IDs on headings that are externally linked (`{/* #anchor */}` in MDX; `{#anchor}` only in CommonMark-parsed `.md`).
 - **Links**: relative file paths with extensions (`./sibling.md`, `../other/page.md`).
 - **Imports**: `@site/src/...` always.
 - **Shared snippets**: `_partials/` folders with `_`-prefixed MDX files, imported where needed — never copy-paste content that must stay in sync.
@@ -40,11 +40,11 @@ Establish these conventions in the repo (and a CONTRIBUTING.md) before content g
 - Review docs PRs with the same rigor as code: correctness, structure, link hygiene.
 - Optional but high-value CI additions: markdown linting (markdownlint), prose linting (Vale with a style guide), spell-check (cspell), and link-checking external URLs on a schedule (build only validates internal links).
 - Preview deployments (Netlify/Vercel/Cloudflare) per PR let reviewers read rendered output instead of diffs.
-- Keep the Docusaurus version current: minor upgrades in 3.x are low-risk (`npm outdated`, changelog at docusaurus.io/changelog); enable `future: {v4: true}` early so the eventual v4 jump is a non-event.
+- Keep the Docusaurus version current: minor upgrades in 3.x are low-risk (`npm outdated`, changelog at docusaurus.io/changelog); 3.10 is the last 3.x line, so enable `future: {v4: true}` early (and test the build) so the eventual v4 jump is a non-event.
 
 ## Performance
 
-- `future: {faster: true}` (Rspack/SWC/Lightning CSS) — the single biggest build-speed lever.
+- `future: {faster: true}` (Rspack/SWC/Lightning CSS, plus `gitEagerVcs` for fast last-update metadata) — the single biggest build-speed lever; measure before/after on your own site.
 - Optimize images: `@docusaurus/plugin-ideal-image` for photos; SVG for diagrams; compress before commit.
 - Don't import heavy libraries at page top-level in MDX — lazy-load inside components.
 - Audit with Lighthouse against the production build; docs sites should score ~100 on performance/SEO given static rendering.
