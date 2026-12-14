@@ -18,7 +18,7 @@ APACHE IV uses multivariable regression models derived from a large ICU cohort. 
 
 ## Coefficients and Data Files
 This toolkit does not bundle APACHE IV coefficient tables. Store approved coefficients in:
-- `skills/critical-care-severity/assets/data/apache-iv/`
+- `assets/data/apache-iv/`
 
 Follow the schema in:
 - [assets/apache-iv-coefficients-schema.md](apache-iv-coefficients-schema.md)

@@ -23,7 +23,7 @@ When using LMS parameters, apply:
 Percentile is derived from the standard normal CDF of `z`.
 
 ## Data Files
-Local data tables are bundled in `skills/pediatrics-calculators/assets/data/who/`; no download step is needed. See [data/NOTICE.md](data/NOTICE.md) for sources and licensing.
+Local data tables are bundled in `assets/data/who/`; no download step is needed. See [data/NOTICE.md](data/NOTICE.md) for sources and licensing.
 
 ## Output
 Percentile and z-score for the selected measurement.

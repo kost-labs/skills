@@ -10,13 +10,13 @@ Licensing differs by source: the WHO files are not covered by the repository's M
 ## Expected Files
 
 ### CDC (2000) z-score tables
-Stored in `skills/pediatrics-calculators/assets/data/cdc/`:
+Stored in `assets/data/cdc/`:
 - `wtage.csv` (weight-for-age z-score LMS tables)
 - `statage.csv` (stature-for-age z-score LMS tables)
 - `bmiagerev.csv` (BMI-for-age z-score LMS tables)
 
 ### WHO (2006) percentile tables
-Stored in `skills/pediatrics-calculators/assets/data/who/`:
+Stored in `assets/data/who/`:
 - `WHO-Boys-Weight-for-age-Percentiles.csv`
 - `WHO-Girls-Weight-for-age-Percentiles.csv`
 - `WHO-Boys-Length-for-age-Percentiles.csv`
