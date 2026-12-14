@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "clinical",
+  "description": "Clinical screening, assessment and documentation tools (validated instruments, calculators, intake, treatment planning).",
+  "author": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kost-labs/skills"
+}

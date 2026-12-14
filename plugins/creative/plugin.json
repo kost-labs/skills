@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "creative",
+  "description": "Image generation, art direction and sharing finished work: Adobe Firefly models, credits, references and consistent characters across a picture book or series; private flipbook reader sites for previewing a finished book.",
+  "author": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kost-labs/skills"
+}

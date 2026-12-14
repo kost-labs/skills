@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "regulated-software",
+  "description": "Building regulated and safety-critical software: FDA 510(k) readiness, IEC 62304/ISO 14971 design history, OWASP AISVS AI security, compliance training.",
+  "author": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kost-labs/skills"
+}

@@ -10,94 +10,32 @@
     {
       "name": "author",
       "description": "Fiction and narrative-nonfiction craft: structure, archetypes, prose mechanics, workshop edits, AI-ism removal.",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/avoid-ai-writing",
-        "./skills/character-archetypes",
-        "./skills/fiction-workshop",
-        "./skills/narrative-nonfiction",
-        "./skills/prose-mechanics",
-        "./skills/story-structure"
-      ]
+      "source": "./plugins/author"
     },
     {
       "name": "medical-imaging",
       "description": "DICOM data and networking, and the Orthanc DICOM server.",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/dicom-expert",
-        "./skills/orthanc-expert"
-      ]
+      "source": "./plugins/medical-imaging"
     },
     {
       "name": "regulated-software",
       "description": "Building regulated and safety-critical software: FDA 510(k) readiness, IEC 62304/ISO 14971 design history, OWASP AISVS AI security, compliance training.",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/fda-510k-audit",
-        "./skills/design-history-authoring",
-        "./skills/aisvs",
-        "./skills/course-authoring"
-      ]
+      "source": "./plugins/regulated-software"
     },
     {
       "name": "dev-tools",
       "description": "Developer tooling: CLAUDE.md/agent-instruction rework, plugin marketplaces, Vite-to-Next.js migration, Docusaurus sites.",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/rework-claude-md",
-        "./skills/marketplace-manager",
-        "./skills/nextjs-migration",
-        "./skills/docusaurus-expert"
-      ]
+      "source": "./plugins/dev-tools"
     },
     {
       "name": "clinical",
       "description": "Clinical screening, assessment and documentation tools (validated instruments, calculators, intake, treatment planning).",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/anxiety-screening",
-        "./skills/bipolar-risk-interview",
-        "./skills/cardiovascular-risk",
-        "./skills/cognitive-concerns-intake",
-        "./skills/critical-care-severity",
-        "./skills/depression-screening",
-        "./skills/distress-screening",
-        "./skills/documentation",
-        "./skills/eating-risk-checklist",
-        "./skills/emergency-decision-rules",
-        "./skills/functional-impairment-interview",
-        "./skills/geriatrics-tools",
-        "./skills/intake-interview",
-        "./skills/medication-tools",
-        "./skills/motivation-assessment",
-        "./skills/opioid-mme-calculator",
-        "./skills/pediatrics-calculators",
-        "./skills/primary-care-general",
-        "./skills/renal-metabolic",
-        "./skills/sleep-diary",
-        "./skills/substance-screening",
-        "./skills/suicide-screening",
-        "./skills/trauma-screening",
-        "./skills/treatment-planning",
-        "./skills/ultra-brief-screening",
-        "./skills/wellbeing-screening"
-      ]
+      "source": "./plugins/clinical"
     },
     {
       "name": "creative",
       "description": "Image generation, art direction and sharing finished work: Adobe Firefly models, credits, references and consistent characters across a picture book or series; private flipbook reader sites for previewing a finished book.",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/adobe-firefly",
-        "./skills/flipbook-reader"
-      ]
+      "source": "./plugins/creative"
     }
   ]
 }

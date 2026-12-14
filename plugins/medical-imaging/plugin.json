@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "medical-imaging",
+  "description": "DICOM data and networking, and the Orthanc DICOM server.",
+  "author": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kost-labs/skills"
+}

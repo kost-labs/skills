@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "author",
+  "description": "Fiction and narrative-nonfiction craft: structure, archetypes, prose mechanics, workshop edits, AI-ism removal.",
+  "author": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kost-labs/skills"
+}
