@@ -124,12 +124,12 @@ Concurrent safety screening required
          |
          v
 Screen for suicidal ideation
-(Use separate suicide screening tool - see ../../suicide-screening/)
+(Use separate suicide screening tool - see the `suicide-screening` skill)
          |
          +-- Positive for SI/HI/Self-harm?
          |        |
          |       YES --> IMMEDIATE SAFETY PROTOCOL
-         |        |      (See ../../suicide-screening/)
+         |        |      (See the `suicide-screening` skill)
          |        |
          |        v
          |   - Comprehensive safety assessment
@@ -249,20 +249,20 @@ PTSD confirmed (PCL-5 ≥33 and criteria met)
          v
 Screen for common comorbidities
          |
-         +-- Depression present? (Use PHQ-9 - see ../../depression-screening/)
+         +-- Depression present? (Use PHQ-9 - see the `depression-screening` skill)
          |        |
          |       YES --> Integrated treatment
          |        |      - Address both PTSD and depression
          |        |      - SSRIs beneficial for both
          |        |      - Trauma therapy may improve both
          |
-         +-- Anxiety present? (Use GAD-7 - see ../../anxiety-screening/)
+         +-- Anxiety present? (Use GAD-7 - see the `anxiety-screening` skill)
          |        |
          |       YES --> Integrated treatment
          |        |      - Trauma therapy addresses both
          |        |      - Consider medication if severe
          |
-         +-- Substance use? (Use AUDIT-C/DAST-10 - see ../../substance-screening/)
+         +-- Substance use? (Use AUDIT-C/DAST-10 - see the `substance-screening` skill)
                   |
                  YES --> Treatment sequence decision
                   |

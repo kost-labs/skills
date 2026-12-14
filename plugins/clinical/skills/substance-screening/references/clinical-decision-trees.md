@@ -512,16 +512,16 @@ Positive substance use screening (AUDIT-C or DAST-10)
 Screen for co-occurring mental health disorders
          |
          +-- Depression screening (PHQ-9)
-         |   See ../../depression-screening/
+         |   See the `depression-screening` skill
          |
          +-- Anxiety screening (GAD-7)
-         |   See ../../anxiety-screening/
+         |   See the `anxiety-screening` skill
          |
          +-- PTSD screening (PC-PTSD-5)
-         |   See ../../trauma-screening/
+         |   See the `trauma-screening` skill
          |
          +-- Suicide risk screening (ASQ, C-SSRS)
-         |   See ../../suicide-screening/
+         |   See the `suicide-screening` skill
          |
          v
 Co-occurring disorder identified?

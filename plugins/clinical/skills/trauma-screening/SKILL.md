@@ -188,7 +188,7 @@ For structured clinical decision trees covering screening, treatment selection, 
 
 **⚠️ TRAUMA-INFORMED CARE REQUIRED:** Follow trauma-informed principles (safety/trust, voluntary participation, patient-controlled pacing, prepare for emotional reactions). See [references/trauma-informed-approach.md](references/trauma-informed-approach.md).
 
-**Safety Assessment:** Screen for suicidal ideation (use ../../suicide-screening/), assess current safety. Crisis intervention required.
+**Safety Assessment:** Screen for suicidal ideation (use the `suicide-screening` skill), assess current safety. Crisis intervention required.
 
 **Crisis Resources:** 988 Lifeline, Text HOME to 741741, Veterans 988 Press 1, Emergency 911
 
@@ -206,11 +206,11 @@ For structured clinical decision trees covering screening, treatment selection, 
 
 **Special Populations:** Military/veterans (combat context), complex trauma (developmental/relational impact), childhood trauma (attachment issues), recent trauma <1 month (acute stress vs PTSD).
 
-**Comorbidity:** PTSD commonly co-occurs with depression (50%), substance use (30-50%), anxiety. Screen with ../../depression-screening/, ../../substance-screening/, ../../anxiety-screening/. Address in treatment planning.
+**Comorbidity:** PTSD commonly co-occurs with depression (50%), substance use (30-50%), anxiety. Screen with the `depression-screening` skill, the `substance-screening` skill, the `anxiety-screening` skill. Address in treatment planning.
 
 ## Workflow Integration
 
-**Related workflows:** ../../intake-interview/ (comprehensive intake), ../../treatment-planning/ (trauma treatment plans), ../../documentation/ (progress notes).
+**Related workflows:** the `intake-interview` skill (comprehensive intake), the `treatment-planning` skill (trauma treatment plans), the `clinical-documentation` skill (progress notes).
 
 ## Additional Resources
 

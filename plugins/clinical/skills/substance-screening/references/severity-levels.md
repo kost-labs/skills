@@ -411,10 +411,10 @@ This reference provides detailed interpretation of substance use severity across
 - Psychotic disorders: 50%+
 
 **Screening Required:**
-- Depression: See ../../depression-screening/ (PHQ-9)
-- Anxiety: See ../../anxiety-screening/ (GAD-7)
-- PTSD: See ../../trauma-screening/ (PC-PTSD-5, PCL-5)
-- Suicidal ideation: See ../../suicide-screening/ (ASQ, C-SSRS)
+- Depression: See the `depression-screening` skill (PHQ-9)
+- Anxiety: See the `anxiety-screening` skill (GAD-7)
+- PTSD: See the `trauma-screening` skill (PC-PTSD-5, PCL-5)
+- Suicidal ideation: See the `suicide-screening` skill (ASQ, C-SSRS)
 
 **Integrated treatment approach needed for co-occurring disorders**
 

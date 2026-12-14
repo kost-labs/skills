@@ -242,7 +242,7 @@ For detailed severity interpretations and treatment recommendations, see [refere
 
 **Co-occurring Conditions:**
 [Screen for depression, anxiety, PTSD, other mental health conditions]
-- See ../../depression-screening/, ../../anxiety-screening/, ../../trauma-screening/
+- See the `depression-screening` skill, the `anxiety-screening` skill, the `trauma-screening` skill
 
 **Follow-up:**
 [Recommended timing for reassessment or referral follow-up]

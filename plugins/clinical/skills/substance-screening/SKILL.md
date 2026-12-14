@@ -206,11 +206,11 @@ For structured clinical decision trees covering screening pathways, treatment se
 
 **Special Populations:** Pregnancy (immediate perinatal referral), adolescents (use CRAFFT), older adults (lower cutoffs, medication interactions), chronic pain (assess prescription use).
 
-**Comorbidity:** High rates of depression (30-50%), anxiety (20-30%), PTSD (30-50%), suicidal ideation. Screen with ../../depression-screening/, ../../anxiety-screening/, ../../trauma-screening/, ../../suicide-screening/. Integrated treatment required.
+**Comorbidity:** High rates of depression (30-50%), anxiety (20-30%), PTSD (30-50%), suicidal ideation. Screen with the `depression-screening` skill, the `anxiety-screening` skill, the `trauma-screening` skill, the `suicide-screening` skill. Integrated treatment required.
 
 ## Workflow Integration
 
-**Related workflows:** ../../intake-interview/ (comprehensive intake), ../../treatment-planning/ (substance treatment plans), ../../documentation/ (progress notes).
+**Related workflows:** the `intake-interview` skill (comprehensive intake), the `treatment-planning` skill (substance treatment plans), the `clinical-documentation` skill (progress notes).
 
 ## Additional Resources
 

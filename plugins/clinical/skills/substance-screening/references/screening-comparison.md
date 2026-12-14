@@ -355,10 +355,10 @@ This reference helps clinicians choose between AUDIT-C, DAST-10, and full AUDIT 
 ## Integration with Other Screening
 
 **Substance screening often done alongside:**
-- Depression screening: See ../../depression-screening/ (PHQ-9)
-- Anxiety screening: See ../../anxiety-screening/ (GAD-7)
-- PTSD screening: See ../../trauma-screening/ (PC-PTSD-5)
-- Suicide screening: See ../../suicide-screening/ (ASQ, C-SSRS)
+- Depression screening: See the `depression-screening` skill (PHQ-9)
+- Anxiety screening: See the `anxiety-screening` skill (GAD-7)
+- PTSD screening: See the `trauma-screening` skill (PC-PTSD-5)
+- Suicide screening: See the `suicide-screening` skill (ASQ, C-SSRS)
 
 **High comorbidity requires integrated screening approach**
 
