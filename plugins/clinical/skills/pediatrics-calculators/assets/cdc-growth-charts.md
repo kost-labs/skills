@@ -34,6 +34,7 @@ Use clinical context, growth velocity, and serial measurements. Percentiles are 
 ## Limitations
 - Reference data based on US population 1963-1994.
 - Not intended for children <2 years (use WHO standards).
+- Not recommended for BMI above the 97th percentile. For very high BMI, use CDC's 2022 extended BMI-for-age charts, which add 98th, 99th, 99.9th and 99.99th percentile curves and plot BMI up to 60 kg/m2 (2000 charts: 37). The bundled `bmiagerev.csv` is the 2000 table only; extended-chart data are not bundled. Source: https://www.cdc.gov/growth-chart-training/hcp/overview/bmi-for-age-growth-charts.html
 
 ## Example
 Age 10 years, female, BMI percentile is calculated using the BMI-for-age chart.

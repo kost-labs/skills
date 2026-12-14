@@ -10,7 +10,7 @@ Adults with community-acquired pneumonia.
 | Criterion | Points | Notes |
 |-----------|--------|-------|
 | Confusion | 1 | New disorientation to person, place, or time |
-| Urea | 1 | BUN >20 mg/dL (7 mmol/L) |
+| Urea | 1 | Urea >7 mmol/L (original definition). BUN equivalent >19.6 mg/dL (urea mmol/L x 2.8), so a whole-number BUN of 20 mg/dL or more scores |
 | Respiratory rate | 1 | >=30/min |
 | Blood pressure | 1 | SBP <90 mmHg or DBP <=60 mmHg |
 | Age | 1 | >=65 years |
@@ -29,7 +29,7 @@ Higher scores indicate higher mortality risk. Use local guidelines to determine 
 - Does not replace clinical judgment or other severity markers.
 
 ## Example Calculation
-Age 72, BUN 24 mg/dL, RR 28, SBP 118, no confusion:
+Age 72, BUN 24 mg/dL (urea 8.6 mmol/L), RR 28, SBP 118, no confusion:
 - Age 1 + Urea 1 = 2
 
 ## References

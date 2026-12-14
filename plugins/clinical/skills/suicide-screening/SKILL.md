@@ -21,7 +21,7 @@ This skill helps administer and interpret validated suicide risk screening instr
 
 | Assessment | Items | Time | Purpose | When Positive | When to Use |
 |------------|-------|------|---------|--------------|-------------|
-| **ASQ** | 4 (+1 acuity) | 20 sec | Brief screening | Any "yes" | Quick triage, medical settings |
+| **ASQ** | 4 (+1 acuity) | 20 sec | Brief screening | Any "yes" or refusal | Quick triage, medical settings |
 | **C-SSRS** | Multiple sections | 5-15 min | Comprehensive assessment | Determines risk level | Full assessment, positive ASQ |
 
 **For detailed comparison:** See [references/screening-comparison.md](references/screening-comparison.md)
@@ -44,7 +44,7 @@ Use this mode when the clinician says "start" or "administer" ASQ or C-SSRS.
 1. Confirm readiness and ensure a safe setting; if the patient is in crisis, initiate emergency protocols immediately.
 2. Ask one item at a time and wait for a response before continuing. Use the ASQ wording from its asset file; for C-SSRS, read the questions from the official, unaltered form (the asset file lists domains only).
 3. If any response is positive, **pause the screening** and move immediately to comprehensive risk assessment and safety planning.
-4. For ASQ: any "yes" requires the acuity question and full assessment.
+4. For ASQ: any "yes" (or refusal) requires the acuity question, then a BSSA (non-acute) or STAT full mental health evaluation (acute).
 5. For C-SSRS: follow the sections in order; if imminent risk is identified, stop and implement safety interventions.
 6. Document risk level, protective factors, and immediate actions.
 
@@ -54,10 +54,10 @@ Use this mode when the clinician says "start" or "administer" ASQ or C-SSRS.
 
 **Complete assessment:** [assets/asq.md](assets/asq.md)
 
-**4 questions (20 sec), Ages 10+.** Any "yes" = positive → comprehensive assessment required.
+**4 questions (20 sec), Ages 10+.** Any "yes" to 1-4, or refusal to answer = positive.
 
-**Questions:** (1) Wished dead? (2) Family better off without you? (3) Thoughts of killing yourself? (4) Ever tried?
-**If positive → Ask:** "Thoughts right now?"
+**Questions:** (1) Wished dead? (2) Family better off without you? (3) Thoughts of killing yourself? (4) Ever tried? (if yes: how? when?)
+**If positive → Ask:** "Thoughts right now?" Yes = acute positive → STAT safety/full mental health evaluation. No = non-acute positive → brief suicide safety assessment (BSSA). Patient cannot leave until evaluated (NIMH ASQ information sheet).
 
 ### C-SSRS (Columbia-Suicide Severity Rating Scale)
 
@@ -88,7 +88,7 @@ digraph assessment_selection {
     phq9_check -> cssrs [label="yes"];
     phq9_check -> cssrs [label="no\n(suspected\nrisk)"];
     asq -> asq_result;
-    asq_result -> cssrs [label="yes"];
+    asq_result -> cssrs [label="yes (BSSA;\nSTAT eval if\nQ5 yes)"];
     asq_result -> negative [label="no"];
 }
 ```
@@ -239,6 +239,7 @@ digraph risk_determination {
 
 **Resources:**
 - NIMH ASQ Toolkit: nimh.nih.gov/asq
+- NIMH ASQ information sheet: https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/asq-tool/asq-information-sheet
 - C-SSRS: cssrs.columbia.edu
 - 988 Suicide & Crisis Lifeline: 988lifeline.org
 

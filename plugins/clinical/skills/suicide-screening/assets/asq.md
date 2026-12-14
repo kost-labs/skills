@@ -9,7 +9,7 @@
 
 ## ⚠️ CRITICAL SAFETY NOTICE
 
-**ANY "yes" response requires immediate follow-up with comprehensive suicide risk assessment (C-SSRS or clinical interview).**
+**ANY "yes" to questions 1-4, or a refusal to answer, is a positive screen and requires follow-up before the patient leaves: a STAT safety/full mental health evaluation if acute (Q5 yes), otherwise a brief suicide safety assessment (BSSA).**
 
 ## The 4 ASQ Questions
 
@@ -22,12 +22,12 @@
 3. **"In the past week, have you been having thoughts about killing yourself?"**
 
 4. **"Have you ever tried to kill yourself?"**
-   - If yes: "When?"
-   - If within the past 3 months → Higher risk
+   - If yes: "How? When?"
+   - If within the past 3 months → Higher risk (clinical consideration)
 
 ## Acuity Question
 
-**If ANY of the 4 questions is "yes":**
+**Ask only if the screen is positive (any "yes" to 1-4, or refusal to answer):**
 
 5. **"Are you having thoughts of killing yourself right now?"**
 
@@ -37,9 +37,13 @@
 
 **Positive Screen:**
 - Any "yes" response to questions 1-4
+- Patient refuses to answer (treat as positive)
 
 **Negative Screen:**
-- All "no" responses to questions 1-4
+- All "no" responses to questions 1-4 (Q5 not asked; clinical judgment can override)
+
+**Acute positive:** "Yes" to question 5 (imminent risk)
+**Non-acute positive:** "No" to question 5 (potential risk)
 
 ### Risk Level
 
@@ -62,11 +66,11 @@
 
 **REQUIRED next steps:**
 
-1. **Do not leave patient alone**
-2. **Conduct comprehensive suicide risk assessment:**
-   - Use C-SSRS (see [c-ssrs.md](c-ssrs.md))
-   - OR thorough clinical suicide risk assessment
+1. **Patient cannot leave until evaluated for safety;** alert the responsible physician/clinician
+2. **Non-acute positive (Q5 "no"):** Brief suicide safety assessment (BSSA) to decide whether a full mental health evaluation is needed
+   - NIMH ASQ toolkit includes a BSSA guide; the C-SSRS (see [c-ssrs.md](c-ssrs.md)) or a thorough clinical assessment can support it
    - See [../references/risk-assessment-protocol.md](../references/risk-assessment-protocol.md)
+   - **Acute positive (Q5 "yes"):** see below
 
 3. **Determine risk level** (low, moderate, high, imminent)
 
@@ -79,10 +83,10 @@
 
 ### If "Yes" to Acuity Question (#5)
 
-**Current suicidal ideation = IMMEDIATE action:**
-- Patient safety is priority
+**Acute positive = imminent risk, IMMEDIATE action:**
+- STAT safety and full mental health evaluation; patient cannot leave until evaluated
+- Keep patient in sight; alert the responsible physician/clinician
 - May need one-to-one observation
-- Psychiatric evaluation before medical discharge
 - Consider emergency department or crisis services
 - Remove means of self-harm
 
@@ -99,15 +103,15 @@
 2. Family better off if you were dead (past few weeks): [Yes/No]
 3. Thoughts of killing yourself (past week): [Yes/No]
 4. Ever tried to kill yourself: [Yes/No]
-   - If yes, when: [Date/timeframe]
+   - If yes, how and when: [Method / date or timeframe]
 
-**If any yes - Acuity Question:**
+**If positive (any yes or refused) - Acuity Question:**
 5. Thoughts of killing yourself right now: [Yes/No]
 
-**Result:** [Negative screen / Positive screen]
+**Result:** [Negative screen / Non-acute positive / Acute positive]
 
 **If Positive:**
-- Follow-up assessment: [C-SSRS / Clinical interview - see separate note]
+- Follow-up: [BSSA (non-acute) / STAT safety and full mental health evaluation (acute)] - tool used: [C-SSRS / clinical interview / other]
 - Risk level determined: [Low/Moderate/High/Imminent]
 - Safety interventions: [List]
 - Disposition: [Plan]

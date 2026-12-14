@@ -35,6 +35,8 @@ All formulas in this skill are derived from published research or standard medic
 ## Friedewald LDL
 - Friedewald WT, Levy RI, Fredrickson DS. Clin Chem. 1972;18:499-502.
 - StatPearls (NCBI Bookshelf): LDL calculation and limitations.
+- Martin SS, et al. Comparison of a novel method vs the Friedewald equation for estimating LDL cholesterol from the standard lipid profile. JAMA 2013;310(19):2061-2068. doi:10.1001/jama.2013.280532. https://pmc.ncbi.nlm.nih.gov/articles/PMC4226221/
+- Sampson M, et al. A new equation for calculation of LDL cholesterol in patients with normolipidemia and/or hypertriglyceridemia. JAMA Cardiol 2020;5(5). doi:10.1001/jamacardio.2020.0013. https://pmc.ncbi.nlm.nih.gov/articles/PMC7240357/
 
 ## BMI
 - CDC: BMI formula and adult classification thresholds.

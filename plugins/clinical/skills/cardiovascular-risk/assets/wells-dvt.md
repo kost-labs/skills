@@ -14,13 +14,14 @@ Adults with suspected lower extremity DVT.
 | Bedridden >=3 days or major surgery in past 12 weeks | 1 | Requires general or regional anesthesia |
 | Localized tenderness along deep venous system | 1 | - |
 | Entire leg swollen | 1 | - |
-| Calf swelling >=3 cm | 1 | Measured 10 cm below tibial tuberosity |
+| Calf swelling >=3 cm | 1 | Larger than the asymptomatic side, measured 10 cm below tibial tuberosity |
 | Pitting edema in symptomatic leg | 1 | - |
 | Collateral superficial veins (non-varicose) | 1 | - |
+| Previously documented DVT | 1 | Added in the 2003 modified (two-level) score |
 | Alternative diagnosis at least as likely as DVT | -2 | - |
 
 ## Algorithm
-Sum points across criteria. Score range: -2 to 8.
+Sum points across criteria. Score range: -2 to 9.
 
 ## Output
 Wells DVT total score.
@@ -34,7 +35,7 @@ Wells DVT total score.
 - Requires clinical judgment for alternative diagnosis.
 
 ## Example Calculation
-Active cancer, entire leg swollen, calf swelling >=3 cm, no alternative diagnosis:
+Active cancer, entire leg swollen, calf swelling >=3 cm, no previous DVT, no alternative diagnosis:
 - Score = 1 + 1 + 1 = 3 (DVT likely)
 
 ## References

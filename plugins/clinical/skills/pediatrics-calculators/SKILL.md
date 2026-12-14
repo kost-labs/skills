@@ -14,11 +14,11 @@ This skill provides structured guidance for pediatric clinical calculators and d
 | Tool | Use |
 |------|-----|
 | PECARN Head Injury Rule | Identify very low risk of clinically important TBI |
-| CDC Growth Charts | Growth percentiles for ages 2 to 20 years |
+| CDC Growth Charts | Growth percentiles for ages 2 to 20 years (BMI above 97th percentile: use 2022 extended charts) |
 | WHO Growth Standards | Growth percentiles for birth to 24 months |
 | Pediatric Weight-Based Dosing | Historical dosing rules (Clark, Young, Fried) |
 | Holliday-Segar | Maintenance fluid calculation (4-2-1 rule) |
-| Parkland Formula | Burn resuscitation volume calculation |
+| Parkland Formula | Burn resuscitation starting volume (ABA 2023: adults start at 2 mL/kg/%TBSA; classic 4 mL kept as history) |
 
 ## Interactive Mode (Lightweight)
 

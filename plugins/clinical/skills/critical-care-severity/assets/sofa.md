@@ -3,6 +3,9 @@
 ## Purpose
 Assess organ dysfunction severity in critically ill patients.
 
+## Version Note
+This asset is the original 1996 SOFA (Vincent JL et al.). An updated SOFA-2 was published in 2025 (Ranzani OT et al., JAMA 2025;334(23):2090-2103, doi:10.1001/jama.2025.20516). SOFA-2 changes several organ systems and cutoffs (for example brain, respiratory, cardiovascular and kidney criteria) and is not implemented here. Do not mix SOFA-2 cutoffs with this table. State that the score below is the 1996 version.
+
 ## Intended Population
 ICU or hospitalized adults with suspected or confirmed organ dysfunction (e.g., sepsis).
 
@@ -30,7 +33,7 @@ Six organ systems scored 0 to 4 (worst values in prior 24 hours):
 - 3: 6.0 to 11.9
 - 4: >=12.0
 
-### Cardiovascular (MAP or vasopressors)
+### Cardiovascular (MAP or vasopressors; doses in ug/kg/min, given for at least 1 hour)
 - 0: MAP >=70 mmHg
 - 1: MAP <70
 - 2: Dopamine <=5 or dobutamine (any dose)

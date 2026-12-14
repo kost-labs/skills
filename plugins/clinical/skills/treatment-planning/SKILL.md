@@ -96,7 +96,7 @@ This skill can be invoked when you need to:
 **Examples by Domain:**
 - **Depression:** "Increase daily activity to 5 days/week; PHQ-9 decrease by ~5 points in 4-6 weeks."
 - **Anxiety:** "Practice 10 minutes of relaxation daily; GAD-7 decrease by ~4 points in 4-6 weeks."
-- **Trauma:** "Complete grounding skills plan; PCL-5 decrease by 10-20 points over 8-12 weeks."
+- **Trauma:** "Complete grounding skills plan; PCL-5 decrease by ≥10 points (response indicator) over 8-12 weeks."
 - **Substance Use:** "Reduce drinking days to 1/week; AUDIT-C moves from hazardous to low range in 8 weeks."
 
 ### Level of Care Guidance
@@ -284,9 +284,9 @@ This skill can be invoked when you need to:
 - Bovend'Eerdt TJ, Botell RE, Wade DT. Writing SMART rehabilitation goals and achieving goal attainment scaling: a practical guide. Clin Rehabil. 2009;23(4):352-361.
 
 **Level of Care:**
-- American Society of Addiction Medicine (ASAM) Criteria
+- American Society of Addiction Medicine (ASAM) Criteria, 4th ed. (adults): six dimensions (Intoxication, Withdrawal, and Addiction Medications; Biomedical Conditions; Psychiatric and Cognitive Conditions; Substance Use-Related Risks; Recovery Environment Interactions; Person-Centered Considerations) and levels 1.0-4. Overview: https://www.asam.org/asam-criteria/asam-criteria-4th-edition
 - LOCUS (Level of Care Utilization System) for psychiatric services
-- Mee-Lee D, ed. The ASAM Criteria: Treatment Criteria for Addictive, Substance-Related, and Co-Occurring Conditions. 3rd ed. Carson City, NV: The Change Companies; 2013.
+- American Society of Addiction Medicine. The ASAM Criteria: Treatment Criteria for Addictive, Substance-Related, and Co-Occurring Conditions. 4th ed. Vol 1: Adults. Hazelden Publishing; 2023. (Supersedes the 3rd ed., 2013.)
 
 **Measurement-Based Care:**
 - Scott K, Lewis CC. Using measurement-based care to enhance any treatment. Cogn Behav Pract. 2015;22(1):49-59.
@@ -296,5 +296,5 @@ This skill can be invoked when you need to:
 - Bovend'Eerdt et al. SMART goals in rehab (PubMed): https://pubmed.ncbi.nlm.nih.gov/19666905/
 - Measurement-based care overview (PMC): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5250470/
 - Measurement-based care tipping point (PubMed): https://pubmed.ncbi.nlm.nih.gov/28199986/
-- LOCUS overview (AACP): https://www.communitypsychiatry.org/what-we-do/locus
+- LOCUS overview (AACP): https://www.communitypsychiatry.org/locus
 - VA/DoD CPG for Suicide Risk (2024): https://www.healthquality.va.gov/guidelines/MH/srb/VADOD-CPG-Suicide-Risk-Full-CPG-2024_Final_508.pdf

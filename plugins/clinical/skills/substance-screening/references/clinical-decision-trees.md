@@ -346,68 +346,63 @@ Assess pattern and impairment
 Substance Use Disorder Confirmed (Alcohol or Drug)
          |
          v
-Assess using ASAM Criteria dimensions:
-1. Acute intoxication/withdrawal potential
-2. Biomedical conditions
-3. Emotional/behavioral/cognitive conditions
-4. Readiness to change
-5. Relapse/continued use potential
-6. Recovery/living environment
+Assess using The ASAM Criteria, 4th ed. (2023) dimensions:
+1. Intoxication, Withdrawal, and Addiction Medications
+2. Biomedical Conditions
+3. Psychiatric and Cognitive Conditions
+4. Substance Use-Related Risks
+5. Recovery Environment Interactions
+6. Person-Centered Considerations (barriers, preferences, motivation;
+   not used for the initial level-of-care recommendation)
          |
          v
-Determine appropriate level of care
+Determine appropriate level of care (4th ed. continuum, adults)
          |
-         +-- Level 0.5: Early Intervention
+         +-- Early Intervention (separate chapter; formerly Level 0.5)
          |        |
          |        v
          |   - Hazardous use, no SUD diagnosis
-         |   - Brief intervention
-         |   - Screening, brief intervention, referral to treatment (SBIRT)
+         |   - Brief intervention / SBIRT
          |
-         +-- Level 1: Outpatient Treatment
+         +-- Level 1: Outpatient
          |        |
          |        v
-         |   - Mild-moderate SUD
-         |   - Minimal withdrawal risk
-         |   - Stable living situation
-         |   - Motivated for treatment
-         |   - 1-2 sessions per week
+         |   - 1.0 Long-Term Remission Monitoring
+         |   - 1.5 Outpatient Therapy
+         |   - 1.7 Medically Managed Outpatient (withdrawal
+         |     management / biomedical needs handled outpatient)
+         |   - Typical fit: mild-moderate SUD, stable living situation
          |
-         +-- Level 2.1: Intensive Outpatient (IOP)
+         +-- Level 2: Intensive Outpatient
          |        |
          |        v
-         |   - Moderate SUD
-         |   - Needs structure but stable enough for outpatient
-         |   - 9+ hours/week (typically 3 hours/day, 3-5 days/week)
-         |   - Can maintain work/family commitments
+         |   - 2.1 Intensive Outpatient (IOP)
+         |   - 2.5 High-Intensity Outpatient (replaces 3rd-ed.
+         |     "Partial Hospitalization")
+         |   - 2.7 Medically Managed Intensive Outpatient
+         |   - Typical fit: needs more structure but can stay
+         |     in the community; step-down from residential
          |
-         +-- Level 2.5: Partial Hospitalization (PHP)
+         +-- Level 3: Residential
          |        |
          |        v
-         |   - Moderate-severe SUD
-         |   - Needs intensive structure
-         |   - Medical/psychiatric monitoring needed
-         |   - 20+ hours/week (typically 6 hours/day, 5 days/week)
-         |   - Step-down from inpatient
+         |   - 3.1 Clinically Managed Low-Intensity Residential
+         |   - 3.5 Clinically Managed High-Intensity Residential
+         |   - 3.7 Medically Managed Residential
+         |   - (3rd-ed. Level 3.3 eliminated; cognitive-impairment
+         |     standards now apply across all levels)
+         |   - Typical fit: needs 24-hour structure; unstable
+         |     recovery environment
          |
-         +-- Level 3: Residential/Inpatient (Non-medical)
-         |        |
-         |        v
-         |   - Severe SUD
-         |   - Unstable living environment
-         |   - Need for 24-hour structure
-         |   - Minimal medical needs
-         |   - Failed lower levels of care
-         |
-         +-- Level 4: Medically Managed Intensive Inpatient
+         +-- Level 4: Medically Managed Inpatient
                   |
                   v
             - Severe withdrawal risk
             - Serious medical/psychiatric comorbidity
-            - Acute danger to self/others
-            - Medically supervised detoxification needed
             - Stabilization then step down
 ```
+
+Sources: ASAM, *The ASAM Criteria, 4th Edition* (https://www.asam.org/asam-criteria/asam-criteria-4th-edition); ATTC Network overview handout (https://attcnetwork.org/wp-content/uploads/2023/11/Handout_MPATTC-ASAM-4th-Ed-Overview-Webinar_10.31.23-508_0.pdf). Dimension and level names only; apply the full criteria from the licensed text.
 
 ## Decision Tree 7: Withdrawal Management
 

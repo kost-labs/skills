@@ -106,7 +106,7 @@ Use this mode when the clinician says "start" or "administer" the PHQ-2/PHQ-9.
 - **9 items**, 0-3 scale each, total score 0-27
 - **Cutoff ≥10:** 88% sensitivity/specificity for major depression
 - **Item 9:** Screens for suicidal ideation - requires immediate follow-up if positive
-- **Treatment response:** 5-point decrease = response, 10-point = clinically significant
+- **Treatment monitoring:** ≥5-point change = minimal clinically important difference (Löwe 2004); ≥50% reduction = response; score <5 = remission (NCQA measure definitions)
 - **Validated** for screening, diagnosis support, and treatment monitoring
 
 ### PHQ-2 (Patient Health Questionnaire-2)
@@ -220,10 +220,11 @@ digraph treatment_decision {
 - **Baseline:** Administer at treatment start
 - **Follow-up:** Every 2-4 weeks during active treatment
 - **Response indicators:**
-  - <5-point decrease: Minimal response (consider treatment change)
-  - 5-9 point decrease: Partial response (continue, monitor)
-  - ≥10-point decrease: Clinically significant improvement
+  - <5-point decrease: Below the minimal clinically important difference (consider treatment change)
+  - ≥5-point decrease but <50% reduction: Partial response (continue, monitor)
+  - ≥50% reduction from baseline: Response
   - Score <5: Remission (treatment goal)
+  - Sources: MCID 5 points (Löwe et al., 2004); response/remission per NCQA measure definitions
 
 **Do NOT use PHQ-2 for treatment monitoring** - insufficient detail
 
@@ -262,6 +263,8 @@ digraph treatment_decision {
 **Primary Literature:**
 - Kroenke K, Spitzer RL, Williams JB. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med. 2001;16(9):606-613.
 - Kroenke K, Spitzer RL, Williams JB. The Patient Health Questionnaire-2: validity of a two-item depression screener. Med Care. 2003;41(11):1284-1292.
+- Löwe B, Unützer J, Callahan CM, Perkins AJ, Kroenke K. Monitoring depression treatment outcomes with the Patient Health Questionnaire-9. Med Care. 2004 Dec (PMID 15550799).
+- NCQA. Depression Remission or Response measure (remission = PHQ-9 <5; response = ≥50% reduction), as described in AHRQ PQMP measure documentation: https://www.ahrq.gov/sites/default/files/wysiwyg/pqmp/measures/depression/chipra-247-section-2.pdf
 
 **Clinical Guidelines:**
 - American Psychological Association. (2019). Clinical Practice Guideline for the Treatment of Depression.

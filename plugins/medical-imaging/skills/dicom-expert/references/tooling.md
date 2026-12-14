@@ -107,11 +107,12 @@ dciodvfy file.dcm                             # IOD validation (dicom3tools)
 
 ```bash
 docker run -p 8042:8042 -p 4242:4242 \
-  -e ORTHANC__REGISTERED_USERS='{"dev":"dev"}' jodogne/orthanc-plugins
+  -e ORTHANC__REGISTERED_USERS='{"dev":"dev"}' \
+  -e DICOM_WEB_PLUGIN_ENABLED=true orthancteam/orthanc   # env-var config is an orthancteam image feature; pin a version
 ```
 
 - DIMSE on 4242 (AE ORTHANC), REST + web UI on 8042, DICOMweb plugin at `/dicom-web/`.
-- REST for tests: `POST /instances` (upload), `/studies/{id}` (browse), `/tools/reset`, `/modalities/{m}/store` (C-STORE out).
+- REST for tests: `POST /instances` (upload), `/studies/{id}` (browse), `/modalities/{m}/store` (C-STORE out). Reset between suites with a fresh container/volume or REST deletes — `/tools/reset` only restarts Orthanc, it does not wipe stored data.
 - Configure your app as a modality in Orthanc config to test C-MOVE destinations.
 - CI pattern: docker-compose Orthanc + seed fixtures via REST + run integration tests (store → query → retrieve → assert round-trip fidelity).
 

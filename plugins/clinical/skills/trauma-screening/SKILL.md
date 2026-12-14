@@ -17,10 +17,10 @@ This skill helps administer and interpret validated PTSD and trauma screening in
 
 | Assessment | Items | Time | Purpose | Cutoff | When to Use |
 |------------|-------|------|---------|--------|-------------|
-| **PC-PTSD-5** | 5 | 1-2 min | Brief screen | ≥3 | Primary care, triage, initial screening |
-| **PCL-5** | 20 | 5-10 min | Comprehensive assessment | ≥33 | After positive PC-PTSD-5, treatment monitoring |
+| **PC-PTSD-5** | 5 | 1-2 min | Brief screen | ≥4 (consider ≥3 for women) | Primary care, triage, initial screening |
+| **PCL-5** | 20 | 5-10 min | Comprehensive assessment | 31-33 | After positive PC-PTSD-5, treatment monitoring |
 
-**Decision guide:** Start with PC-PTSD-5 for quick screening. If score ≥3, administer full PCL-5. See [references/screening-comparison.md](references/screening-comparison.md) for detailed guidance.
+**Decision guide:** Start with PC-PTSD-5 for quick screening. If score ≥4 (or ≥3 where a lower cut-point is used, e.g., women when evaluation resources allow), administer full PCL-5. See [references/screening-comparison.md](references/screening-comparison.md) for detailed guidance.
 
 ### Assessment Selection Decision Tree
 
@@ -32,7 +32,7 @@ digraph assessment_selection {
     start [label="Trauma\nExposure\nReported", shape=ellipse];
     time_check [label="Time/setting?", shape=diamond];
     pc_ptsd [label="PC-PTSD-5\n(1-2 min)\n5 questions", style="filled", fillcolor=lightblue];
-    pc_result [label="PC-PTSD-5\nscore ≥3?", shape=diamond];
+    pc_result [label="PC-PTSD-5\nscore ≥4?\n(≥3 if lower\ncut-point used)", shape=diamond];
     pcl5 [label="PCL-5\n(5-10 min)\n20 items", style="filled", fillcolor=lightgreen];
     monitor [label="Negative Screen\nRoutine\nMonitoring", style="filled", fillcolor=gray90];
     direct_pcl [label="PCL-5 Directly\n(comprehensive)", style="filled", fillcolor=lightgreen];
@@ -41,8 +41,8 @@ digraph assessment_selection {
     time_check -> pc_ptsd [label="Brief\nscreening"];
     time_check -> direct_pcl [label="Full\nassessment\nneeded"];
     pc_ptsd -> pc_result;
-    pc_result -> pcl5 [label="yes\n(≥3)"];
-    pc_result -> monitor [label="no\n(0-2)"];
+    pc_result -> pcl5 [label="yes"];
+    pc_result -> monitor [label="no"];
 }
 ```
 
@@ -53,16 +53,18 @@ digraph assessment_selection {
 ## Quick Reference: Severity Levels
 
 ### PC-PTSD-5 Interpretation
-- **0-2:** Negative screen - PTSD unlikely, routine monitoring
-- **≥3:** Positive screen - Administer full PCL-5 for comprehensive assessment
+- **0-3:** Negative screen at the standard cut-point - routine monitoring
+- **≥4:** Positive screen - Administer full PCL-5 for comprehensive assessment
+- **3:** Treat as positive if using the lower cut-point (National Center for PTSD: consider for women in settings where evaluation resources are available)
 
-### PCL-5 Severity Levels
+### PCL-5 Severity Bands (local convention)
+*These bands are not published by the National Center for PTSD; the only published threshold is the 31-33 cut-point for probable PTSD. Use them for workflow triage only.*
 - **0-30:** Subclinical/mild - Watchful waiting, psychoeducation
 - **31-44:** Moderate PTSD - Evidence-based trauma therapy recommended
 - **45-59:** Severe PTSD - Active treatment strongly recommended, specialty referral
 - **≥60:** Extreme PTSD - Immediate intervention, consider higher level of care
 
-**Treatment response:** 10-20 point decrease = clinically significant improvement
+**Treatment response:** ≥10-point decrease = indicator of response (National Center for PTSD); a post-treatment score <28 may indicate clinically significant change (Marx et al., 2022)
 
 For detailed severity interpretations and treatment recommendations, see [references/severity-levels.md](references/severity-levels.md)
 
@@ -87,7 +89,8 @@ Use this mode when the clinician says "start" or "administer" the PC-PTSD-5/PCL-
 **Quick Facts:**
 - 5 binary (Yes/No) questions covering DSM-5 PTSD symptom clusters
 - Score 1 point for each "Yes" response
-- Cutoff ≥3: Optimal balance of sensitivity (93%) and specificity (85%)
+- Cut-point ≥4: best balance of false negatives and false positives overall and for men (National Center for PTSD); consider ≥3 for women where evaluation resources allow
+- Original validation (Prins 2016): ≥3 sensitivity 0.95 / specificity 0.85; ≥4 sensitivity 0.83 / specificity 0.91
 - Positive screen indicates need for full PTSD assessment (PCL-5)
 - Requires trauma exposure; not administered if no trauma history
 
@@ -99,8 +102,8 @@ Use this mode when the clinician says "start" or "administer" the PC-PTSD-5/PCL-
 5. Guilt/self-blame
 
 **Next Steps:**
-- Score 0-2: Monitor, reassess if symptoms emerge
-- Score ≥3: **Administer full PCL-5** for comprehensive assessment
+- Score below the cut-point: Monitor, reassess if symptoms emerge
+- Score ≥4 (or ≥3 with the lower cut-point): **Administer full PCL-5** for comprehensive assessment
 
 ### PCL-5 (PTSD Checklist for DSM-5)
 
@@ -109,7 +112,7 @@ Use this mode when the clinician says "start" or "administer" the PC-PTSD-5/PCL-
 **Quick Facts:**
 - 20 items mapping to DSM-5 PTSD criteria (0-4 Likert scale)
 - Total score range: 0-80
-- Cutoff ≥33: Probable PTSD diagnosis (requires clinical interview to confirm)
+- Cut-point 31-33: Probable PTSD (lower end for screening, higher end for provisional diagnosis; clinical interview required to confirm)
 - Tracks symptom severity and treatment response
 - Can assess DSM-5 diagnostic criteria via cluster analysis
 
@@ -126,9 +129,9 @@ Use this mode when the clinician says "start" or "administer" the PC-PTSD-5/PCL-
 - ≥2 Cluster E items rated ≥2
 
 **Clinical Cutoffs:**
-- Total score ≥33: Probable PTSD (clinical interview required for formal diagnosis)
-- 10-20 point change: Clinically significant improvement
-- 5-10 point change: Reliable improvement
+- Total score 31-33 or higher: Probable PTSD (clinical interview required for formal diagnosis)
+- ≥10-point decrease: Indicator of treatment response (National Center for PTSD)
+- Score <28 after treatment: May indicate clinically significant change (Marx et al., 2022)
 
 ## Clinical Decision-Making
 
@@ -139,7 +142,7 @@ digraph trauma_response {
     rankdir=TB;
     node [shape=box, style=rounded];
 
-    positive [label="Positive Screen\nPC-PTSD-5 ≥3\nor\nPCL-5 ≥33", shape=ellipse, style="filled", fillcolor=yellow];
+    positive [label="Positive Screen\nPC-PTSD-5 ≥4 (≥3)\nor\nPCL-5 ≥31-33", shape=ellipse, style="filled", fillcolor=yellow];
 
     assess_safety [label="Assess Safety:\n• Suicidal ideation?\n• Substance use?\n• Dissociation?", style="filled", fillcolor=orange];
 
@@ -147,7 +150,7 @@ digraph trauma_response {
 
     crisis [label="CRISIS RESPONSE:\n• Safety protocol\n• Stabilization\n• Do not proceed\n  with trauma work", style="filled", fillcolor=red, fontcolor=white];
 
-    assess_severity [label="Assess PTSD\nSeverity\n(PCL-5 score)", style="filled", fillcolor=lightblue];
+    assess_severity [label="Assess PTSD\nSeverity\n(PCL-5 score;\nlocal bands)", style="filled", fillcolor=lightblue];
 
     mild [label="PCL-5 0-30\nMild/Subclinical", shape=box];
     moderate [label="PCL-5 31-44\nModerate", shape=box];
@@ -192,7 +195,7 @@ For structured clinical decision trees covering screening, treatment selection, 
 
 **Crisis Resources:** 988 Lifeline, Text HOME to 741741, Veterans 988 Press 1, Emergency 911
 
-**Escalate when:** Active SI, severe impairment, PCL-5 ≥60, psychotic symptoms, severe self-harm
+**Escalate when:** Active SI, severe impairment, very high PCL-5 (≥60, local band), psychotic symptoms, severe self-harm
 
 ## Documentation
 
@@ -224,9 +227,11 @@ For structured clinical decision trees covering screening, treatment selection, 
 
 **PC-PTSD-5:**
 - Prins A, Bovin MJ, Smolenski DJ, et al. The Primary Care PTSD Screen for DSM-5 (PC-PTSD-5): Development and evaluation within a veteran primary care sample. J Gen Intern Med. 2016;31(10):1206-1211.
+- National Center for PTSD. Primary Care PTSD Screen for DSM-5 (PC-PTSD-5). https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp
 
 **PCL-5:**
 - Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). National Center for PTSD, 2013.
 - Bovin MJ, et al. Psychometric properties of the PTSD Checklist for Diagnostic and Statistical Manual of Mental Disorders–Fifth Edition (PCL-5) in veterans. Psychological Assessment. 2016;28(11):1379-1391.
+- National Center for PTSD. PTSD Checklist for DSM-5 (PCL-5). https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp
 
 **Public domain - VA National Center for PTSD, freely available for clinical and research use**

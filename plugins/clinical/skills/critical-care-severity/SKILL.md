@@ -14,9 +14,9 @@ This skill provides structured guidance for common critical care severity and ne
 | Tool | Use |
 |------|-----|
 | Glasgow Coma Scale (GCS) | Level of consciousness assessment |
-| SOFA | Organ dysfunction severity |
-| qSOFA | Sepsis risk screening outside ICU |
-| MELD | Liver disease severity / transplant prioritization |
+| SOFA | Organ dysfunction severity (1996 SOFA; SOFA-2 published 2025, see asset note) |
+| qSOFA | Prognostic flag in suspected infection outside ICU (not a standalone sepsis screen) |
+| MELD | Liver disease severity / transplant prioritization (original MELD and MELD 3.0) |
 | NIH Stroke Scale (NIHSS) | Neurologic deficit severity in stroke |
 | APACHE IV | ICU severity and mortality prediction (complex) |
 

@@ -25,8 +25,8 @@ The 4AT consists of four items:
 Total score range: 0 to 12.
 
 ## Interpretation
-- **0:** delirium or severe cognitive impairment unlikely
-- **1 to 3:** possible cognitive impairment
+- **0:** delirium and moderate to severe cognitive impairment unlikely
+- **1 to 3:** possible moderate to severe cognitive impairment
 - **>=4:** possible delirium (with or without cognitive impairment)
 
 ## Limitations

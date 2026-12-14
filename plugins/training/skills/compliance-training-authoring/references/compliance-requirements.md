@@ -26,12 +26,14 @@ Basis: 29 CFR 1910.1030(g)(2) — for employees with occupational exposure. **An
 
 Basis: 29 CFR 1910.1200(h) — at initial assignment and when new hazards are introduced (no fixed annual requirement, but annual refresh is common practice). Content: the standard's requirements; operations with hazardous chemicals present; location of the written hazcom program, chemical inventory, and SDSs; reading GHS labels and SDS sections; physical/health hazards of workplace chemicals; protective measures; the employer's labeling system.
 
+**2024 update**: OSHA's May 20, 2024 final rule revised 1910.1200 to align primarily with GHS Revision 7, and a Jan 15, 2026 final rule pushed the compliance dates back four months. Manufacturers/importers/distributors: substances by May 19, 2026, mixtures by Nov 19, 2027. Employers (update alternative workplace labeling, the written program, and training for newly identified hazards): substances by Nov 20, 2026, mixtures by May 19, 2028. Retrain when updated SDSs/labels reveal new hazards; flag courses built on pre-2024 label/SDS examples for review.
+
 ## Other common mandates
 
 | Training | Basis / notes |
 |---|---|
 | OSHA emergency action plan | 1910.38 — designated employees, plan-specific |
-| Workplace violence (healthcare) | State laws (e.g., CA SB 553) + Joint Commission expectations |
+| Workplace violence (healthcare) | State laws + Joint Commission expectations. California: health care facilities fall under Cal/OSHA 8 CCR 3342 (Workplace Violence Prevention in Health Care); SB 553 / Labor Code 6401.9 covers general industry and does not apply where 3342 applies |
 | Harassment prevention | State-mandated in CA (SB 1343: 1hr/2hr supervisors, biennial), NY (annual), IL, CT, others — content and cadence are state-specific; verify per client state |
 | Infection control | State dental/medical board requirements vary; CDC guidelines as content basis |
 | Fraud, waste & abuse | CMS requirement for Medicare Advantage/Part D first tier entities |

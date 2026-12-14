@@ -1,13 +1,13 @@
 ---
 name: "opioid-mme-calculator"
-description: "Use when calculating daily morphine milligram equivalents (MME) to assess opioid dose risk, document totals, or support taper planning. Based on CDC conversion factors and safety cautions."
+description: "Use when calculating daily morphine milligram equivalents (MME) to assess opioid dose risk, document totals, or support taper planning. Based on the 2022 CDC Clinical Practice Guideline conversion factors and safety cautions."
 ---
 
 # Opioid MME Calculator
 
 ## Description
 
-This skill provides a structured way to calculate total daily MME using CDC conversion factors and safety cautions. It is a support tool and does not replace clinical judgment or patient-specific considerations.
+This skill provides a structured way to calculate total daily MME using the conversion factors from the 2022 CDC Clinical Practice Guideline (which replaced the 2016 factors) and safety cautions. It is a support tool and does not replace clinical judgment or patient-specific considerations.
 
 ## Quick Reference
 

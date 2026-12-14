@@ -87,7 +87,7 @@ Risk control hierarchy (in order): inherent safe design → protective measures 
 
 ## Cybersecurity documents
 
-(2025 guidance) Threat model (STRIDE or equivalent, at system level in the deployed environment); security risk assessment (separate table from safety risks — different harm model: confidentiality/integrity/availability → patient harm paths); architecture security views (global, multi-patient harm, updatability, security use cases); SBOM (CycloneDX/SPDX, generated in CI); security testing summary; vulnerability management plan. Cross-link security risks that create safety risks into the 14971 file rather than duplicating.
+(FDA cybersecurity guidance, Feb 2026) Threat model (STRIDE or equivalent, at system level in the deployed environment); security risk assessment (separate table from safety risks — different harm model: confidentiality/integrity/availability → patient harm paths); architecture security views (global, multi-patient harm, updatability, security use cases); SBOM (CycloneDX/SPDX, generated in CI); security testing summary; vulnerability management plan. Cross-link security risks that create safety risks into the 14971 file rather than duplicating.
 
 ## AI/ML documents
 

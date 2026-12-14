@@ -27,6 +27,9 @@ CHA2DS2-VASc total score.
 ## Interpretation
 Higher scores indicate higher annual stroke risk. Use local AF guidelines to determine anticoagulation thresholds.
 
+## Guideline Variants
+The 2024 ESC/EACTS AF guideline (Van Gelder IC et al., Eur Heart J 2024;45:3314-3414) uses CHA2DS2-VA, which drops the sex category (score range 0 to 8; anticoagulation recommended at >=2, considered at 1). The 2023 ACC/AHA/ACCP/HRS AF guideline (Joglar JA et al., Circulation, doi:10.1161/CIR.0000000000001193) still names CHA2DS2-VASc as a validated score. State which variant and guideline the user is applying.
+
 ## Limitations
 - Use clinical judgment and shared decision making.
 - Not validated for rheumatic mitral stenosis or mechanical heart valves.

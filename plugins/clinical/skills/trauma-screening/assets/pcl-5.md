@@ -56,6 +56,7 @@ Below is a list of problems that people sometimes have in response to a very str
 **Interpretation:**
 
 ### Total Severity Score
+*Local convention, not official: the National Center for PTSD publishes no severity bands, only the 31-33 cut-point below.*
 - 0-30: Subclinical/mild symptoms
 - 31-44: Moderate PTSD symptoms
 - 45-59: Severe PTSD symptoms
@@ -71,8 +72,8 @@ For detailed clinical interpretation and treatment recommendations, see [referen
 4. At least 2 Cluster E items rated ≥2
 
 **Clinical Cutoff:**
-- Total score ≥33: Suggests probable PTSD (Bovin et al., 2016)
-- Recommended for screening purposes; clinical interview required for diagnosis
+- Total score 31-33 or higher: Suggests probable PTSD (National Center for PTSD; Bovin et al., 2016)
+- Lower cut-points suit screening; higher ones suit provisional diagnosis. Clinical interview required for diagnosis
 
 ### Symptom Cluster Scores
 Track individual cluster severity for treatment planning:
@@ -81,10 +82,10 @@ Track individual cluster severity for treatment planning:
 - **Cluster D (Negative cognitions/mood):** Items 8-14 (range 0-28)
 - **Cluster E (Arousal/reactivity):** Items 15-20 (range 0-24)
 
-**Clinical Significance:**
-- 10-20 point change: Clinically significant improvement
-- 5-10 point change: Reliable improvement
-- < 5 point change: Minimal/no change
+**Clinical Significance (National Center for PTSD; evidence is limited):**
+- ≥10-point decrease: Suggested indicator of treatment response
+- Post-treatment score <28: May indicate clinically significant change (Marx et al., 2022)
+- <10-point decrease: Response not yet indicated
 
 ## Documentation Template
 

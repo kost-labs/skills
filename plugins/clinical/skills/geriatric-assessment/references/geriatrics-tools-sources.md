@@ -9,7 +9,7 @@ STOPP/START v3 is CC BY 4.0 and may be reused with attribution. Mini-Cog © S. B
 - PubMed Central open access correction notes CC BY 4.0 license and criteria counts.
 
 ## 4AT
-- Bellelli G, et al. Age and Ageing 2014;44(2):213-218. (4AT development and validation).
+- Bellelli G, Morandi A, Davis DHJ, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing 2014;43(4):496-502. doi:10.1093/ageing/afu021. https://pmc.ncbi.nlm.nih.gov/articles/PMC4066613/
 - 4AT official site user guide and scoring instructions.
 
 ## Mini-Cog

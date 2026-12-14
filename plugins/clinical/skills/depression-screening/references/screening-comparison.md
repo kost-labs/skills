@@ -198,7 +198,8 @@ Administer full PHQ-9 when PHQ-2 is positive.
 **Recommendation:**
 - Consider Edinburgh Postnatal Depression Scale (EPDS) as first-line
 - PHQ-9 is acceptable alternative
-- Screen at postpartum visits (2 weeks, 6 weeks, 3 months, 6 months)
+- Pediatric practices: screen mothers at the 1-, 2-, 4-, and 6-month well-child visits (AAP; Earls MF et al. Pediatrics. 2019;143(1):e20183259)
+- Obstetric care: follow ACOG perinatal mental health screening guidance
 
 ### Adolescents
 

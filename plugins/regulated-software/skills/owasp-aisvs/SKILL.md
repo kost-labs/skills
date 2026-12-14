@@ -1,7 +1,7 @@
 ---
 name: owasp-aisvs
 description: >-
-  Build OWASP AISVS (AI Security Verification Standard v1.0) compliance into
+  Build OWASP AISVS (AI Security Verification Standard v1.01) compliance into
   AI/ML development as it happens — not as a retrospective audit. Use this
   skill whenever the user is designing, implementing, or reviewing any
   AI-enabled feature or system: LLM integrations, RAG pipelines, vector
@@ -16,11 +16,11 @@ description: >-
 
 # OWASP AISVS — Security Built Into AI Development
 
-AISVS v1.0 (OWASP's AI Security Verification Standard) is a catalogue of testable, AI-specific security requirements covering the full AI lifecycle. This skill's purpose is to make those requirements part of the normal flow of design, implementation, and review — so adherence is the path of least resistance rather than a cleanup project before release.
+AISVS v1.01 (OWASP's AI Security Verification Standard) is a catalogue of testable, AI-specific security requirements covering the full AI lifecycle. This skill's purpose is to make those requirements part of the normal flow of design, implementation, and review — so adherence is the path of least resistance rather than a cleanup project before release.
 
 ## The standard at a glance
 
-12 chapters, each with numbered requirements (`2.1.3` = chapter 2, section 1, requirement 3), each assigned Level 1–3. Cite as `v1.0-C2.1.3` in docs and PR comments.
+12 chapters, each with numbered requirements (`2.1.3` = chapter 2, section 1, requirement 3), each assigned Level 1–3. Cite as `v1.01-C2.1.3` in docs and PR comments. v1.01 (Oct 2026) keeps v1.0's numbering but adds requirements (notably in C9 and C10), retires 10.2.6, and rewords or re-levels some existing ones — always cite the version an assessment used.
 
 | Ch | Scope | Applies when the system has… |
 |---|---|---|
@@ -59,7 +59,7 @@ AISVS levels pair with ASVS levels — AISVS covers only the AI-specific layer a
 3. Flag requirements that shape architecture (instruction hierarchy, tool authorization, execution budgets, memory isolation) — these are cheap at design time and expensive later.
 
 **At implementation/PR time:**
-- For each PR touching AI surfaces, check the diff against the applicable sections; comment with specific IDs ("this input path needs v1.0-C2.1.4 — reject over-length input rather than truncating").
+- For each PR touching AI surfaces, check the diff against the applicable sections; comment with specific IDs ("this input path needs v1.01-C2.1.4 — reject over-length input rather than truncating").
 - Propose the concrete mitigation, not just the citation.
 
 **At release time:**

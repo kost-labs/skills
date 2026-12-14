@@ -100,18 +100,20 @@ This reference provides detailed interpretation of depression severity across PH
 
 ## Treatment Response Monitoring
 
-### Minimal Response (< 5-point decrease)
+*Sources: 5-point MCID (Löwe et al., 2004); response = ≥50% reduction, remission = PHQ-9 <5 (NCQA measure definitions).*
+
+### Minimal Response (< 5-point decrease, below MCID)
 - Reassess treatment plan
 - Consider treatment intensification
 - Rule out barriers to treatment adherence
 
-### Partial Response (5-9 point decrease)
+### Partial Response (≥5-point decrease, <50% reduction)
 - Continue current treatment
 - Monitor progress closely
 - Consider augmentation if plateaued
 
-### Good Response (≥10-point decrease)
-- Clinically significant improvement
+### Response (≥50% reduction from baseline)
+- Clinically significant improvement; remission if score <5
 - Continue current treatment
 - Plan for maintenance and relapse prevention
 

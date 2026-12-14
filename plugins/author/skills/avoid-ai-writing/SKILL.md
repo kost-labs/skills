@@ -4,7 +4,7 @@ description: Audit and rewrite content to remove AI writing patterns ("AI-isms")
 license: MIT
 compatibility: Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required.
 metadata:
-  version: "3.3.1"
+  version: "3.3.0"
   author: Conor Bronsdon
   tags: writing editing voice quality
   agentskills_spec: "1.0"

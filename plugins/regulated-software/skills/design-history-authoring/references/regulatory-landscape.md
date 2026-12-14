@@ -7,7 +7,7 @@ Accurate as of mid-2026. Guidance evolves — when a determination hinges on a g
 - [IEC 62304 safety classes and required deliverables](#iec-62304-safety-classes-and-required-deliverables)
 - [FDA documentation levels (2023 guidance)](#fda-documentation-levels-2023-guidance)
 - [FDA submission document set](#fda-submission-document-set)
-- [Cybersecurity documentation (2025 guidance)](#cybersecurity-documentation-2025-guidance)
+- [Cybersecurity documentation (Feb 2026 guidance)](#cybersecurity-documentation-feb-2026-guidance)
 - [AI/ML-specific documentation](#aiml-specific-documentation)
 - [QMSR and terminology](#qmsr-and-terminology)
 
@@ -20,8 +20,8 @@ Accurate as of mid-2026. Guidance evolves — when a determination hinges on a g
 | Risk standard | ISO 14971:2019 (+ ISO/TR 24971 guidance) | Risk management process & file |
 | Usability | IEC 62366-1 | Use-related risk, HFE documentation |
 | FDA guidance | Content of Premarket Submissions for Device Software Functions (final, June 2023) | What software docs go in a submission |
-| FDA guidance | Cybersecurity in Medical Devices: QMS Considerations and Content of Premarket Submissions (updated June 2025) | Security documentation |
-| FDA guidance | PCCP for AI-Enabled Device Software Functions (final, Dec 2024) | Pre-authorized AI model changes |
+| FDA guidance | Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions (final, Feb 3, 2026; supersedes the June 27, 2025 version) | Security documentation |
+| FDA guidance | PCCP for AI-Enabled Device Software Functions (final; current version Aug 18, 2025, originally Dec 4, 2024 — FDA doesn't list what changed) | Pre-authorized AI model changes |
 | FDA guidance | AI-Enabled Device Software Functions: Lifecycle Management & Marketing Submission Recommendations (draft, Jan 2025 — check current status) | AI/ML documentation across TPLC |
 | Agile bridge | AAMI TIR45 | Mapping agile practice onto 62304 |
 
@@ -74,7 +74,7 @@ Per the 2023 guidance (eSTAR structures these as discrete attachments):
 | Revision Level History | ✓ | ✓ |
 | Unresolved Anomalies list with risk assessment | ✓ | ✓ |
 
-## Cybersecurity documentation (2025 guidance)
+## Cybersecurity documentation (Feb 2026 guidance)
 
 Required for any device with software + connectivity (a "cyber device" under FD&C §524B):
 

@@ -3,6 +3,9 @@
 ## Purpose
 Estimate 10-year atherosclerotic cardiovascular disease (ASCVD) risk for primary prevention.
 
+## Current Guideline Status
+The PCE are the 2013 ACC/AHA tool. Current US guidelines use the AHA PREVENT equations instead: the 2025 AHA/ACC high blood pressure guideline (Hypertension, doi:10.1161/HYP.0000000000000249) and the 2026 ACC/AHA dyslipidemia guideline (JACC, doi:10.1016/j.jacc.2025.11.016). In the PREVENT derivation, the PCE over-estimated ASCVD risk (calibration slope about 0.5). PREVENT covers ages 30 to 79 and adds eGFR, BMI and statin use. The 2026 dyslipidemia guideline bands PREVENT 10-year ASCVD risk as <3% low, 3% to <5% borderline, 5% to <10% intermediate, >=10% high. Do not apply PREVENT thresholds to a PCE result, or PCE thresholds to a PREVENT result. PREVENT is not implemented in this skill; use the official AHA calculator (professional.heart.org/prevent).
+
 ## Intended Population
 Adults ages 40 to 79 without established ASCVD. Derived for non-Hispanic White and African American populations. Use caution in other populations.
 
@@ -105,7 +108,9 @@ Use guideline thresholds for risk categories and shared decision making. Risk es
 
 ## Example Calculation
 White male, age 55, TC 213, HDL 50, SBP 120 untreated, nonsmoker, no diabetes:
-- 10-year ASCVD risk = 5.4% (rounded)
+- Individual sum = 60.70; risk = 1 - 0.9144^exp(60.70 - 61.18)
+- 10-year ASCVD risk = 5.4% unrounded (5.38%); the guideline's own worked example rounds the sum to 60.69 and reports 5.3%
+- Same profile computed with the coefficients above: White women 2.1%, African American women 3.0%, African American men 6.1%
 
 ## References
 See: [references/cardiovascular-risk-sources.md](../references/cardiovascular-risk-sources.md)

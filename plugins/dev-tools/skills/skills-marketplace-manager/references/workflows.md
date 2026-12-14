@@ -45,7 +45,7 @@ Applies to fixing misspelled plugin names (e.g. a `501k`→`510k` correction):
 4. `claude plugin validate .` — verifies the rename chain terminates correctly.
 5. Keep the rename entry forever (append-only). Later renames chain: add `"new-name": "newer-name"` as a second entry, don't edit the first.
 
-Users on Claude Code ≥ 2.1.193 migrate automatically; older versions see plugin-not-found for the old name — note the rename in the README for them. **Marketplace names can't be renamed this way**: registering a marketplace under a corrected name is a new marketplace; users of the old one must run `/plugin marketplace add` for the new name (and optionally remove the old). Ship the old repo a final README pointing at the new name.
+Users on Claude Code versions that support `renames` migrate automatically (minimum version: check docs); older clients may see plugin-not-found for the old name — note the rename in the README for them. **Marketplace names can't be renamed this way**: registering a marketplace under a corrected name is a new marketplace; users of the old one must run `/plugin marketplace add` for the new name (and optionally remove the old). Ship the old repo a final README pointing at the new name.
 
 ## Consolidate several marketplaces into one
 
@@ -87,7 +87,7 @@ Worth adding as the repo grows: a script asserting every `plugins/*/` folder has
 |---|---|
 | Install: plugin not found | Name mismatch entry vs `plugin.json`, or marketplace not refreshed → `/plugin marketplace update` |
 | Update never arrives | `version` not bumped, or pinned in the *marketplace entry* overriding plugin.json — keep version in one place |
-| Old name broken after rename | Pre-2.1.193 client (renames unsupported) or rename chain doesn't terminate — `claude plugin validate .` |
+| Old name broken after rename | Older client without `renames` support (check docs for the minimum) or rename chain doesn't terminate — `claude plugin validate .` |
 | Relative-source plugin fails | Marketplace was added via direct URL to marketplace.json → host as git repo, or switch sources to `github` |
 | Works locally, fails from GitHub | Files referenced outside the plugin dir (cache copy severs `../`), or case-sensitive path mismatch |
 | Codex or Copilot installs every skill in the repo | Plugin `source` is the repo root with a `skills` list; those hosts ignore the list → one folder per plugin |

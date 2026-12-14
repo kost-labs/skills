@@ -50,7 +50,7 @@ Already using PHQ-9 for depression?
 **Limitations:**
 - Screen only, not assessment
 - No risk level determination
-- Positive screen requires follow-up with C-SSRS or clinical interview
+- Positive screen requires a brief suicide safety assessment (BSSA), or a STAT full mental health evaluation if acute (Q5 yes); C-SSRS or clinical interview can support the BSSA
 
 **What it tells you:**
 - Screen positive or negative
@@ -69,7 +69,8 @@ Already using PHQ-9 for depression?
 ✓ Medical patients
 
 ### Follow Positive ASQ With:
-→ C-SSRS or comprehensive clinical interview
+→ Non-acute: brief suicide safety assessment (BSSA), e.g., NIMH BSSA guide, C-SSRS, or clinical interview
+→ Acute (Q5 yes): STAT safety and full mental health evaluation
 
 ## C-SSRS (Columbia-Suicide Severity Rating Scale)
 

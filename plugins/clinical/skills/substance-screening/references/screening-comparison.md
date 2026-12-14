@@ -219,9 +219,10 @@ This reference helps clinicians choose between AUDIT-C, DAST-10, and full AUDIT 
 
 ### Screening Frequency Recommendations
 
-**Annual screening for all adults (USPSTF recommendation):**
+**Screen all adults 18+ (USPSTF Grade B: unhealthy alcohol use, 2018, includes pregnant people; unhealthy drug use, 2020). USPSTF found insufficient evidence for an optimal screening interval and gives an I statement for ages 12-17. Annual screening below is local convention:**
 - AUDIT-C at every annual visit
 - DAST-10 at annual visit or when clinically indicated
+- Sources: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/unhealthy-alcohol-use-in-adolescents-and-adults-screening-and-behavioral-counseling-interventions ; https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening
 
 **More frequent screening:**
 - Adolescents and young adults (every visit)

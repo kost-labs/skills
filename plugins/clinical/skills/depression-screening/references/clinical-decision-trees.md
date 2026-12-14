@@ -154,8 +154,8 @@ Choose based on patient preference, availability, previous response:
 **Decision Point at 4-8 Weeks:**
 
 ```
-PHQ-9 decreased by ≥5 points?
-    ↓ YES (Treatment Response)
+PHQ-9 decreased by ≥5 points (MCID)?
+    ↓ YES (Improving; response = ≥50% reduction)
     ↓ → Continue current treatment
     ↓ → Monitor for continued improvement
     ↓ → Target: PHQ-9 < 5 (remission)
@@ -424,14 +424,16 @@ PHQ-9 improved?
 
 ### Treatment Response Definitions
 
-**Minimal response:** < 5-point decrease
+*Sources: MCID of 5 points (Löwe et al., 2004); response ≥50% reduction and remission <5 (NCQA measure definitions). Partial response is local convention.*
+
+**Minimal response:** < 5-point decrease (below MCID)
 - Consider treatment change
 
-**Partial response:** 5-9 point decrease
+**Partial response:** ≥5-point decrease but <50% reduction
 - Continue treatment, monitor
 - May need augmentation
 
-**Good response:** ≥10-point decrease
+**Response:** ≥50% reduction from baseline
 - Clinically significant
 - Continue treatment
 
@@ -511,6 +513,10 @@ American Psychological Association. (2019). Clinical Practice Guideline for the 
 Veterans Affairs/Department of Defense. (2022). VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder.
 
 Kroenke K, Spitzer RL, Williams JB. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med. 2001;16(9):606-613.
+
+Löwe B, Unützer J, Callahan CM, Perkins AJ, Kroenke K. Monitoring depression treatment outcomes with the Patient Health Questionnaire-9. Med Care. 2004 Dec (PMID 15550799).
+
+NCQA. Depression Remission or Response measure (remission = PHQ-9 <5; response = ≥50% reduction), as described in AHRQ PQMP measure documentation: https://www.ahrq.gov/sites/default/files/wysiwyg/pqmp/measures/depression/chipra-247-section-2.pdf
 
 ## Related Documents
 

@@ -13,7 +13,7 @@ This skill provides structured calculation guidance for commonly used cardiovasc
 
 | Tool | Use |
 |------|-----|
-| ASCVD Pooled Cohort Equations | 10-year ASCVD risk estimation |
+| ASCVD Pooled Cohort Equations | 10-year ASCVD risk (2013 tool; current US guidelines use PREVENT, see asset note) |
 | CHA2DS2-VASc | Stroke risk in atrial fibrillation |
 | HAS-BLED | Major bleeding risk in anticoagulated patients |
 | Framingham Risk Score | 10-year cardiovascular risk (general CVD) |

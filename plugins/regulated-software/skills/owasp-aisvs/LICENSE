@@ -5,7 +5,7 @@ SKILL.md and references/workflow-integration.md: MIT (see the repository LICENSE
 
 references/requirements-c1-c6.md, references/requirements-c7-c12.md and
 references/ai-coding-tools.md contain material from the OWASP AI Security
-Verification Standard (AISVS) v1.0:
+Verification Standard (AISVS) v1.01:
 
   Source:    https://github.com/OWASP/AISVS
   Copyright: OWASP Foundation

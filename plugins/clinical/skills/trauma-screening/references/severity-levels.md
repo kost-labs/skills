@@ -4,8 +4,10 @@ This reference provides detailed interpretation of PTSD severity across PC-PTSD-
 
 ## PC-PTSD-5 Interpretation
 
-### Negative Screen (0-2)
-**Clinical Meaning:** Low probability of PTSD. Fewer than 3 PTSD symptoms endorsed.
+*Cut-point (National Center for PTSD): ≥4 is optimal overall and for men; consider ≥3 for women in settings where evaluation resources are available.*
+
+### Negative Screen (below cut-point: 0-3, or 0-2 with the lower cut-point)
+**Clinical Meaning:** Lower probability of PTSD.
 
 **Typical Presentation:**
 - Minimal or no current PTSD symptoms
@@ -18,11 +20,11 @@ This reference provides detailed interpretation of PTSD severity across PC-PTSD-
 - Reassess if symptoms emerge or worsen
 - No PCL-5 needed unless clinical concern arises
 
-### Positive Screen (≥3)
+### Positive Screen (≥4, or ≥3 with the lower cut-point)
 **Clinical Meaning:** Elevated PTSD symptoms warrant comprehensive assessment. Screen positive indicates probable PTSD requiring further evaluation.
 
 **Typical Presentation:**
-- Three or more core PTSD symptoms present
+- Several core PTSD symptoms present
 - Likely functional impairment
 - May meet criteria for PTSD diagnosis
 
@@ -35,6 +37,8 @@ This reference provides detailed interpretation of PTSD severity across PC-PTSD-
 **IMPORTANT:** PC-PTSD-5 is a screener, not a diagnostic instrument. Positive screens require follow-up with PCL-5 and clinical interview.
 
 ## PCL-5 Severity Levels
+
+*Local convention, not official: the National Center for PTSD publishes no PCL-5 severity bands, only a 31-33 cut-point for probable PTSD. Use these bands for workflow triage only.*
 
 ### Subclinical/Mild Symptoms (0-30)
 **Clinical Meaning:** Below threshold for clinical PTSD. Symptoms present but minimal impact.
@@ -140,8 +144,10 @@ Criteria met when:
 
 ## Treatment Response Monitoring
 
+*Published guidance (National Center for PTSD): a ≥10-point decrease is suggested as an indicator of response, and a score <28 may indicate clinically significant change (Marx et al., 2022). Evidence is limited; the sub-bands below are local convention.*
+
 ### Minimal Response (< 5-point decrease)
-**Interpretation:** No reliable change in symptoms
+**Interpretation:** Little or no change
 
 **Actions:**
 - Reassess treatment plan and adherence
@@ -149,8 +155,8 @@ Criteria met when:
 - Evaluate barriers to treatment engagement
 - Rule out complicating factors (substance use, new trauma, safety issues)
 
-### Reliable Improvement (5-9 point decrease)
-**Interpretation:** Reliable change but not yet clinically significant
+### Partial Improvement (5-9 point decrease)
+**Interpretation:** Some improvement, below the 10-point response indicator
 
 **Actions:**
 - Continue current treatment approach
@@ -158,8 +164,8 @@ Criteria met when:
 - Consider treatment intensification if progress plateaus
 - Reinforce engagement and coping strategies
 
-### Clinically Significant Improvement (10-20 point decrease)
-**Interpretation:** Meaningful symptom reduction
+### Response (10-20 point decrease)
+**Interpretation:** Meets the National Center for PTSD response indicator (≥10 points); check whether the score is now <28
 
 **Actions:**
 - Continue current treatment
@@ -243,4 +249,6 @@ Weathers, F.W., et al. (2013). The PTSD Checklist for DSM-5 (PCL-5). National Ce
 
 Bovin, M.J., et al. (2016). Psychometric properties of the PTSD Checklist for Diagnostic and Statistical Manual of Mental Disorders–Fifth Edition (PCL-5) in veterans. Psychological Assessment, 28(11), 1379-1391.
 
-Prins, A., et al. (2016). The Primary Care PTSD Screen for DSM-5 (PC-PTSD-5). National Center for PTSD.
+Prins, A., et al. (2016). The Primary Care PTSD Screen for DSM-5 (PC-PTSD-5): Development and evaluation within a veteran primary care sample. Journal of General Internal Medicine, 31(10), 1206-1211.
+
+National Center for PTSD. PC-PTSD-5: https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp ; PCL-5: https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp

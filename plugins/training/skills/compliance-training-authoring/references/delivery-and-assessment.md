@@ -38,12 +38,12 @@ Author in markdown + manifest (per SKILL.md conventions); treat the LMS as a ren
 ## SCORM / xAPI in brief
 
 - **SCORM 1.2** remains the lowest common denominator legacy LMSs accept: zipped web content + `imsmanifest.xml`; reports completion/score/time to the LMS runtime API. Authoring tools (Articulate, iSpring) or open-source wrappers can package HTML content; needed only when clients demand "give us a SCORM file" for *their* LMS.
-- **xAPI (Tin Can)**: statement-based tracking ("learner X completed Y with result Z") to an LRS — richer, modern, but only adopt if a client's ecosystem demands it.
+- **xAPI (Tin Can)**: statement-based tracking ("learner X completed Y with result Z") to an LRS — richer, modern, but only adopt if a client's ecosystem demands it. Now an IEEE standard (IEEE 9274.1.1-2023, built on xAPI 1.0.3).
 - If you host the LMS (LearnHouse/Moodle), you don't need either internally — native tracking + your roster exports suffice. Don't build SCORM packaging until an organization requires it.
 
 ## LearnHouse notes
 
-Open-source LMS (Next.js/FastAPI/PostgreSQL; AGPL — fine for hosting a service, review implications if forking); v1.2.x as of mid-2026. Relevant capabilities: block-based (Notion-style) course editor — markdown content maps over cleanly; quizzes/assignments with submissions; auto-generated completion certificates; user groups + access control (map one group per client org); multi-org support (enterprise feature — check current licensing/edition for the multi-tenant story before relying on it); analytics dashboard; Stripe integration for paid enrollment.
+Open-source LMS (Next.js/FastAPI/PostgreSQL; AGPL — fine for hosting a service, review implications if forking); check the GitHub releases page for the current version before committing (1.4.x was marked Latest in a Nov 2026 snapshot, and the main branch already declares 2.0.0). Relevant capabilities: block-based (Notion-style) course editor — markdown content maps over cleanly; quizzes/assignments with submissions; auto-generated completion certificates; user groups + access control (map one group per client org); multi-org support (enterprise feature — check current licensing/edition for the multi-tenant story before relying on it); analytics dashboard; Stripe integration for paid enrollment.
 
 Fit check for compliance training: verify (current version, before commitment) — question pools/randomization depth, attestation capture (a distinct sign-off step; can be a final "assignment" if not native), certificate field customization (version + regulatory line), roster export completeness, and completion-record retention/export on client offboarding. Whatever's missing, decide: plugin/PR (it's open source), external add-on, or manual procedure — and write the decision down before the first organization goes live.
 

@@ -39,13 +39,16 @@ If YES, please answer the following questions about the event:
 3. Each "Yes" = 1 point
 
 **Interpretation:**
-- 0-2: Negative screen - PTSD unlikely
-- ≥3: Positive screen - Further assessment recommended with PCL-5
+- 0-3: Negative screen at the standard cut-point
+- ≥4: Positive screen - Further assessment recommended with PCL-5
+- Lower cut-point option: treat a score of 3 as positive for women in settings where evaluation resources are available (National Center for PTSD)
 
 For detailed interpretation and next steps, see [references/severity-levels.md](../references/severity-levels.md) and [references/screening-comparison.md](../references/screening-comparison.md)
 
 **Clinical Significance:**
-- Cutoff ≥3: Optimal balance of sensitivity (93%) and specificity (85%)
+- Cut-point ≥4 best balances false negatives and false positives overall and for men; for women, ≥4 produced many false negatives, so consider ≥3 if evaluation resources are available (National Center for PTSD, https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp)
+- A higher cut-point may suit settings where false positives would overwhelm clinician availability
+- Original validation (Prins et al., 2016): ≥3 sensitivity 0.95 / specificity 0.85; ≥4 sensitivity 0.83 / specificity 0.91
 - Positive screen warrants full PTSD assessment (PCL-5)
 - Designed as brief triage tool, not diagnostic instrument
 - Requires trauma exposure; not administered if no trauma history
@@ -67,14 +70,15 @@ For detailed interpretation and next steps, see [references/severity-levels.md](
 5. Guilt/blame: Yes / No
 
 **Total Score:** [0-5]
-**Result:** [Negative screen (0-2) / Positive screen (≥3)]
+**Cut-point used:** [4 (standard) / 3 (lower)]
+**Result:** [Negative screen / Positive screen]
 
 **Clinical Interpretation:**
 [Brief interpretation based on score]
 
 **Recommendations:**
-- If score ≥3: Administer full PCL-5 for comprehensive PTSD assessment
-- If score 0-2: Monitor symptoms, reassess if clinical presentation changes
+- If score ≥ cut-point used: Administer full PCL-5 for comprehensive PTSD assessment
+- If score below cut-point: Monitor symptoms, reassess if clinical presentation changes
 - See [references/clinical-decision-trees.md](../references/clinical-decision-trees.md) for detailed guidance
 
 **Follow-up:**

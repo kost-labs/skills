@@ -15,7 +15,7 @@ description: >-
 
 # Orthanc Expert
 
-Orthanc is the Swiss-army-knife DICOM server: a full DIMSE SCP/SCU, a clean REST API over everything it stores, DICOMweb via plugin, and event hooks (Lua/Python) that turn it into an imaging automation platform. Current stable line is 1.12.x — check `GET /system` for the running version and don't assume features from newer point releases exist on older deployments.
+Orthanc is the Swiss-army-knife DICOM server: a full DIMSE SCP/SCU, a clean REST API over everything it stores, DICOMweb via plugin, and event hooks (Lua/Python) that turn it into an imaging automation platform. Current stable is 1.13.1 (Nov 2026; the 1.13 line started with 1.13.0 in Aug 2026, older deployments may still be on 1.12.x) — check `GET /system` for the running version and don't assume features from newer releases exist on older deployments.
 
 ## How to use this skill
 
@@ -41,8 +41,8 @@ Four things to hold onto and the rest falls into place:
 - **Index DB**: SQLite (default) is fine for dev/CI and small single-node use; PostgreSQL plugin for anything production or concurrent.
 - **Config in version control**, secrets injected via env vars (`ORTHANC__<SECTION>__<KEY>` style in orthancteam images, or `ORTHANC_JSON` overlay).
 - **Never expose Orthanc's HTTP or DICOM port directly to an untrusted network** — reverse-proxy HTTP with TLS + real auth (authorization plugin or proxy-level SSO), and keep DIMSE on trusted networks/VPN.
-- Set `"DicomAlwaysStore": true/false` and `"OverwriteInstances"` deliberately; defaults surprise people re-sending modified instances.
-- For test/CI usage: `AuthenticationEnabled: true` even in dev (habits), seed via REST, `POST /tools/reset` between suites, tmpfs storage for speed.
+- Set `"DicomAlwaysStore": true/false` and `"OverwriteInstances"` deliberately; defaults surprise people re-sending modified instances. Since 1.13.0 `OverwriteInstances` takes `"Never"`/`"Always"`/`"IfChanged"` (booleans still accepted: true = Always, false = Never).
+- For test/CI usage: `AuthenticationEnabled: true` even in dev (habits), seed via REST, reset state between suites with a fresh container/volume or by deleting resources over REST (`POST /tools/reset` only restarts Orthanc and reloads config — it does not wipe data), tmpfs storage for speed.
 
 ## Debugging heuristics
 

@@ -31,8 +31,8 @@ Orthanc reads one or more JSON config files (`orthanc /etc/orthanc/` loads every
   "DicomPort": 4242,
   "RemoteAccessAllowed": true,        // false binds HTTP to localhost only
   "AuthenticationEnabled": true,
-  "RegisteredUsers": {"alice": "s3cret"},   // prefer env injection
-  "OverwriteInstances": false,        // true = re-sent SOPInstanceUID replaces stored copy
+  "RegisteredUsers": {"alice": "s3cret"},   // prefer env injection; 1.13+ refuses to start if empty while auth + remote access are on
+  "OverwriteInstances": "Never",      // 1.13+: "Never" | "Always" | "IfChanged" (booleans still accepted: true = Always)
   "MaximumStorageSize": 0,            // MB; 0 = unlimited. Pair with MaximumPatientCount
   "MaximumStorageMode": "Recycle",    // Recycle (oldest-out) or Reject
   "StableAge": 60,                    // seconds of quiet before StableStudy/Series fires
@@ -45,6 +45,8 @@ Orthanc reads one or more JSON config files (`orthanc /etc/orthanc/` loads every
 ```
 
 Also know: `HttpTimeout`, `DicomScuTimeout`/`DicomScpTimeout` (raise for slow modalities/large studies), `ConcurrentJobs` (default 2 — raise for heavy routing), `IngestTranscoding` (force stored transfer syntax, e.g. `"1.2.840.10008.1.2.1"` to normalize everything to Explicit LE on ingest — very handy when downstream tooling hates compressed syntaxes), `DefaultEncoding`, `UnknownSopClassAccepted`.
+
+1.13.0 changes worth knowing when upgrading: Orthanc refuses to start when `AuthenticationEnabled` and `RemoteAccessAllowed` are both true and `RegisteredUsers` is empty (no more open-by-accident remote instances); `IngestTranscoding` to a compressed syntax no longer touches objects without pixel data (SR, RTSTRUCT, encapsulated PDF); `LoaderThreads`/`ZipLoaderThreads` are gone from the default config (kept only for backward compatibility); Prometheus `orthanc_jobs_completed`/`_success`/`_failed` were replaced by `orthanc_jobs_total_*` counters — update dashboards.
 
 ## DICOM networking config
 
@@ -88,7 +90,7 @@ services:
     environment:
       ORTHANC__NAME: "DEV-PACS"
       ORTHANC__DICOM_AET: "ORTHANC"
-      ORTHANC__REGISTERED_USERS: '{"dev": "dev"}'
+      ORTHANC__REGISTERED_USERS: '{"dev": "dev"}'   # required on 1.13+ when auth + remote access are on
       ORTHANC__DICOM_WEB__ENABLE: "true"
       ORTHANC__POSTGRESQL__HOST: "db"
       ORTHANC__POSTGRESQL__PASSWORD_FILE: /run/secrets/pg

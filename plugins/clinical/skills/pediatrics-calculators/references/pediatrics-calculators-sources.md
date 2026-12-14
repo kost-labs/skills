@@ -11,6 +11,7 @@ These rules and formulas are derived from published research and public domain s
 - Kuczmarski RJ, et al. 2000 CDC Growth Charts for the United States: Methods and Development. NCHS Vital Health Stat 11(246), May 2002. (CDC NCHS PDF).
 - CDC Growth Charts background and methodology (cdc.gov/growthcharts).
 - CDC Growth Charts data files (CDC Growth Charts data files page).
+- CDC growth chart training, BMI-for-age charts overview (2000 charts not recommended above the 97th percentile; 2022 extended BMI-for-age charts): https://www.cdc.gov/growth-chart-training/hcp/overview/bmi-for-age-growth-charts.html
 
 ## WHO Growth Standards
 - WHO Child Growth Standards release (27 April 2006) and documentation on WHO child growth standards (who.int).
@@ -26,3 +27,5 @@ These rules and formulas are derived from published research and public domain s
 
 ## Parkland Formula
 - Baxter CR, Shires T. Physiological response to crystalloid resuscitation of severe burns. Ann N Y Acad Sci. 1968;150(3):874-894. DOI: 10.1111/j.1749-6632.1968.tb14738.x. PubMed: 4973463.
+- Cartotto R, Johnson LS, Savetamal A, et al. American Burn Association clinical practice guidelines on burn shock resuscitation. J Burn Care Res. 2024 (online 2023). PMID: 38051821. (Adults >=20% TBSA: initiate at 2 mL/kg/%TBSA; consider albumin.)
+- Nelson M. Resuscitation of patients with burns: guidelines from the American Burn Association. Am Fam Physician. 2025;112(2):219-220. https://www.aafp.org/pubs/afp/issues/2025/0800/practice-guidelines-resuscitation-patients-burns.html (Adult urine output target 0.5 mL/kg/h.)

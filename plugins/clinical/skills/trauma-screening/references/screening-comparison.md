@@ -11,9 +11,9 @@ This reference helps clinicians choose between PC-PTSD-5 and PCL-5 based on clin
 | **Time** | 1-2 minutes | 5-10 minutes |
 | **Response Format** | Binary (Yes/No) | 0-4 Likert scale |
 | **Score Range** | 0-5 | 0-80 |
-| **Cutoff** | ≥3 | ≥33 (provisional PTSD) |
-| **Sensitivity** | 93% | Varies by cutoff |
-| **Specificity** | 85% | Varies by cutoff |
+| **Cutoff** | ≥4 (consider ≥3 for women) | 31-33 (probable PTSD) |
+| **Sensitivity** | 0.95 at ≥3; 0.83 at ≥4 (Prins 2016) | Varies by cutoff |
+| **Specificity** | 0.85 at ≥3; 0.91 at ≥4 (Prins 2016) | Varies by cutoff |
 | **DSM-5 Alignment** | Simplified criteria | Full DSM-5 criteria |
 | **Can Diagnose PTSD** | No (screen only) | Provisional (interview needed) |
 | **Tracks Severity** | No | Yes |
@@ -66,12 +66,12 @@ This reference helps clinicians choose between PC-PTSD-5 and PCL-5 based on clin
 - May miss subthreshold cases that still warrant treatment
 
 ### Follow-Up Requirements
-**If PC-PTSD-5 ≥3:**
+**If PC-PTSD-5 ≥4 (or ≥3 with the lower cut-point):**
 - **Must administer PCL-5** for comprehensive assessment
 - Clinical interview to confirm diagnosis
 - Do not diagnose PTSD based on PC-PTSD-5 alone
 
-**If PC-PTSD-5 0-2:**
+**If PC-PTSD-5 below the cut-point:**
 - Routine monitoring
 - Reassess if clinical presentation changes
 - Consider PCL-5 if strong clinical suspicion despite negative screen
@@ -140,7 +140,7 @@ Time-limited setting OR initial screening?
          |
     PC-PTSD-5
          |
-    Score ≥3?  →  NO  →  Monitor, reassess if needed
+    Score ≥4?  →  NO  →  Monitor, reassess if needed
          |
         YES
          |
@@ -157,7 +157,7 @@ Time-limited setting OR initial screening?
 
 ### Two-Stage Screening (Recommended for Primary Care)
 1. **Stage 1:** Administer PC-PTSD-5 to all patients with trauma exposure
-2. **Stage 2:** If PC-PTSD-5 ≥3, administer PCL-5 for comprehensive assessment
+2. **Stage 2:** If PC-PTSD-5 ≥4 (or ≥3 with the lower cut-point), administer PCL-5 for comprehensive assessment
 
 **Advantages:**
 - Efficient use of time
@@ -223,9 +223,9 @@ Skip PC-PTSD-5 and administer PCL-5 directly when:
 - 3-month and 6-month follow-up
 
 **Interpreting change:**
-- 5-10 points: Reliable change
-- 10-20 points: Clinically significant improvement
-- >20 points: Substantial improvement
+- ≥10-point decrease: Suggested indicator of response (National Center for PTSD)
+- Score <28: May indicate clinically significant change (Marx et al., 2022)
+- Evidence on response thresholds is limited
 
 For detailed treatment response interpretation, see [severity-levels.md](severity-levels.md)
 
@@ -283,13 +283,12 @@ Use clinical judgment. PCL-5 provides *provisional* diagnosis. Consider:
   - Alterations in arousal and reactivity
 
 **Diagnostic Accuracy:**
-- **Recommended cutoff:** 31-33 for provisional PTSD diagnosis
+- **Recommended cutoff:** 31-33 for probable PTSD (lower for screening, higher for provisional diagnosis)
 - Cutoff varies by population and clinical setting
 
 **Treatment Monitoring:**
-- **Reliable change:** 5-10 point change
-- **Clinically significant improvement:** 10-12 point change
-- **Return to healthy range:** Score <28 may indicate recovery
+- **Response:** ≥10-point decrease (National Center for PTSD)
+- **Clinically significant change:** Score <28 (Marx et al., 2022)
 - Sensitive to treatment effects in trauma-focused therapy
 
 **Interpretation:**
@@ -300,13 +299,13 @@ Use clinical judgment. PCL-5 provides *provisional* diagnosis. Consider:
 ### PC-PTSD-5 Validation Data
 
 **Diagnostic Accuracy:**
-- **Sensitivity:** 93% (excellent at detecting PTSD cases)
-- **Specificity:** 85% (good at ruling out PTSD)
-- **Recommended cutoff:** ≥3 positive responses
+- **Cut-point ≥3:** sensitivity 0.95, specificity 0.85 (Prins et al., 2016)
+- **Cut-point ≥4:** sensitivity 0.83, specificity 0.91 (Prins et al., 2016)
+- **Recommended cutoff:** ≥4 overall and for men (National Center for PTSD)
 
 **Gender Considerations:**
-- Cutoff of 3-4 may vary by gender and population
-- Some studies suggest different optimal cutoffs
+- For women, ≥4 produced many false negatives; consider ≥3 if evaluation resources are available (National Center for PTSD)
+- A higher cut-point may suit settings where false positives would overwhelm clinicians
 - Clinical judgment should guide interpretation
 
 ## Summary Recommendations
@@ -333,7 +332,7 @@ Use clinical judgment. PCL-5 provides *provisional* diagnosis. Consider:
 - Resources permit follow-up on positive screens
 
 **Always remember:**
-- PC-PTSD-5 cannot diagnose PTSD (93% sensitivity, 85% specificity)
+- PC-PTSD-5 cannot diagnose PTSD (screen only)
 - PCL-5 provides provisional diagnosis only
 - Clinical interview required for formal diagnosis
 - Safety assessment needed regardless of tool used

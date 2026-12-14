@@ -13,7 +13,7 @@
 When drafting a design doc or ADR for an AI feature, add an **AISVS Applicability** section:
 
 ```md
-## AISVS Applicability (v1.0, target Level 2)
+## AISVS Applicability (v1.01, target Level 2)
 
 | Chapter | Applies | Why |
 |---|---|---|
@@ -23,9 +23,9 @@ When drafting a design doc or ADR for an AI feature, add an **AISVS Applicabilit
 | C9 Agentic | Yes | Tool-calling loop with 3 tools |
 
 ### Requirements adopted as acceptance criteria
-- v1.0-C2.1.4 — reject over-length inputs (no truncation)
-- v1.0-C9.1.x — execution budget + loop circuit breaker on the tool loop
-- v1.0-C9.2.x — human approval for the report-finalization action
+- v1.01-C2.1.4 — reject over-length inputs (no truncation)
+- v1.01-C9.1.x — execution budget + loop circuit breaker on the tool loop
+- v1.01-C9.2.x — human approval for the report-finalization action
 ```
 
 Architecture-shaping requirements to surface early (expensive to retrofit): instruction hierarchy enforcement (C2.1.6), output format enforcement (C7.1), memory/RAG access control aligned to source-document ACLs (C8.1), tool authorization and component isolation (C9.3), agent identity (C9.4), kill-switch/graceful degradation (C9.6), MCP authn/transport (C10.2–10.3).
@@ -34,7 +34,7 @@ Architecture-shaping requirements to surface early (expensive to retrofit): inst
 
 For each PR touching an AI surface, review the diff against the applicable chapter sections and comment with ID + concrete fix:
 
-> `v1.0-C2.1.3`: this new endpoint feeds `request.notes` straight into the prompt. Route it through the injection screening used in `promptGuard.ts`.
+> `v1.01-C2.1.3`: this new endpoint feeds `request.notes` straight into the prompt. Route it through the injection screening used in `promptGuard.ts`.
 
 Add a PR-template checkbox for AI-touching changes:
 
@@ -55,7 +55,7 @@ One markdown file per release (or per system for continuous deploys), diff-frien
 ```md
 ---
 system: acme-triage-agent
-aisvs_version: "1.0"
+aisvs_version: "1.01"
 target_level: 2
 release: 2.3.0
 date: 2026-08-12
@@ -87,7 +87,7 @@ For AI features inside a regulated medical device (FDA context), AISVS work prod
 
 | AISVS artifact | Feeds into |
 |---|---|
-| Applicability + level rationale | Cybersecurity risk management plan/report (FDA 2025 cybersecurity guidance) |
+| Applicability + level rationale | Cybersecurity risk management plan/report (FDA premarket cybersecurity guidance, final Feb 3, 2026) |
 | C6 AI-BOM | SBOM required in premarket cybersecurity documentation |
 | Release-gate evidence records | Design verification records; cybersecurity testing evidence |
 | C2/C7/C11 red-team results | Threat modeling + penetration/robustness testing sections |

@@ -46,8 +46,8 @@ For detailed clinical interpretation and treatment recommendations, see `referen
 
 **Clinical Significance:**
 - Cutoff ≥10: 88% sensitivity and 88% specificity for major depression
-- 5-point change: Indicates treatment response
-- 10-point change: Clinically significant improvement
+- ≥5-point change: Minimal clinically important difference for individual change (Löwe et al., 2004)
+- ≥50% reduction from baseline: Response; score <5: Remission (NCQA measure definitions)
 
 ## Documentation Template
 

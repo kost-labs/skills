@@ -10,7 +10,8 @@ Patient presents with known trauma exposure
          v
 Administer PC-PTSD-5
          |
-         +-- Score 0-2 (Negative Screen)
+         +-- Score below cut-point (Negative Screen)
+         |   (cut-point ≥4; consider ≥3 for women if evaluation resources allow)
          |        |
          |        v
          |   PTSD unlikely
@@ -21,7 +22,7 @@ Administer PC-PTSD-5
          |   - Reassess if symptoms emerge
          |   - Consider other diagnoses if distress present
          |
-         +-- Score ≥3 (Positive Screen)
+         +-- Score ≥4, or ≥3 with lower cut-point (Positive Screen)
                   |
                   v
             Administer PCL-5
@@ -31,6 +32,8 @@ Administer PC-PTSD-5
 ```
 
 ## Decision Tree 2: PCL-5 Interpretation and Treatment Planning
+
+*Local convention, not official: the National Center for PTSD publishes no PCL-5 severity bands, only a 31-33 cut-point for probable PTSD. Use these bands for workflow triage only.*
 
 ```
 PCL-5 Administered
@@ -65,7 +68,7 @@ Check Total Score AND DSM-5 Cluster Criteria
 ## Decision Tree 3: Treatment Selection Based on Severity and Presentation
 
 ```
-PCL-5 indicates probable PTSD (score ≥33 and criteria met)
+PCL-5 indicates probable PTSD (score ≥31-33 and criteria met)
          |
          v
 Assess patient factors
@@ -157,7 +160,7 @@ Readminister PCL-5 (every 4-8 weeks)
          v
 Compare to baseline score
          |
-         +-- Decrease ≥10 points (Clinically significant improvement)
+         +-- Decrease ≥10 points (Response; NCPTSD indicator)
          |        |
          |        v
          |   Continue current treatment
@@ -166,7 +169,7 @@ Compare to baseline score
          |   Monitor progress toward recovery
          |   Plan for maintenance phase
          |
-         +-- Decrease 5-9 points (Reliable improvement)
+         +-- Decrease 5-9 points (Partial improvement; local convention)
          |        |
          |        v
          |   Continue current treatment
@@ -244,7 +247,7 @@ Identify dominant symptom cluster(s)
 ## Decision Tree 7: Comorbidity Assessment and Management
 
 ```
-PTSD confirmed (PCL-5 ≥33 and criteria met)
+PTSD confirmed (PCL-5 ≥31-33 and criteria met)
          |
          v
 Screen for common comorbidities
@@ -277,6 +280,8 @@ Screen for common comorbidities
 ```
 
 ## Treatment Recommendations by Severity Level
+
+*Local convention, not official: the National Center for PTSD publishes no PCL-5 severity bands, only a 31-33 cut-point for probable PTSD. Use these bands for workflow triage only.*
 
 ### Subclinical/Mild Symptoms (PCL-5 0-30)
 
@@ -443,6 +448,8 @@ Screen for common comorbidities
 - Coordinate with protective services if needed
 
 ## Summary: Quick Treatment Selection Guide
+
+*Severity bands are local convention (see note above).*
 
 | PCL-5 Score | Severity | Treatment Recommendation |
 |-------------|----------|-------------------------|

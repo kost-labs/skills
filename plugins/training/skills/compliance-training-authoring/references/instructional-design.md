@@ -50,7 +50,7 @@ Scenarios are the engine of compliance training — they convert rules into judg
 - Max ~150 words per screen-equivalent; break with visuals, scenario beats, or interactions.
 - Concrete beats abstract everywhere: "a patient's name on a sign-in sheet visible to the waiting room" not "inappropriately disclosed identifiers".
 - Tone: respectful colleague, zero condescension, light humor acceptable, fear-mongering not — but honest stakes (fines, license, patient harm) stated plainly once.
-- Accessibility: alt text for instructional images, captions/transcripts for audio-video, don't encode meaning in color alone, keyboard-navigable interactions (WCAG 2.1 AA as the floor — some client contracts require it).
+- Accessibility: alt text for instructional images, captions/transcripts for audio-video, don't encode meaning in color alone, keyboard-navigable interactions. WCAG 2.1 AA is the common legal floor (e.g., the DOJ ADA Title II web rule for state/local governments; some client contracts require it); target WCAG 2.2 AA (W3C Recommendation, Dec 2024), which adds criteria such as focus not obscured, target size, and accessible authentication.
 
 ## Media choices
 

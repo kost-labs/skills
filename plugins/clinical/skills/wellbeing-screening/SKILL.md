@@ -9,7 +9,7 @@ description: "Use when assessing subjective well-being or tracking recovery alon
 
 This skill provides the WHO-5 Well-Being Index, a brief measure of positive well-being that complements symptom-focused screening.
 
-**Permission:** WHO-5 Well-Being Index © Psychiatric Research Unit, Mental Health Centre North Zealand / WHO. Check the current terms of use at https://www.psykiatri-regionh.dk/who-5/ before reproducing or distributing it.
+**Permission:** WHO-5 Well-Being Index © World Health Organization 2024, licensed CC BY-NC-SA 3.0 IGO (non-commercial; adaptations under the same licence). Suggested citation: World Health Organization. The World Health Organization-Five Well-Being Index (WHO-5). Geneva: WHO; 2024. Official form: <https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf>.
 
 ## Quick Reference
 

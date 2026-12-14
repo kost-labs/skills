@@ -316,6 +316,17 @@ REVIEW FREQUENCY: Monthly
 - Follow "document defensibly" principle
 - Know your jurisdiction's requirements
 - Understand HIPAA and privacy regulations
+- For substance use disorder (SUD) treatment records, check whether 42 CFR Part 2 applies (see below)
+
+**42 CFR Part 2 (SUD records) - February 2024 final rule, compliance required by February 16, 2026:**
+- Applies to records from federally assisted SUD treatment programs ("Part 2 programs"); stricter than HIPAA in places
+- **Consent:** A single patient consent can cover all future uses and disclosures for treatment, payment, and health care operations (TPO); HIPAA covered entities and business associates receiving records under it may redisclose per HIPAA
+- **Legal proceedings:** Records and testimony still cannot be used against the patient in civil, criminal, administrative, or legislative proceedings without specific consent or a court order; that consent cannot be combined with other consents
+- **SUD counseling notes:** Clinician notes analyzing counseling-session content, kept separate from the rest of the record, need their own specific consent (not covered by a TPO consent), similar to HIPAA psychotherapy notes
+- **Breach notification:** HIPAA Breach Notification Rule requirements now apply to Part 2 records
+- **Penalties:** HIPAA civil and criminal enforcement authorities replace Part 2's earlier criminal penalties
+- **Other:** Patient notice aligned with the HIPAA Notice of Privacy Practices; patients may complain directly to HHS; segregating Part 2 records is not required
+- Source: HHS fact sheet, https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html
 
 **Cultural Considerations:**
 - Avoid cultural assumptions
@@ -340,17 +351,19 @@ REVIEW FREQUENCY: Monthly
 ## References
 
 **Documentation Standards:**
-- American Psychological Association. Record Keeping Guidelines. Am Psychol. 2007;62(9):993-1004.
+- American Psychological Association. Record Keeping Guidelines. Am Psychol. 2007;62(9):993-1004. (Archived by the APA Council of Representatives in August 2019; APA advises contacting its Practice Directorate to confirm whether it remains in effect.)
 - HIPAA Privacy Rule, 45 CFR Part 160 and Subparts A and E of Part 164
+- Confidentiality of Substance Use Disorder Patient Records, 42 CFR Part 2 (final rule February 2024; compliance date February 16, 2026)
 - State-specific licensure board requirements
 
 **Best Practices:**
 - Mitchell RW. Documentation in Counseling Records: An Overview of Ethical, Legal, and Clinical Issues. 4th ed. American Counseling Association; 2017.
-- Wiger DE, Huntley DK. Essential Interviewing: A Programmed Approach to Effective Communication. Springer; 2020.
+- Wiger DE, Huntley DK. Essentials of Interviewing. Wiley; 2002.
 
 **SOAP Note Format:**
 - Weed LL. Medical records that guide and teach. N Engl J Med. 1968;278(11):593-600.
 
 **Additional References:**
-- APA Record Keeping Guidelines (2007): https://illinoispsychology.org/wp-content/uploads/2015/06/Record-Keeping-Guidelines.pdf
+- APA Record Keeping Guidelines (2007, archived 2019): https://www.apa.org/practice/guidelines/record-keeping
+- 42 CFR Part 2 final rule fact sheet (HHS): https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html
 - HIPAA Privacy Rule (HHS): https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
