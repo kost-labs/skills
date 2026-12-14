@@ -1,0 +1,41 @@
+{
+  "name": "kostlabs",
+  "owner": {
+    "name": "KostLabs (Rob Havekost)"
+  },
+  "metadata": {
+    "description": "KostLabs agent skills in the open SKILL.md format. Install-tested on Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI and npx skills; catalog included for Grok Build."
+  },
+  "plugins": [
+    {
+      "name": "author",
+      "source": "./plugins/author",
+      "description": "Fiction and narrative-nonfiction craft: structure, archetypes, prose mechanics, workshop edits, AI-ism removal."
+    },
+    {
+      "name": "medical-imaging",
+      "source": "./plugins/medical-imaging",
+      "description": "DICOM data and networking, and the Orthanc DICOM server."
+    },
+    {
+      "name": "regulated-software",
+      "source": "./plugins/regulated-software",
+      "description": "Building regulated and safety-critical software: FDA 510(k) readiness, IEC 62304/ISO 14971 design history, OWASP AISVS AI security, compliance training."
+    },
+    {
+      "name": "dev-tools",
+      "source": "./plugins/dev-tools",
+      "description": "Developer tooling: CLAUDE.md/agent-instruction rework, plugin marketplaces, Vite-to-Next.js migration, Docusaurus sites."
+    },
+    {
+      "name": "clinical",
+      "source": "./plugins/clinical",
+      "description": "Clinical screening, assessment and documentation tools (validated instruments, calculators, intake, treatment planning)."
+    },
+    {
+      "name": "creative",
+      "source": "./plugins/creative",
+      "description": "Image generation, art direction and sharing finished work: Adobe Firefly models, credits, references and consistent characters across a picture book or series; private flipbook reader sites for previewing a finished book."
+    }
+  ]
+}

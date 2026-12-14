@@ -4,7 +4,7 @@
     "name": "KostLabs (Rob Havekost)"
   },
   "metadata": {
-    "description": "KostLabs agent skills: one SKILL.md source for Claude Code, Codex, Cursor/Grok Build, Gemini CLI, Copilot and others."
+    "description": "KostLabs agent skills in the open SKILL.md format. Install-tested on Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI and npx skills; catalog included for Grok Build."
   },
   "plugins": [
     {

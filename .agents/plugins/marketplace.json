@@ -1,0 +1,80 @@
+{
+  "name": "kostlabs",
+  "interface": {
+    "displayName": "KostLabs Skills"
+  },
+  "plugins": [
+    {
+      "name": "author",
+      "source": {
+        "source": "local",
+        "path": "./plugins/author"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    },
+    {
+      "name": "medical-imaging",
+      "source": {
+        "source": "local",
+        "path": "./plugins/medical-imaging"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Healthcare"
+    },
+    {
+      "name": "regulated-software",
+      "source": {
+        "source": "local",
+        "path": "./plugins/regulated-software"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Compliance"
+    },
+    {
+      "name": "dev-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dev-tools"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "clinical",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clinical"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Healthcare"
+    },
+    {
+      "name": "creative",
+      "source": {
+        "source": "local",
+        "path": "./plugins/creative"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
