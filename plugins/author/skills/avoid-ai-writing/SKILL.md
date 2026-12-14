@@ -8,8 +8,7 @@ metadata:
   author: Conor Bronsdon
   tags: writing editing voice quality
   agentskills_spec: "1.0"
-  openclaw:
-    emoji: "\u270D\uFE0F"
+  openclaw-emoji: "\u270D\uFE0F"
 ---
 
 # Avoid AI Writing — Audit & Rewrite

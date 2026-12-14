@@ -9,7 +9,7 @@ Diagnostic audits for sentence-level prose quality on near-final drafts. Each au
 
 ## Session Continuity
 
-Audit work is iterative across multiple sessions. Claude has no memory between them, so the audit tracker is your persistent state.
+Audit work is iterative across multiple sessions. The agent keeps no memory between them, so the audit tracker is your persistent state.
 
 - **At session start:** Read `audit-tracker.md` in the project directory (copy from `assets/audit-tracker-template.md` if it doesn't exist). Check which audits have run on which chapters and what's still outstanding.
 - **At session end:** Update the tracker with what was audited, what was flagged, and what was resolved. Note the stopping point.

@@ -11,7 +11,7 @@ Workflow for self-help and prescriptive nonfiction using narrative elements and 
 
 ## Session Continuity
 
-Book projects span weeks or months. Claude has no memory between sessions, so the project's blueprint document is your persistent state.
+Book projects span weeks or months. The agent keeps no memory between sessions, so the project's blueprint document is your persistent state.
 
 - **At session start:** Read `book-blueprint.md` (or whatever the project calls its blueprint) before doing any other work. Skim recent files in `sessions/` for unresolved threads.
 - **At session end:** Write a brief note at `sessions/YYYY-MM-DD_topic-slug.md` summarizing what was done, decisions made, and the stopping point. Two to five sentences is enough.

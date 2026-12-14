@@ -1,6 +1,7 @@
 ---
 name: character-archetypes
 description: "Use when identifying, auditing, or tracking character archetypes in fiction. Trigger on: 'character archetype', 'archetype audit', 'what archetype is this character', 'archetype conformance', 'Hero's Journey character role', 'Jungian archetype', or archetype-based character analysis."
+compatibility: Works on its own; links to the fiction-workshop skill in the same plugin, so install the whole author plugin for those references to resolve.
 ---
 
 # Character Archetypes

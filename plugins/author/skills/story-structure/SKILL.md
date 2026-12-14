@@ -1,6 +1,7 @@
 ---
 name: story-structure
 description: "Use when planning or diagnosing a novel's macro plot structure. Trigger on: 'story structure', 'plot point', 'inciting event', 'midpoint', 'structure audit', 'structure map', 'signpost scene', 'mirror moment', or macro-structure analysis."
+compatibility: Works on its own; links to the fiction-workshop skill in the same plugin, so install the whole author plugin for those references to resolve.
 ---
 
 # Story Structure
